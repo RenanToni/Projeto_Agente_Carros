@@ -1,26 +1,11 @@
-# Base de conhecimento: análise do trabalho anterior (EXEMPLO — substituam pelo texto de vocês)
+# Objetivo e origem
+Cars Datasets (2025), Kaggle, Abdul Malik. O alvo preco_usd é preço anunciado em dólares, não preço FIPE ou cotação atual. Faixas de preço foram convertidas para o ponto médio. Não há ano, quilometragem, país da transação ou condição do veículo na base.
 
-## Sobre o dataset
-O dataset reúne anúncios de aluguel de imóveis residenciais (dados SINTÉTICOS do kit). Cada linha é um imóvel, com área em metros quadrados, número de quartos, número de vagas de garagem, bairro e o valor do aluguel mensal em reais.
+# Tratamento e atributos
+A base legível conserva fabricante, combustível, nome, motor, potência em hp, torque em Nm, velocidade máxima em km/h, tempo de aceleração de zero a cem em segundos, assentos, cilindrada em cc e capacidade de bateria em kWh. Valores ausentes ficam vazios no CSV; não representam zero. O modelo usa fabricante, combustível, potência, torque, velocidade, aceleração e assentos. Motor, cilindrada e bateria foram excluídos do modelo para simplificar a conversa e evitar atributos esparsos; continuam disponíveis para análise. Imputação, codificação e escala são ajustadas apenas no treino.
 
-## Descrição das colunas
-- area_m2: área útil do imóvel, em metros quadrados.
-- quartos: número de quartos (1 a 4).
-- vagas: número de vagas de garagem (0 a 2).
-- bairro: um de cinco bairros de Chapecó (Centro, Efapi, Passo dos Fortes, Presidente Médici, Jardim Itália).
-- aluguel: valor do aluguel mensal em reais (alvo do modelo).
+# Análise exploratória
+A distribuição do preço é assimétrica à direita, com carros de luxo extremos. A mediana é mais representativa do preço típico do que a média. A potência tem associação positiva com preço, mas não determina o preço sozinha. Correlação não implica causalidade. Compare contagens por grupo antes de interpretar médias.
 
-## Principais achados da análise exploratória
-- A área é a variável que mais influencia o aluguel: quanto maior o imóvel, maior o valor.
-- O bairro tem efeito forte: Centro e Jardim Itália são os mais caros; Efapi e Presidente Médici, os mais baratos.
-- Quartos e vagas têm efeito menor quando a área já é conhecida.
-- Não há valores faltantes; alguns aluguéis muito baixos para imóveis grandes foram mantidos (ruído do dataset).
-
-## Sobre o modelo
-O modelo escolhido foi o KNN com 7 vizinhos e pesos por distância, dentro de um Pipeline com StandardScaler nas colunas numéricas e OneHotEncoder no bairro. Ele foi comparado com Regressão Linear e MLP no GridSearchCV com validação cruzada de 5 dobras.
-O KNN estima o aluguel olhando os imóveis mais parecidos do treino. Por isso, ele não extrapola bem: para imóveis fora da faixa de área vista no treino, a previsão tende a ficar presa nos valores extremos.
-
-## Limitações
-- O modelo não conhece bairros fora da lista.
-- Os dados são de um único momento; preços mudam com o tempo.
-- A margem de erro típica (MAE) deve sempre ser informada junto com a previsão.
+# KNN e limites
+KNN usa vizinhos no espaço transformado: numéricas imputadas e padronizadas, categóricas codificadas por one-hot. A previsão é uma estimativa, não garantia. R² mede ajuste no conjunto de teste, não porcentagem de acertos. MAE é o erro absoluto médio em dólares. A faixa empírica usa o percentil do erro absoluto de teste, não é intervalo probabilístico garantido. O RMSE de validação cruzada é muito maior que o de teste; os extremos e a variabilidade exigem cautela. Os casos semelhantes vêm da mesma base, logo não são validação independente.

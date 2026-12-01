@@ -51,12 +51,15 @@ class Recuperador:
         self.vetorizador = TfidfVectorizer(strip_accents="unicode", lowercase=True,
                                            stop_words=STOPWORDS_PT, ngram_range=(1, 2))
         self.matriz = self.vetorizador.fit_transform(self.trechos)
+        self.chars = TfidfVectorizer(strip_accents="unicode", analyzer="char_wb", ngram_range=(3,5))
+        self.matriz_chars = self.chars.fit_transform(self.trechos)
 
     def buscar(self, pergunta: str, k: int = 4, limiar: float = 0.05) -> list[dict]:
         """Devolve até k trechos com similaridade acima do limiar, do mais para o menos parecido."""
         if not pergunta.strip():
             return []
-        notas = cosine_similarity(self.vetorizador.transform([pergunta]), self.matriz)[0]
+        pergunta = pergunta + " " + " ".join(v for k,v in {"marca":"fabricante", "preço":"preco_usd", "potência":"potencia_hp", "elétrico":"ELETRICO", "velocidade":"velocidade_kmh", "torque":"torque_nm"}.items() if k in pergunta.lower())
+        notas = 0.75*cosine_similarity(self.vetorizador.transform([pergunta]), self.matriz)[0] + 0.25*cosine_similarity(self.chars.transform([pergunta]), self.matriz_chars)[0]
         ordem = notas.argsort()[::-1][:k]
         return [{"trecho": self.trechos[i], "similaridade": round(float(notas[i]), 3)}
                 for i in ordem if notas[i] >= limiar]

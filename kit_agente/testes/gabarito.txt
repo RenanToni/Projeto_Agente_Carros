@@ -1,0 +1,74 @@
+== Métricas salvas: {'modelo': 'KNN', 'sklearn_version': '1.8.0', 'r2_teste': 0.91982, 'mae_teste': 31740.42, 'rmse_teste': 94119.88, 'rmse_cv': 414530.55, 'n_treino': 969, 'n_teste': 243, 'parametros': {'modelo__regressor__metric': 'euclidean', 'modelo__regressor__n_neighbors': 11, 'modelo__regressor__weights': 'uniform'}, 'auditoria': {'linhas_originais': 1218, 'duplicadas_removidas': 4, 'sem_preco_valido': 2, 'linhas_modelaveis': 1212, 'colunas_originais': 11, 'atributos_utilizados': 10, 'faixas_preco_original': 171, 'atributos_no_modelo_atual': 7}, 'erro_abs_p90': 46981.09}
+== Conferência da ponte legível -> modelo: {'ok': True, 'detalhes': []}
+== Dataset: 1212 linhas x 12 colunas | alvo: preco_usd | tarefa: regressão
+
+== Estatísticas numéricas
+        potencia_hp  velocidade_kmh  aceleracao_0_100_s  assentos  torque_nm    preco_usd
+count      1212.00         1212.00             1207.00   1208.00    1206.00      1212.00
+mean        307.80          216.54                7.57      4.86     437.54    138465.24
+std         223.06           53.03                3.32      1.50     295.93    712476.40
+min          26.00           80.00                1.90      1.00      45.00      4000.00
+25%         152.75          180.00                5.20      4.00     250.00     28000.00
+50%         255.00          200.00                7.10      5.00     370.00     42807.50
+75%         400.00          250.00                9.50      5.00     560.00     70000.00
+max        2488.00          500.00               35.00     20.00    3500.00  18000000.00
+
+== preco_usd por fabricante
+                    count        mean     median        min         max
+fabricante                                                            
+ACURA                 27    63259.26    50000.0    28000.0    157000.0
+ASTON MARTIN          11   752949.09   294000.0   142000.0   3200000.0
+AUDI                  21    82870.95    64000.0    35000.0    253290.0
+BENTLEY                1   311000.00   311000.0   311000.0    311000.0
+BMW                   41    67317.07    39000.0    26000.0    499000.0
+BUGATTI               10  5870000.00  4000000.0  3000000.0  18000000.0
+CADILLAC              20    62178.50    54095.0    34395.0    149990.0
+CHEVROLET             57    44627.19    43500.0    14395.0     82400.0
+FERRARI                9   512222.22   280000.0   210000.0   1700000.0
+FORD                  54    53457.69    44227.5    13500.0    500000.0
+GMC                   59    63293.47    60000.0    28700.0    112700.0
+HONDA                  7    29364.29    29400.0    15400.0     44000.0
+HYUNDAI               23    31495.61    25000.0    12400.0     55000.0
+JAGUAR LAND ROVER     40    72000.00    67500.0    40000.0    120000.0
+JEEP                  19    51439.21    44500.0    28345.0     91495.0
+KIA                   71    36014.08    34500.0    17000.0     65000.0
+LAMBORGHINI           24   650083.33   334500.0   211000.0   4500000.0
+MAHINDRA               3    18400.00    18400.0    16400.0     20400.0
+MARUTI SUZUKI          3    12066.67    11400.0    10400.0     14400.0
+MAZDA                 86    93825.58    22500.0     9000.0   6000000.0
+MERCEDES              21    84190.48    70000.0    46000.0    200000.0
+MITSUBISHI            60    28850.00    27500.0    11000.0     80000.0
+NISSAN               159    59194.59    35000.0    10000.0   1100000.0
+PEUGEOT               54    35416.67    35000.0    20000.0     60000.0
+PORSCHE               96   138389.58   113300.0    58000.0    750000.0
+ROLLS ROYCE           30   390400.00   377500.0   320000.0    515000.0
+TATA MOTORS           28    12507.14    10750.0     4000.0     25500.0
+TESLA                 10    87032.00    79195.0    40240.0    200000.0
+TOYOTA                49    42610.26    39900.0    18000.0    170000.0
+VOLKSWAGEN           107    36437.71    33000.0    12000.0    150000.0
+VOLVO                 12    97083.33    97500.0    55000.0    160000.0
+
+== preco_usd por combustivel
+                          count       mean   median      min         max
+combustivel                                                            
+DIESEL                     106   42736.93  35000.0   6200.0    160000.0
+ELETRICO                    96   68864.11  59997.5  11000.0    200000.0
+GASOLINA                   873  161403.86  42000.0   4000.0  18000000.0
+HIBRIDO                    104  129376.27  44325.0  15400.0   3200000.0
+HIBRIDO PLUG-IN              7  194657.14  41000.0  31100.0   1100000.0
+HYDROGEN                     3   46633.33  49500.0  38000.0     52400.0
+MISTO (DIESEL/GASOLINA)     23   35460.87  35000.0   8300.0     60000.0
+
+== Correlação com o alvo (numéricas)
+ potencia_hp           0.507
+velocidade_kmh        0.388
+aceleracao_0_100_s   -0.202
+assentos             -0.222
+torque_nm             0.349
+Name: preco_usd, dtype: float64
+
+== Previsões do modelo
+   potencia_hp  velocidade_kmh  aceleracao_0_100_s  assentos  torque_nm   fabricante      combustivel      previsao
+0        963.0           340.0                 2.5       2.0      800.0      FERRARI  HIBRIDO PLUG-IN  1.339000e+06
+1        563.0           250.0                 5.3       5.0      900.0  ROLLS ROYCE         GASOLINA  4.143636e+05
+2         77.5           165.0                10.5       5.0      120.0         FORD         GASOLINA  2.186000e+04

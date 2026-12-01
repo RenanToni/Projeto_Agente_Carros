@@ -1,6 +1,26 @@
 {
-  "modelo": "KNN (k=7, weights=distance)",
-  "r2_teste": 0.944,
-  "mae_teste": 247.5,
-  "sklearn_version": "1.9.1"
+  "modelo": "KNN",
+  "sklearn_version": "1.8.0",
+  "r2_teste": 0.91982,
+  "mae_teste": 31740.42,
+  "rmse_teste": 94119.88,
+  "rmse_cv": 414530.55,
+  "n_treino": 969,
+  "n_teste": 243,
+  "parametros": {
+    "modelo__regressor__metric": "euclidean",
+    "modelo__regressor__n_neighbors": 11,
+    "modelo__regressor__weights": "uniform"
+  },
+  "auditoria": {
+    "linhas_originais": 1218,
+    "duplicadas_removidas": 4,
+    "sem_preco_valido": 2,
+    "linhas_modelaveis": 1212,
+    "colunas_originais": 11,
+    "atributos_utilizados": 10,
+    "faixas_preco_original": 171,
+    "atributos_no_modelo_atual": 7
+  },
+  "erro_abs_p90": 46981.09
 }

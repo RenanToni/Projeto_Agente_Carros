@@ -1,30 +1,15 @@
-"""
-Comparação para o relatório: as MESMAS perguntas respondidas
-  (a) pelo Gemini "puro", só com a persona (sem RAG, sem modelo, sem verificação), e
-  (b) pelo agente completo de vocês.
-
-    python comparar_sem_rag.py            (usa a chave do .env; gasta ~3 chamadas por pergunta)
-
-Troquem as perguntas pelas do dataset de vocês e registrem as diferenças no relatório.
-"""
+"""Compara cinco perguntas idênticas com Gemini puro e agente completo; grava as respostas reais."""
+import json,time
 from dotenv import load_dotenv
-
 load_dotenv()
-from google.genai import types  # noqa: E402
-
-import agente  # noqa: E402
-
-PERGUNTAS = [
-    "Qual bairro tem o aluguel médio mais alto?",
-    "Qual a média de aluguel do dataset?",
-    "Quanto custa um apartamento de 80 m², 2 quartos e 1 vaga no Centro?",
-    "Qual variável mais influencia o aluguel?",
-    "Esse modelo é confiável?",
-]
-
-for p in PERGUNTAS:
-    puro = agente._gemini(agente.INSTRUCOES, [types.Content(role="user", parts=[types.Part(text=p)])])
-    completo = agente.responder(p, [])
-    print("=" * 80, "\nPERGUNTA:", p)
-    print("\n[SEM RAG]\n", puro)
-    print("\n[AGENTE COMPLETO]  etapas:", " · ".join(completo["etapas"]), "\n", completo["resposta"])
+import agente as A
+import ferramentas as F
+PERGUNTAS=['Qual é o preço médio dos carros do dataset?', 'Qual combustível tem maior preço médio?', 'Estime o preço de um Volkswagen a gasolina com 150 hp, 210 km/h, aceleração de 8,5 s, 5 assentos e 250 Nm.', 'Qual atributo tem maior correlação com preço?', 'Quais são o R², o MAE e as limitações do modelo?']
+def run():
+    saida=[]
+    for p in PERGUNTAS:
+        item={'pergunta':p}
+        try:item['sem_rag']=A._gemini('Você é um assistente acadêmico sobre Cars Datasets 2025. Responda em português e admita quando não tiver dados.',A.conteudo(p));item['com_rag']=A.responder(p,[])
+        except Exception as e:item['erro']=str(e)
+        item['avaliacao']='revisar contra gabarito; não inventar avaliação';saida.append(item);(F.BASE/'testes/comparacao_rag.json').write_text(json.dumps(saida,ensure_ascii=False,indent=2));print(p,flush=True)
+if __name__=='__main__':run()

@@ -1,5 +1,5 @@
-Grupo: Nome Completo 1; Nome Completo 2
-App: https://nome-do-app.onrender.com
-GitHub: https://github.com/usuario/repositorio
-Commit entregue (hash): abc1234
-Chave reserva para a apresentação: sim/não
+Grupo: Lucas Morozo e Renan Toniazzo
+App: [PREENCHER URL REAL DO RENDER]
+GitHub: [PREENCHER URL REAL DO REPOSITÓRIO]
+Hash do commit entregue: [PREENCHER HASH PUBLICADO NO RENDER]
+Há chave reserva? [SIM/NÃO — não incluir o valor da chave]

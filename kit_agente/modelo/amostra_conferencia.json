@@ -1,47 +1,98 @@
 [
- {
-  "entrada": {
-   "area_m2": 56.0,
-   "quartos": 1,
-   "vagas": 2,
-   "bairro": "Passo dos Fortes"
+  {
+    "entrada": {
+      "potencia_hp": 170.0,
+      "velocidade_kmh": 200.0,
+      "aceleracao_0_100_s": 9.4,
+      "assentos": 5.0,
+      "torque_nm": 275.0,
+      "fabricante": "GMC",
+      "combustivel": "GASOLINA"
+    },
+    "previsao_no_treino": 41054.545454545456
   },
-  "previsao_no_treino": 1809.959532771386
- },
- {
-  "entrada": {
-   "area_m2": 66.0,
-   "quartos": 4,
-   "vagas": 2,
-   "bairro": "Centro"
+  {
+    "entrada": {
+      "potencia_hp": 375.0,
+      "velocidade_kmh": 180.0,
+      "aceleracao_0_100_s": 6.4,
+      "assentos": 5.0,
+      "torque_nm": 637.0,
+      "fabricante": "JEEP",
+      "combustivel": "HIBRIDO"
+    },
+    "previsao_no_treino": 51157.727272727265
   },
-  "previsao_no_treino": 3564.6527382257773
- },
- {
-  "entrada": {
-   "area_m2": 31.0,
-   "quartos": 3,
-   "vagas": 1,
-   "bairro": "Centro"
+  {
+    "entrada": {
+      "potencia_hp": 759.0,
+      "velocidade_kmh": 350.0,
+      "aceleracao_0_100_s": 2.8,
+      "assentos": 2.0,
+      "torque_nm": 720.0,
+      "fabricante": "LAMBORGHINI",
+      "combustivel": "GASOLINA"
+    },
+    "previsao_no_treino": 867545.4545454546
   },
-  "previsao_no_treino": 1414.0
- },
- {
-  "entrada": {
-   "area_m2": 200.0,
-   "quartos": 1,
-   "vagas": 1,
-   "bairro": "Centro"
+  {
+    "entrada": {
+      "potencia_hp": 136.0,
+      "velocidade_kmh": 130.0,
+      "aceleracao_0_100_s": 9.0,
+      "assentos": 5.0,
+      "torque_nm": 260.0,
+      "fabricante": "PEUGEOT",
+      "combustivel": "ELETRICO"
+    },
+    "previsao_no_treino": 32435.909090909117
   },
-  "previsao_no_treino": 5467.677301813407
- },
- {
-  "entrada": {
-   "area_m2": 198.0,
-   "quartos": 1,
-   "vagas": 0,
-   "bairro": "Jardim Itália"
+  {
+    "entrada": {
+      "potencia_hp": 591.0,
+      "velocidade_kmh": 250.0,
+      "aceleracao_0_100_s": 4.8,
+      "assentos": 5.0,
+      "torque_nm": 850.0,
+      "fabricante": "ROLLS ROYCE",
+      "combustivel": "GASOLINA"
+    },
+    "previsao_no_treino": 399545.45454545453
   },
-  "previsao_no_treino": 4535.45239184054
- }
+  {
+    "entrada": {
+      "potencia_hp": 495.0,
+      "velocidade_kmh": 312.0,
+      "aceleracao_0_100_s": 3.0,
+      "assentos": 2.0,
+      "torque_nm": 637.0,
+      "fabricante": "CHEVROLET",
+      "combustivel": "GASOLINA"
+    },
+    "previsao_no_treino": 131935.9090909091
+  },
+  {
+    "entrada": {
+      "potencia_hp": 340.0,
+      "velocidade_kmh": 250.0,
+      "aceleracao_0_100_s": 5.3,
+      "assentos": 5.0,
+      "torque_nm": 450.0,
+      "fabricante": "JAGUAR LAND ROVER",
+      "combustivel": "GASOLINA"
+    },
+    "previsao_no_treino": 66818.18181818182
+  },
+  {
+    "entrada": {
+      "potencia_hp": 219.0,
+      "velocidade_kmh": 200.0,
+      "aceleracao_0_100_s": 7.5,
+      "assentos": 5.0,
+      "torque_nm": 400.0,
+      "fabricante": "TOYOTA",
+      "combustivel": "HIBRIDO"
+    },
+    "previsao_no_treino": 34206.13636363635
+  }
 ]

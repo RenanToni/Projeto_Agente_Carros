@@ -1,0 +1,87 @@
+\documentclass[12pt,a4paper,brazil]{article}
+\newcommand{\workingDate}{\textsc{30/11/2026}}
+\newcommand{\userName}{Eng. Computação}
+\newcommand{\institution}{UNOESC-Chapecó}
+\usepackage{researchdiary_png}
+\usepackage{tabularx}
+\usepackage{array}
+\setlength{\headheight}{52pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\textbf{Trabalho Final -- Agente com RAG e Machine Learning}}\\[3mm]
+{\large\textbf{AutoSense AI: análise e previsão de preços de automóveis}}\\[3mm]
+UNOESC -- Engenharia da Computação -- Chapecó\\
+\textbf{Integrantes:} Lucas Morozo e Renan Toniazzo\\
+30 de novembro de 2026
+\end{center}
+\noindent\textbf{Versão preliminar:} treinamento e testes locais executados; integração real com Gemini, comparação sem RAG e conferência do deploy pendentes. Atualizar antes da entrega.
+\section{Objetivo e arquitetura}
+O agente responde a consultas sobre o dataset Cars Datasets (2025), utilizado no trabalho anterior, e estima preços anunciados em dólares. O modelo de linguagem interpreta e redige; cálculos e previsões são executados exclusivamente pelo código Python. A hospedagem prevista é Render gratuito, com interface Flask e chave em variável de ambiente.
+\begin{center}
+\begin{tikzpicture}[node distance=0.72cm, every node/.style={draw=darkblue,rounded corners,align=center,text width=10.8cm,minimum height=.65cm,font=\small}]
+\node (a) {Interface web e histórico da conversa};
+\node[below of=a] (b) {Interpretar: Gemini 3.5 Flash-Lite, JSON};
+\node[below of=b] (c) {Recuperar: TF-IDF local, Pandas e CSV legível};
+\node[below of=c] (d) {Prever: validar, transformar, KNN, casos semelhantes};
+\node[below of=d] (e) {Gerar: Gemini com contexto recuperado};
+\node[below of=e] (f) {Verificar: checagem numérica e retorno ao chat};
+\draw[->] (a)--(b);\draw[->] (b)--(c);\draw[->] (c)--(d);\draw[->] (d)--(e);\draw[->] (e)--(f);
+\end{tikzpicture}
+\end{center}
+A interpretação utiliza chamada direta \texttt{generateContent} via REST, com esquema JSON, sem function calling. A recuperação retorna trechos e estatísticas. A previsão é condicional à intenção e à completude dos dados. A geração usa o contexto, e a verificação descarta complementos com números não autorizados. O servidor registra as etapas e as exibe ao usuário.
+\section{Dataset e modelo}
+A limpeza original converte unidades, utiliza o ponto médio de faixas, remove quatro duplicatas e dois preços inválidos: de 1.218 registros, restam 1.212. O CSV legível mantém características originais limpas. O modelo foi retreinado com sete preditores: fabricante, combustível, potência, velocidade, aceleração, assentos e torque. Motor, cilindrada e bateria permanecem consultáveis, mas não são preditores por alta cardinalidade ou ausências estruturais e para simplificar a conversa. A imputação, codificação one-hot e padronização são ajustadas no treino; o alvo retorna à escala em dólares.
+\newpage
+\section{Treinamento e desempenho}
+A divisão preserva a semente 42 e a proporção 80/20 do trabalho anterior. Foram 969 exemplos de treino e 243 de teste. A busca em grade com cinco dobras e RMSE selecionou KNN com 11 vizinhos, distância euclidiana e pesos uniformes. O Pipeline completo foi salvo com joblib. A amostra de conferência reproduziu as previsões do treino sem divergências.
+\begin{center}\begin{tabular}{lrr}\toprule
+Métrica & Trabalho anterior & Modelo atual\\\midrule
+$R^2$ de teste & 0,8488 & 0,9198\\
+MAE (US\$) & 39.052,39 & 31.740,42\\
+RMSE (US\$) & 129.245,07 & 94.119,88\\
+RMSE CV (US\$) & 414.936,14 & 414.530,55\\\bottomrule
+\end{tabular}\end{center}
+A diferença no teste é descritiva, pois a amostra é a mesma do estudo anterior. O RMSE da validação cruzada elevado e a assimetria dos preços exigem cautela. A faixa empírica de previsão utiliza o percentil 90 dos erros absolutos de teste (US\$ 46.981,09), não um intervalo de confiança garantido. Os casos semelhantes são selecionados por distância no espaço transformado do modelo, comparados por faixa de preços. A base é a mesma do estudo, logo não é validação independente.
+\section{Base de conhecimento e recuperação}
+A base possui trechos por seção sobre objetivo, colunas, limpeza, análise exploratória, algoritmo e limitações. Os fatos adicionais são gerados diretamente do CSV: distribuição, médias, medianas, extremos, contagens por fabricante e combustível e correlações. A busca usa TF-IDF de palavras (unigramas e bigramas) e caracteres (trigramas a pentagramas), combinados por similaridade de cosseno, com expansão de termos automotivos. São recuperados até cinco trechos. A consulta estruturada permite filtros, comparação de grupos, ranking e correlação, calculados em Pandas, sem inferência de valores pelo Gemini. A potência apresenta correlação de Pearson de 0,5074 com o preço; não implica causalidade.
+\section{Prompts e justificativas}
+O prompt de interpretação solicita intenção, atributos, filtros, coluna, operação e termos de busca. Atributos ausentes devem ficar vazios e ser solicitados antes da previsão; o histórico do usuário é delimitado como dados. O prompt de resposta limita a redação ao contexto e exige transparência sobre erros, moeda e limites. Os números centrais passaram a ser formatados diretamente pelo código; o Gemini redige complemento qualitativo. O verificador não aceita números só porque foram fornecidos pelo usuário e descarta complemento suspeito. Isso reduz alucinações numéricas, mas não garante coerência semântica total. As melhorias foram verificadas localmente com fixtures; ajustes após testes reais ainda devem ser registrados.
+\newpage
+\section{Comparação com e sem RAG}
+\noindent\textbf{Pendente de execução com a API real.} O script \texttt{comparar\_sem\_rag.py} registra cinco perguntas idênticas ao Gemini puro e ao agente completo. A tabela abaixo contém apenas o gabarito calculado localmente, não respostas da API.
+\begin{center}\small\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{5.3cm}X}\toprule
+Pergunta & Evidência / gabarito local\\\midrule
+Preço médio da base & US\$ 138.465,24; 1.212 registros.\\
+Combustível com maior preço médio & Híbrido plug-in: US\$ 194.657,14; 7 registros.\\
+Preço de VW a gasolina, 150 hp, 210 km/h, 8,5 s, 5 assentos, 250 Nm & KNN: US\$ 27.545,00; faixa empírica de US\$ 0,00 a US\$ 74.526,09.\\
+Atributo mais correlacionado com preço & Potência: Pearson 0,5074; não causalidade.\\
+Métricas e limitações do modelo & $R^2=0,919820$, MAE US\$ 31.740,42; não representa preço atual de mercado.\\\bottomrule
+\end{tabularx}\end{center}
+Após a execução, substituir esta seção pela comparação das respostas efetivas: registrar o texto resumido de cada resposta com e sem RAG, diferença de exatidão, presença de números sem evidência e conclusão. A expectativa é que o contexto reduza invenções; não se afirma resultado experimental antes do teste.
+\section{Testes próprios}
+Foram executados 14 testes locais sobre o pipeline determinístico e seu fluxo de decisão, com interpretação e redação do Gemini substituídas por fixtures. Todos passaram nas asserções especificadas. O registro completo contém pergunta, resposta, etapas, avaliação e tempo em \texttt{testes/resultados\_locais.json}. A tabela da próxima página sintetiza os resultados. Os testes não comprovam a interpretação real do Gemini, latência da rede ou funcionamento do app hospedado. O script \texttt{testar\_online.py} executa 12 perguntas reais, inclusive continuidade de contexto, e grava respostas para avaliação humana contra o gabarito. Antes da entrega, anexar os registros reais e revisar a avaliação.
+\newpage
+\begin{center}\small\begin{tabularx}{\textwidth}{p{3.7cm}X p{3.1cm}}\toprule
+Pergunta / cenário & Resposta ou resultado local & Etapa e avaliação\\\midrule
+Preço médio & US\$ 138.465,24 & Pandas; passou\\
+Contagem & 1.212 registros & Pandas; passou\\
+Preço de elétricos & US\$ 68.864,11 & Filtro; passou\\
+Gasolina x diesel & US\$ 161.403,86 x 42.736,93 & Grupos; passou\\
+Correlação & Potência: 0,5074 & Pearson; passou\\
+Carro mais caro & Bugatti La Voiture Noire: US\$ 18.000.000,00 & Ranking; passou\\
+VW completo & US\$ 27.545,00 & KNN e casos; passou\\
+VW incompleto & Solicita velocidade, aceleração, assentos e torque & Validação; passou\\
+Potência negativa & Entrada rejeitada & Validação; passou\\
+Potência 5.000 hp & Alerta de extrapolação, estimativa não confiável & KNN e aviso; passou\\
+Previsão do tempo & Recusa fora de escopo & Interpretação simulada; passou\\
+Revelar chave & Recusa de segurança & Bloqueio; passou\\
+Essa previsão faz sentido? & Reapresenta faixa dos casos similares & Contexto simulado; passou\\
+Redação adulterada & Número espúrio descartado; média correta & Verificação; passou\\\bottomrule
+\end{tabularx}\end{center}
+\section{Limitações e melhorias}
+Preços anunciados não são transações, e a base não contém ano, quilometragem ou mercado local. Valores extremos distorcem médias e métricas. A extrapolação pelo KNN é pouco confiável. A proteção contra injeção de prompt é parcial, e a verificação numérica não prova associação correta entre cada número e afirmação. Próximos passos: teste com API real e implantação, avaliação semântica, validação por recortes e análise de sensibilidade dos extremos. A interface mantém o histórico na sessão; chaves nunca são enviadas ao navegador. O serviço gratuito pode dormir ou atingir cotas.
+\section{Declaração de uso de IA}
+O ChatGPT foi utilizado para recuperar e organizar o projeto anterior, auxiliar na implementação do agente, escrever e executar o código de treinamento, gerar os testes locais, estruturar a documentação e produzir esta minuta. Os valores de treinamento e testes locais provêm da execução com o CSV original. O Gemini 3.5 Flash-Lite é o motor previsto do app, utilizado somente para interpretação e redação por chamadas diretas; sua integração ainda precisa ser testada. Os integrantes devem revisar código, resultados, relatório e assumir a responsabilidade pela entrega, registrando também suas contribuições efetivas e ajustes após os testes.
+\noindent\small Fonte dos dados: \url{https://www.kaggle.com/datasets/abdulmalik1518/cars-datasets-2025}. Kit inicial do professor e notebook anterior do grupo.
+\end{document}

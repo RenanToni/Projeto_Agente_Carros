@@ -1,1501 +1,1213 @@
-area_m2,quartos,vagas,bairro,aluguel
-177.0,4,2,Presidente Médici,4170.0
-113.0,3,1,Jardim Itália,3515.0
-193.0,4,2,Presidente Médici,3955.0
-162.0,4,2,Passo dos Fortes,4278.0
-48.0,3,0,Passo dos Fortes,1339.0
-215.0,2,1,Efapi,3434.0
-175.0,3,0,Efapi,3349.0
-179.0,2,1,Presidente Médici,3634.0
-54.0,3,0,Centro,2456.0
-116.0,4,2,Centro,4797.0
-100.0,2,0,Efapi,1472.0
-206.0,3,1,Presidente Médici,3834.0
-152.0,1,0,Presidente Médici,3181.0
-186.0,3,2,Passo dos Fortes,4196.0
-114.0,2,2,Passo dos Fortes,3065.0
-73.0,2,2,Centro,2763.0
-135.0,3,1,Efapi,2876.0
-42.0,1,0,Centro,1200.0
-187.0,3,2,Presidente Médici,4169.0
-150.0,3,1,Presidente Médici,3301.0
-174.0,2,2,Efapi,3281.0
-97.0,1,2,Efapi,1740.0
-214.0,2,1,Efapi,3919.0
-200.0,1,2,Jardim Itália,4749.0
-178.0,2,2,Passo dos Fortes,4171.0
-67.0,3,1,Presidente Médici,2579.0
-119.0,1,0,Passo dos Fortes,2730.0
-38.0,3,0,Presidente Médici,1470.0
-59.0,1,1,Passo dos Fortes,1471.0
-160.0,4,1,Efapi,2966.0
-172.0,3,0,Jardim Itália,4285.0
-214.0,2,0,Presidente Médici,4237.0
-92.0,3,2,Presidente Médici,2292.0
-100.0,1,2,Jardim Itália,2717.0
-119.0,1,0,Efapi,1992.0
-66.0,4,1,Centro,2931.0
-55.0,4,0,Passo dos Fortes,1683.0
-120.0,1,2,Efapi,2342.0
-73.0,2,2,Passo dos Fortes,1951.0
-157.0,1,2,Efapi,2735.0
-113.0,2,1,Efapi,2112.0
-188.0,2,1,Efapi,3585.0
-163.0,2,2,Efapi,3167.0
-89.0,3,1,Presidente Médici,2234.0
-188.0,1,1,Passo dos Fortes,3963.0
-183.0,4,2,Passo dos Fortes,4618.0
-104.0,3,1,Centro,3713.0
-85.0,4,2,Passo dos Fortes,3008.0
-160.0,1,1,Centro,4636.0
-57.0,3,2,Efapi,1779.0
-68.0,4,0,Passo dos Fortes,2244.0
-31.0,1,0,Centro,895.0
-180.0,4,0,Efapi,3389.0
-156.0,2,1,Efapi,3157.0
-164.0,4,2,Jardim Itália,5286.0
-178.0,2,0,Jardim Itália,4559.0
-117.0,4,0,Centro,4263.0
-138.0,1,2,Presidente Médici,2796.0
-57.0,2,2,Presidente Médici,1872.0
-52.0,2,1,Efapi,1607.0
-157.0,1,1,Passo dos Fortes,3484.0
-120.0,2,1,Presidente Médici,2531.0
-137.0,2,0,Efapi,2868.0
-175.0,1,0,Centro,4647.0
-151.0,3,2,Efapi,3412.0
-135.0,3,1,Efapi,2927.0
-136.0,4,2,Efapi,3299.0
-88.0,3,2,Efapi,2106.0
-36.0,1,0,Centro,1388.0
-113.0,1,0,Jardim Itália,3452.0
-71.0,2,2,Centro,2793.0
-108.0,2,0,Presidente Médici,2217.0
-192.0,1,1,Presidente Médici,3386.0
-74.0,4,2,Presidente Médici,2301.0
-41.0,3,2,Jardim Itália,2604.0
-83.0,3,2,Centro,3347.0
-86.0,1,0,Efapi,1410.0
-156.0,4,0,Centro,4744.0
-136.0,1,0,Passo dos Fortes,2509.0
-179.0,2,0,Presidente Médici,2923.0
-156.0,2,0,Jardim Itália,4128.0
-107.0,4,2,Efapi,3493.0
-185.0,2,0,Efapi,3164.0
-62.0,1,2,Jardim Itália,1655.0
-34.0,2,1,Presidente Médici,1388.0
-47.0,2,1,Presidente Médici,1192.0
-167.0,1,0,Passo dos Fortes,3581.0
-118.0,1,0,Passo dos Fortes,2303.0
-61.0,1,1,Efapi,1141.0
-125.0,2,0,Presidente Médici,2431.0
-59.0,2,2,Efapi,1823.0
-162.0,2,0,Jardim Itália,4042.0
-115.0,3,0,Centro,3683.0
-102.0,1,2,Passo dos Fortes,2396.0
-87.0,4,1,Efapi,2016.0
-150.0,4,0,Presidente Médici,3429.0
-99.0,1,2,Presidente Médici,1706.0
-47.0,2,0,Jardim Itália,1504.0
-52.0,1,2,Presidente Médici,1581.0
-213.0,2,2,Efapi,4066.0
-203.0,2,2,Efapi,3984.0
-163.0,1,2,Jardim Itália,4237.0
-81.0,1,0,Passo dos Fortes,2000.0
-214.0,2,2,Centro,6592.0
-178.0,3,0,Jardim Itália,4856.0
-166.0,2,1,Presidente Médici,3533.0
-115.0,4,0,Centro,4332.0
-82.0,2,1,Presidente Médici,1831.0
-48.0,4,2,Presidente Médici,1666.0
-201.0,1,1,Presidente Médici,3748.0
-117.0,3,0,Jardim Itália,3564.0
-68.0,4,0,Passo dos Fortes,2497.0
-88.0,1,2,Passo dos Fortes,1960.0
-140.0,4,1,Presidente Médici,3103.0
-64.0,2,1,Centro,2588.0
-193.0,2,1,Centro,5590.0
-174.0,3,0,Jardim Itália,4187.0
-167.0,3,1,Efapi,3439.0
-112.0,1,1,Passo dos Fortes,1983.0
-149.0,4,2,Efapi,3199.0
-141.0,3,1,Efapi,3286.0
-153.0,4,2,Passo dos Fortes,4570.0
-46.0,2,2,Jardim Itália,1722.0
-109.0,3,0,Passo dos Fortes,2630.0
-38.0,2,1,Centro,1852.0
-124.0,4,1,Efapi,3346.0
-93.0,4,0,Centro,3487.0
-57.0,4,0,Jardim Itália,2312.0
-50.0,3,2,Efapi,2096.0
-142.0,4,1,Efapi,3082.0
-62.0,2,0,Centro,2362.0
-206.0,2,0,Passo dos Fortes,3839.0
-140.0,4,0,Jardim Itália,4181.0
-96.0,1,0,Passo dos Fortes,1563.0
-142.0,3,0,Presidente Médici,2712.0
-34.0,1,2,Centro,1860.0
-212.0,3,2,Centro,6638.0
-122.0,2,1,Presidente Médici,2509.0
-179.0,2,1,Centro,5081.0
-46.0,2,2,Passo dos Fortes,1633.0
-122.0,2,2,Efapi,2673.0
-123.0,2,0,Centro,3910.0
-208.0,2,2,Passo dos Fortes,3948.0
-139.0,3,0,Jardim Itália,3694.0
-120.0,4,0,Centro,4306.0
-81.0,3,1,Jardim Itália,2841.0
-93.0,3,2,Passo dos Fortes,2885.0
-129.0,4,0,Presidente Médici,3057.0
-113.0,4,0,Centro,4020.0
-34.0,1,0,Jardim Itália,903.0
-187.0,3,1,Centro,5738.0
-200.0,1,2,Jardim Itália,5339.0
-57.0,1,0,Presidente Médici,965.0
-135.0,4,0,Efapi,2900.0
-51.0,1,0,Centro,1623.0
-158.0,4,0,Presidente Médici,3850.0
-83.0,4,0,Centro,3292.0
-155.0,4,1,Presidente Médici,3813.0
-168.0,3,1,Presidente Médici,3867.0
-176.0,4,1,Efapi,3680.0
-50.0,1,2,Efapi,1231.0
-204.0,4,1,Efapi,4042.0
-74.0,1,0,Efapi,1281.0
-37.0,2,1,Centro,2031.0
-135.0,1,0,Efapi,2336.0
-100.0,2,2,Presidente Médici,2453.0
-188.0,3,0,Efapi,3233.0
-184.0,2,0,Presidente Médici,3189.0
-90.0,4,2,Jardim Itália,4112.0
-211.0,3,1,Presidente Médici,4211.0
-85.0,3,0,Passo dos Fortes,2086.0
-128.0,4,2,Efapi,3472.0
-79.0,2,0,Jardim Itália,2377.0
-208.0,2,2,Efapi,4058.0
-61.0,4,2,Passo dos Fortes,2423.0
-39.0,3,1,Passo dos Fortes,1552.0
-113.0,3,1,Presidente Médici,2625.0
-219.0,2,1,Passo dos Fortes,4276.0
-199.0,1,1,Presidente Médici,3589.0
-172.0,1,0,Jardim Itália,4089.0
-199.0,1,0,Efapi,3720.0
-200.0,1,0,Jardim Itália,4641.0
-129.0,3,2,Centro,4050.0
-90.0,1,0,Jardim Itália,2221.0
-177.0,3,1,Centro,6241.0
-156.0,4,2,Jardim Itália,5218.0
-101.0,4,2,Efapi,2499.0
-48.0,2,0,Jardim Itália,1785.0
-172.0,1,0,Centro,4332.0
-80.0,4,2,Passo dos Fortes,2462.0
-208.0,1,0,Jardim Itália,4706.0
-76.0,3,0,Centro,2882.0
-53.0,3,2,Efapi,1286.0
-188.0,1,2,Centro,5105.0
-59.0,3,2,Efapi,1849.0
-64.0,1,2,Efapi,1396.0
-144.0,1,0,Presidente Médici,2657.0
-196.0,4,0,Efapi,3545.0
-67.0,4,0,Centro,3157.0
-89.0,2,0,Centro,2542.0
-178.0,4,2,Jardim Itália,5887.0
-215.0,4,0,Jardim Itália,5415.0
-125.0,4,1,Efapi,2642.0
-57.0,1,2,Centro,2313.0
-33.0,2,2,Centro,2379.0
-74.0,3,0,Jardim Itália,2577.0
-55.0,4,1,Presidente Médici,2094.0
-159.0,4,1,Presidente Médici,3642.0
-53.0,2,2,Efapi,1285.0
-126.0,1,1,Presidente Médici,2306.0
-162.0,4,0,Centro,4984.0
-140.0,2,2,Presidente Médici,2722.0
-68.0,2,2,Passo dos Fortes,2184.0
-183.0,4,1,Efapi,3522.0
-166.0,3,0,Presidente Médici,3444.0
-170.0,2,1,Presidente Médici,3041.0
-55.0,1,2,Passo dos Fortes,1674.0
-54.0,2,2,Centro,2351.0
-206.0,4,1,Centro,6950.0
-106.0,2,0,Jardim Itália,2971.0
-87.0,3,1,Efapi,2431.0
-123.0,2,2,Efapi,2424.0
-156.0,4,2,Presidente Médici,3765.0
-212.0,4,0,Efapi,3848.0
-84.0,3,0,Efapi,1819.0
-206.0,4,1,Presidente Médici,4334.0
-35.0,3,0,Passo dos Fortes,1199.0
-135.0,2,2,Presidente Médici,2657.0
-150.0,3,0,Centro,4304.0
-50.0,4,1,Passo dos Fortes,1495.0
-57.0,4,2,Passo dos Fortes,2122.0
-110.0,1,2,Presidente Médici,2488.0
-214.0,3,2,Centro,6299.0
-143.0,1,0,Centro,3470.0
-207.0,3,2,Presidente Médici,4800.0
-183.0,3,1,Presidente Médici,3642.0
-119.0,2,0,Jardim Itália,3251.0
-179.0,4,1,Efapi,3902.0
-33.0,4,1,Jardim Itália,2294.0
-51.0,1,1,Efapi,765.0
-188.0,1,0,Presidente Médici,3213.0
-181.0,1,1,Centro,4574.0
-74.0,4,1,Jardim Itália,3626.0
-131.0,3,0,Efapi,2243.0
-145.0,3,2,Jardim Itália,4202.0
-195.0,4,0,Efapi,3573.0
-145.0,4,2,Presidente Médici,3199.0
-108.0,1,0,Passo dos Fortes,2532.0
-101.0,1,2,Centro,3883.0
-111.0,2,1,Centro,3496.0
-154.0,2,0,Presidente Médici,2615.0
-195.0,3,0,Centro,5192.0
-116.0,1,2,Efapi,2232.0
-77.0,2,2,Passo dos Fortes,2167.0
-75.0,1,0,Efapi,1197.0
-172.0,1,1,Centro,4815.0
-185.0,1,1,Presidente Médici,3483.0
-50.0,1,0,Presidente Médici,1116.0
-43.0,3,1,Presidente Médici,1455.0
-143.0,2,2,Jardim Itália,3845.0
-58.0,2,2,Centro,2737.0
-187.0,2,2,Passo dos Fortes,4229.0
-89.0,3,0,Efapi,2221.0
-57.0,4,0,Jardim Itália,2629.0
-205.0,3,1,Passo dos Fortes,4265.0
-61.0,3,0,Centro,2136.0
-84.0,3,1,Presidente Médici,2009.0
-59.0,3,0,Centro,2182.0
-52.0,1,0,Efapi,1197.0
-34.0,4,0,Presidente Médici,1539.0
-41.0,1,0,Passo dos Fortes,1263.0
-63.0,2,2,Presidente Médici,1894.0
-40.0,3,0,Passo dos Fortes,1522.0
-142.0,2,2,Jardim Itália,4399.0
-159.0,1,0,Passo dos Fortes,3229.0
-105.0,4,0,Centro,3919.0
-90.0,1,1,Centro,3138.0
-126.0,1,2,Presidente Médici,2619.0
-196.0,4,0,Centro,6037.0
-192.0,3,0,Efapi,3366.0
-38.0,1,2,Centro,1923.0
-64.0,4,1,Efapi,2291.0
-75.0,4,1,Passo dos Fortes,2517.0
-77.0,1,2,Centro,3022.0
-139.0,2,2,Passo dos Fortes,2869.0
-109.0,2,1,Jardim Itália,3157.0
-39.0,1,1,Centro,1518.0
-101.0,1,0,Centro,2610.0
-130.0,1,0,Efapi,2797.0
-49.0,1,1,Jardim Itália,1558.0
-188.0,2,0,Passo dos Fortes,3782.0
-40.0,2,2,Presidente Médici,1428.0
-206.0,1,2,Centro,5329.0
-49.0,2,0,Presidente Médici,1054.0
-190.0,1,1,Centro,5443.0
-202.0,4,0,Presidente Médici,4015.0
-216.0,1,1,Centro,5622.0
-182.0,4,0,Jardim Itália,5459.0
-178.0,3,1,Efapi,3849.0
-152.0,4,1,Centro,5416.0
-178.0,3,1,Efapi,3400.0
-56.0,2,1,Centro,2219.0
-132.0,3,0,Centro,4019.0
-128.0,2,2,Passo dos Fortes,2915.0
-193.0,1,2,Efapi,3210.0
-118.0,2,2,Efapi,2382.0
-103.0,2,1,Jardim Itália,2782.0
-152.0,1,2,Centro,4126.0
-81.0,1,1,Efapi,1660.0
-57.0,4,2,Centro,3280.0
-121.0,3,0,Passo dos Fortes,3353.0
-109.0,2,0,Efapi,1926.0
-74.0,4,1,Centro,3465.0
-100.0,1,1,Centro,3089.0
-100.0,2,2,Jardim Itália,3129.0
-92.0,4,0,Centro,3772.0
-102.0,3,2,Presidente Médici,2845.0
-160.0,2,0,Jardim Itália,4138.0
-86.0,2,1,Passo dos Fortes,2164.0
-210.0,1,2,Efapi,3642.0
-204.0,1,1,Presidente Médici,3350.0
-121.0,1,2,Jardim Itália,3144.0
-92.0,4,2,Centro,3916.0
-132.0,3,2,Jardim Itália,3902.0
-191.0,2,1,Jardim Itália,5052.0
-154.0,4,1,Centro,5634.0
-183.0,1,0,Centro,4557.0
-131.0,1,1,Presidente Médici,2580.0
-150.0,2,2,Centro,4547.0
-85.0,4,1,Presidente Médici,2363.0
-170.0,3,1,Centro,5214.0
-68.0,4,0,Presidente Médici,2152.0
-162.0,1,1,Efapi,2674.0
-194.0,4,0,Centro,6317.0
-55.0,1,2,Centro,2099.0
-147.0,1,1,Centro,3990.0
-48.0,3,0,Passo dos Fortes,1301.0
-168.0,1,0,Centro,4483.0
-46.0,4,2,Jardim Itália,2849.0
-208.0,4,2,Presidente Médici,4662.0
-56.0,3,2,Efapi,2360.0
-212.0,2,0,Jardim Itália,5537.0
-182.0,1,0,Presidente Médici,3097.0
-143.0,3,0,Presidente Médici,2912.0
-179.0,3,2,Centro,5966.0
-181.0,4,2,Presidente Médici,3947.0
-210.0,3,2,Passo dos Fortes,5182.0
-78.0,1,0,Jardim Itália,2075.0
-142.0,1,0,Passo dos Fortes,2870.0
-48.0,4,2,Presidente Médici,2173.0
-147.0,1,2,Efapi,3198.0
-63.0,4,2,Centro,3410.0
-137.0,1,0,Centro,3638.0
-139.0,3,0,Jardim Itália,4280.0
-119.0,4,0,Presidente Médici,3070.0
-129.0,2,2,Efapi,2624.0
-175.0,1,2,Presidente Médici,3385.0
-182.0,4,1,Centro,6064.0
-124.0,1,0,Centro,3441.0
-144.0,3,2,Passo dos Fortes,3363.0
-207.0,4,0,Presidente Médici,3868.0
-53.0,3,2,Jardim Itália,2255.0
-52.0,1,2,Presidente Médici,1150.0
-47.0,4,2,Efapi,1714.0
-155.0,1,2,Jardim Itália,4239.0
-110.0,3,1,Passo dos Fortes,2868.0
-177.0,3,1,Jardim Itália,4988.0
-158.0,2,0,Centro,4208.0
-93.0,2,2,Centro,3305.0
-201.0,1,2,Centro,5855.0
-175.0,4,0,Jardim Itália,5129.0
-81.0,1,2,Centro,2611.0
-99.0,2,0,Jardim Itália,2779.0
-90.0,3,1,Presidente Médici,2845.0
-60.0,3,0,Centro,2466.0
-58.0,3,1,Jardim Itália,2196.0
-208.0,3,1,Centro,6266.0
-113.0,3,1,Centro,4024.0
-103.0,4,2,Passo dos Fortes,3176.0
-169.0,2,2,Efapi,3309.0
-135.0,4,1,Efapi,2708.0
-208.0,4,2,Centro,6650.0
-178.0,4,1,Presidente Médici,3908.0
-121.0,4,0,Centro,4249.0
-102.0,4,0,Efapi,2269.0
-217.0,1,0,Passo dos Fortes,4112.0
-166.0,4,2,Passo dos Fortes,4363.0
-211.0,3,1,Presidente Médici,4478.0
-53.0,2,1,Efapi,1364.0
-192.0,3,1,Presidente Médici,4047.0
-151.0,2,2,Presidente Médici,3085.0
-53.0,3,1,Efapi,1744.0
-142.0,4,0,Efapi,3117.0
-160.0,1,0,Passo dos Fortes,3346.0
-32.0,2,1,Passo dos Fortes,1434.0
-116.0,4,1,Centro,4559.0
-187.0,2,2,Passo dos Fortes,4201.0
-86.0,4,1,Centro,3744.0
-117.0,1,2,Passo dos Fortes,2982.0
-114.0,3,1,Jardim Itália,3415.0
-87.0,4,1,Passo dos Fortes,2589.0
-205.0,4,1,Presidente Médici,4428.0
-178.0,1,1,Efapi,3193.0
-51.0,4,2,Jardim Itália,2528.0
-219.0,2,0,Jardim Itália,5312.0
-197.0,2,1,Jardim Itália,5048.0
-84.0,2,0,Presidente Médici,1257.0
-189.0,3,2,Presidente Médici,4006.0
-50.0,3,2,Passo dos Fortes,1971.0
-220.0,2,1,Jardim Itália,5528.0
-156.0,1,2,Jardim Itália,4456.0
-154.0,4,1,Passo dos Fortes,3648.0
-47.0,1,0,Centro,1273.0
-200.0,1,1,Centro,4787.0
-36.0,3,2,Efapi,1374.0
-76.0,2,0,Centro,2423.0
-57.0,3,0,Efapi,1382.0
-178.0,4,0,Centro,5952.0
-68.0,1,2,Jardim Itália,2416.0
-203.0,2,1,Centro,5870.0
-155.0,3,2,Presidente Médici,3417.0
-37.0,4,2,Efapi,1979.0
-31.0,3,1,Centro,2004.0
-40.0,2,2,Presidente Médici,1217.0
-145.0,3,0,Jardim Itália,3603.0
-182.0,4,0,Presidente Médici,3738.0
-75.0,2,1,Jardim Itália,2625.0
-191.0,4,1,Passo dos Fortes,5187.0
-41.0,4,0,Presidente Médici,1580.0
-182.0,2,0,Centro,4906.0
-206.0,1,0,Jardim Itália,4453.0
-177.0,4,2,Presidente Médici,4229.0
-163.0,1,2,Efapi,2571.0
-189.0,2,2,Efapi,3760.0
-38.0,1,1,Presidente Médici,1207.0
-68.0,3,1,Centro,3017.0
-54.0,2,2,Jardim Itália,2143.0
-126.0,3,1,Efapi,2860.0
-172.0,4,0,Centro,5572.0
-150.0,4,1,Efapi,3103.0
-192.0,4,2,Jardim Itália,6242.0
-59.0,1,1,Efapi,1180.0
-170.0,2,2,Passo dos Fortes,4114.0
-67.0,1,2,Jardim Itália,1575.0
-81.0,4,0,Centro,3637.0
-165.0,3,2,Presidente Médici,4039.0
-216.0,2,1,Efapi,3890.0
-146.0,3,1,Presidente Médici,3342.0
-40.0,3,0,Centro,2124.0
-147.0,2,1,Centro,4329.0
-38.0,2,0,Presidente Médici,1202.0
-198.0,1,0,Jardim Itália,4375.0
-165.0,2,2,Jardim Itália,4444.0
-63.0,2,0,Presidente Médici,1752.0
-47.0,4,1,Passo dos Fortes,2270.0
-65.0,4,0,Centro,2753.0
-216.0,4,0,Efapi,3971.0
-117.0,1,1,Presidente Médici,2121.0
-179.0,4,2,Efapi,4078.0
-151.0,2,2,Passo dos Fortes,3328.0
-139.0,2,1,Centro,4385.0
-58.0,4,1,Passo dos Fortes,2411.0
-210.0,4,2,Efapi,4347.0
-87.0,1,0,Centro,2704.0
-140.0,2,2,Centro,4487.0
-163.0,3,0,Passo dos Fortes,3631.0
-153.0,3,0,Efapi,2734.0
-209.0,2,1,Centro,6251.0
-58.0,3,0,Passo dos Fortes,1602.0
-127.0,4,2,Centro,5010.0
-107.0,1,2,Centro,3406.0
-120.0,3,1,Centro,3908.0
-53.0,3,2,Passo dos Fortes,1912.0
-55.0,4,2,Jardim Itália,3166.0
-83.0,2,2,Efapi,2051.0
-88.0,1,2,Efapi,1613.0
-111.0,3,1,Efapi,2565.0
-146.0,3,0,Efapi,2835.0
-151.0,2,2,Presidente Médici,4084.0
-108.0,4,1,Efapi,2727.0
-108.0,4,2,Presidente Médici,2878.0
-71.0,1,2,Jardim Itália,2621.0
-142.0,4,0,Jardim Itália,3807.0
-90.0,1,1,Passo dos Fortes,2074.0
-37.0,2,0,Presidente Médici,1548.0
-109.0,1,0,Jardim Itália,2625.0
-120.0,2,2,Presidente Médici,2285.0
-73.0,4,2,Efapi,2174.0
-139.0,2,2,Centro,4902.0
-137.0,3,2,Centro,4922.0
-163.0,1,1,Jardim Itália,3827.0
-153.0,3,1,Passo dos Fortes,3513.0
-154.0,2,2,Efapi,2947.0
-90.0,3,1,Efapi,2258.0
-180.0,4,1,Efapi,4092.0
-134.0,3,0,Jardim Itália,4058.0
-112.0,1,2,Presidente Médici,2477.0
-149.0,2,2,Jardim Itália,3917.0
-99.0,1,2,Efapi,1701.0
-127.0,2,1,Passo dos Fortes,3099.0
-170.0,1,0,Centro,4132.0
-198.0,3,0,Jardim Itália,5120.0
-205.0,2,1,Passo dos Fortes,4446.0
-126.0,1,2,Passo dos Fortes,2594.0
-129.0,1,2,Passo dos Fortes,2676.0
-182.0,4,2,Efapi,3917.0
-90.0,4,1,Jardim Itália,3486.0
-189.0,4,2,Passo dos Fortes,5027.0
-124.0,1,2,Presidente Médici,2710.0
-52.0,2,0,Centro,1957.0
-44.0,4,2,Efapi,1643.0
-190.0,3,0,Jardim Itália,4736.0
-41.0,1,1,Centro,1449.0
-83.0,1,2,Centro,2943.0
-93.0,2,1,Jardim Itália,2909.0
-63.0,4,2,Efapi,1595.0
-90.0,1,0,Efapi,1393.0
-171.0,4,1,Passo dos Fortes,4559.0
-33.0,3,2,Centro,2320.0
-187.0,4,1,Centro,5783.0
-193.0,4,2,Centro,7115.0
-101.0,2,1,Centro,3365.0
-59.0,4,2,Centro,3366.0
-144.0,1,1,Presidente Médici,2820.0
-53.0,2,2,Efapi,1450.0
-99.0,1,0,Centro,2561.0
-212.0,1,0,Centro,6020.0
-219.0,1,0,Passo dos Fortes,4443.0
-177.0,1,2,Jardim Itália,4761.0
-89.0,1,0,Efapi,1718.0
-161.0,2,0,Centro,4336.0
-164.0,1,2,Efapi,3347.0
-104.0,1,1,Passo dos Fortes,2091.0
-152.0,4,0,Centro,5114.0
-32.0,1,0,Jardim Itália,581.0
-70.0,1,0,Presidente Médici,849.0
-130.0,1,2,Efapi,2587.0
-61.0,1,1,Jardim Itália,1631.0
-62.0,3,2,Efapi,1395.0
-189.0,4,0,Centro,6078.0
-218.0,3,1,Jardim Itália,6355.0
-136.0,3,0,Jardim Itália,4185.0
-189.0,1,1,Efapi,3193.0
-218.0,4,1,Passo dos Fortes,5106.0
-57.0,1,2,Centro,2431.0
-115.0,3,1,Presidente Médici,2981.0
-105.0,2,2,Presidente Médici,2389.0
-45.0,4,1,Presidente Médici,1800.0
-174.0,2,0,Passo dos Fortes,3707.0
-112.0,3,2,Presidente Médici,2952.0
-119.0,2,1,Passo dos Fortes,2789.0
-59.0,3,0,Jardim Itália,2144.0
-64.0,4,2,Centro,3736.0
-202.0,3,2,Passo dos Fortes,5048.0
-38.0,2,0,Passo dos Fortes,1303.0
-74.0,2,2,Passo dos Fortes,2622.0
-85.0,3,2,Centro,3467.0
-123.0,2,2,Efapi,3019.0
-141.0,1,0,Jardim Itália,3481.0
-124.0,2,1,Centro,4749.0
-46.0,1,1,Presidente Médici,834.0
-76.0,1,1,Presidente Médici,1446.0
-190.0,2,1,Passo dos Fortes,4205.0
-151.0,4,1,Centro,5362.0
-153.0,4,1,Centro,5798.0
-157.0,2,2,Efapi,2966.0
-175.0,2,1,Centro,5397.0
-41.0,1,0,Centro,1624.0
-100.0,4,0,Centro,3956.0
-133.0,1,2,Centro,3815.0
-94.0,4,2,Jardim Itália,4014.0
-190.0,4,1,Presidente Médici,4447.0
-122.0,3,0,Centro,4127.0
-176.0,2,2,Presidente Médici,3676.0
-192.0,4,0,Centro,6072.0
-126.0,3,1,Passo dos Fortes,3178.0
-203.0,3,0,Centro,6106.0
-142.0,4,0,Centro,4808.0
-192.0,4,2,Centro,6289.0
-95.0,1,1,Passo dos Fortes,1878.0
-125.0,4,0,Passo dos Fortes,3062.0
-131.0,4,1,Efapi,3063.0
-50.0,1,0,Presidente Médici,1028.0
-106.0,2,1,Presidente Médici,2383.0
-204.0,4,1,Presidente Médici,4492.0
-150.0,1,1,Passo dos Fortes,2973.0
-64.0,2,2,Passo dos Fortes,2378.0
-94.0,3,0,Passo dos Fortes,2375.0
-66.0,3,0,Efapi,1539.0
-35.0,4,1,Passo dos Fortes,1931.0
-206.0,1,2,Centro,5370.0
-115.0,2,1,Jardim Itália,3102.0
-88.0,4,0,Efapi,2442.0
-144.0,3,2,Presidente Médici,2897.0
-31.0,1,1,Jardim Itália,1465.0
-83.0,2,0,Passo dos Fortes,2372.0
-164.0,2,1,Jardim Itália,4266.0
-150.0,3,0,Passo dos Fortes,3523.0
-217.0,2,2,Centro,6714.0
-148.0,3,0,Centro,4492.0
-121.0,2,1,Centro,4075.0
-175.0,3,1,Jardim Itália,4728.0
-202.0,1,0,Passo dos Fortes,3767.0
-167.0,3,1,Efapi,3146.0
-213.0,4,0,Passo dos Fortes,4920.0
-179.0,1,1,Efapi,3394.0
-195.0,2,2,Jardim Itália,5198.0
-52.0,3,2,Jardim Itália,2137.0
-169.0,3,0,Centro,4849.0
-114.0,3,0,Presidente Médici,2620.0
-135.0,3,1,Efapi,3317.0
-154.0,3,2,Centro,5339.0
-214.0,3,2,Jardim Itália,5858.0
-217.0,1,0,Centro,5802.0
-85.0,4,0,Efapi,2091.0
-169.0,2,0,Centro,4687.0
-172.0,1,0,Passo dos Fortes,3106.0
-96.0,2,1,Passo dos Fortes,2760.0
-54.0,2,2,Efapi,922.0
-38.0,1,0,Centro,1460.0
-178.0,4,2,Centro,6045.0
-123.0,1,1,Jardim Itália,3070.0
-217.0,2,1,Jardim Itália,5926.0
-118.0,2,2,Jardim Itália,3402.0
-216.0,4,0,Passo dos Fortes,4718.0
-108.0,3,2,Passo dos Fortes,3021.0
-181.0,4,0,Presidente Médici,3936.0
-46.0,1,1,Presidente Médici,1022.0
-136.0,4,2,Passo dos Fortes,3415.0
-182.0,4,1,Efapi,3571.0
-206.0,2,0,Passo dos Fortes,4528.0
-186.0,3,1,Centro,5794.0
-37.0,1,1,Centro,1592.0
-101.0,4,0,Presidente Médici,2471.0
-39.0,4,2,Jardim Itália,2310.0
-51.0,2,0,Centro,2334.0
-158.0,3,1,Centro,5048.0
-166.0,2,1,Centro,4841.0
-177.0,1,0,Presidente Médici,3366.0
-194.0,3,2,Efapi,3731.0
-170.0,3,1,Efapi,3243.0
-182.0,4,0,Centro,5775.0
-39.0,4,1,Jardim Itália,2258.0
-75.0,2,1,Passo dos Fortes,2095.0
-148.0,4,1,Presidente Médici,3983.0
-193.0,3,2,Presidente Médici,4210.0
-31.0,3,1,Centro,1414.0
-128.0,3,2,Jardim Itália,4178.0
-159.0,4,1,Passo dos Fortes,4051.0
-36.0,3,1,Presidente Médici,1431.0
-106.0,1,0,Efapi,1896.0
-200.0,1,1,Jardim Itália,4829.0
-158.0,2,0,Jardim Itália,4000.0
-75.0,3,2,Passo dos Fortes,2613.0
-192.0,3,2,Centro,6029.0
-96.0,2,2,Jardim Itália,2869.0
-192.0,3,2,Jardim Itália,6235.0
-87.0,4,0,Passo dos Fortes,2387.0
-142.0,2,0,Passo dos Fortes,3081.0
-105.0,2,2,Efapi,1964.0
-82.0,3,1,Centro,3277.0
-198.0,2,0,Jardim Itália,4643.0
-66.0,4,0,Passo dos Fortes,2077.0
-46.0,4,2,Efapi,2121.0
-95.0,3,1,Presidente Médici,2494.0
-166.0,2,0,Centro,4851.0
-183.0,3,2,Centro,5503.0
-220.0,1,0,Efapi,4038.0
-86.0,2,1,Passo dos Fortes,1930.0
-108.0,1,0,Efapi,2247.0
-56.0,1,1,Centro,2197.0
-139.0,1,1,Efapi,2637.0
-220.0,3,2,Efapi,4096.0
-163.0,1,1,Passo dos Fortes,3402.0
-143.0,3,0,Passo dos Fortes,3206.0
-105.0,2,0,Jardim Itália,2875.0
-204.0,2,0,Jardim Itália,4944.0
-124.0,4,1,Efapi,2391.0
-56.0,3,0,Jardim Itália,2390.0
-99.0,3,1,Passo dos Fortes,2692.0
-43.0,3,2,Centro,2422.0
-68.0,1,2,Efapi,1419.0
-33.0,1,1,Presidente Médici,1011.0
-116.0,3,2,Jardim Itália,3614.0
-151.0,4,2,Efapi,2903.0
-95.0,1,1,Centro,2991.0
-110.0,1,2,Centro,3626.0
-212.0,4,0,Centro,6452.0
-173.0,4,2,Presidente Médici,3740.0
-133.0,1,0,Passo dos Fortes,2666.0
-84.0,2,2,Passo dos Fortes,2006.0
-200.0,3,2,Presidente Médici,3982.0
-75.0,1,1,Jardim Itália,1948.0
-92.0,2,0,Presidente Médici,2151.0
-203.0,2,1,Centro,5760.0
-131.0,3,1,Passo dos Fortes,3176.0
-171.0,2,2,Jardim Itália,5214.0
-142.0,2,2,Presidente Médici,3163.0
-154.0,2,1,Efapi,3019.0
-87.0,4,2,Efapi,2395.0
-76.0,1,1,Jardim Itália,2009.0
-91.0,1,1,Centro,2245.0
-60.0,1,2,Passo dos Fortes,1932.0
-196.0,4,2,Centro,6711.0
-84.0,4,1,Jardim Itália,3186.0
-137.0,3,1,Centro,4550.0
-180.0,1,2,Centro,5382.0
-179.0,4,2,Efapi,3506.0
-113.0,2,1,Efapi,2159.0
-120.0,4,0,Passo dos Fortes,2876.0
-219.0,2,0,Efapi,4219.0
-158.0,4,0,Efapi,3486.0
-185.0,4,1,Passo dos Fortes,3959.0
-201.0,1,1,Passo dos Fortes,3670.0
-180.0,3,2,Jardim Itália,5187.0
-65.0,2,0,Passo dos Fortes,1552.0
-137.0,2,2,Passo dos Fortes,2995.0
-49.0,2,1,Presidente Médici,1892.0
-154.0,3,0,Centro,4833.0
-212.0,2,1,Presidente Médici,4165.0
-127.0,3,0,Jardim Itália,3470.0
-112.0,3,2,Efapi,2838.0
-37.0,4,2,Centro,2640.0
-212.0,4,2,Efapi,4329.0
-50.0,1,1,Efapi,1283.0
-38.0,4,1,Passo dos Fortes,1457.0
-77.0,1,0,Jardim Itália,2362.0
-42.0,3,2,Passo dos Fortes,1912.0
-116.0,2,0,Centro,3814.0
-128.0,3,0,Efapi,2327.0
-89.0,3,0,Presidente Médici,1886.0
-40.0,4,1,Efapi,1325.0
-51.0,2,0,Passo dos Fortes,1481.0
-103.0,4,0,Presidente Médici,2585.0
-42.0,2,1,Efapi,1104.0
-163.0,1,2,Presidente Médici,2936.0
-69.0,2,1,Efapi,1317.0
-87.0,3,2,Centro,3600.0
-105.0,3,2,Efapi,2434.0
-109.0,4,2,Passo dos Fortes,3151.0
-30.0,1,1,Centro,1696.0
-51.0,2,2,Jardim Itália,2113.0
-194.0,4,2,Passo dos Fortes,5170.0
-30.0,2,2,Centro,1757.0
-127.0,1,1,Jardim Itália,3320.0
-123.0,4,0,Jardim Itália,3843.0
-93.0,2,1,Centro,2753.0
-112.0,4,2,Centro,4915.0
-178.0,4,2,Efapi,3846.0
-190.0,4,1,Passo dos Fortes,4787.0
-79.0,3,0,Presidente Médici,1767.0
-91.0,4,1,Passo dos Fortes,2777.0
-76.0,4,2,Presidente Médici,2238.0
-121.0,2,1,Centro,4167.0
-160.0,1,1,Presidente Médici,3057.0
-73.0,2,1,Jardim Itália,2485.0
-93.0,3,0,Passo dos Fortes,2764.0
-207.0,3,0,Passo dos Fortes,4765.0
-39.0,1,2,Efapi,1307.0
-118.0,3,0,Jardim Itália,3093.0
-165.0,1,2,Centro,4659.0
-59.0,3,0,Efapi,1289.0
-39.0,3,1,Centro,2385.0
-56.0,3,1,Jardim Itália,2368.0
-205.0,2,2,Passo dos Fortes,4202.0
-32.0,2,2,Jardim Itália,1676.0
-66.0,3,1,Presidente Médici,1533.0
-36.0,3,1,Passo dos Fortes,1565.0
-51.0,4,2,Passo dos Fortes,1864.0
-148.0,2,1,Efapi,2975.0
-76.0,2,0,Passo dos Fortes,1962.0
-138.0,2,1,Presidente Médici,3325.0
-142.0,3,0,Jardim Itália,4179.0
-191.0,1,1,Passo dos Fortes,3762.0
-31.0,2,1,Jardim Itália,1690.0
-192.0,1,0,Jardim Itália,4098.0
-148.0,3,0,Passo dos Fortes,3173.0
-61.0,4,2,Passo dos Fortes,2541.0
-177.0,4,1,Centro,5355.0
-193.0,2,0,Efapi,3369.0
-78.0,1,2,Jardim Itália,2162.0
-205.0,1,2,Centro,5830.0
-116.0,1,2,Efapi,2024.0
-145.0,4,2,Presidente Médici,3679.0
-217.0,4,2,Efapi,4481.0
-99.0,3,1,Jardim Itália,3604.0
-185.0,1,0,Presidente Médici,3224.0
-90.0,1,2,Centro,2818.0
-182.0,4,0,Efapi,3573.0
-144.0,2,0,Presidente Médici,2447.0
-71.0,1,2,Jardim Itália,2367.0
-109.0,1,2,Jardim Itália,3234.0
-90.0,2,1,Jardim Itália,3377.0
-45.0,3,2,Centro,2437.0
-36.0,4,2,Presidente Médici,1740.0
-96.0,2,2,Centro,3350.0
-34.0,3,0,Centro,1892.0
-61.0,1,1,Presidente Médici,1471.0
-168.0,1,0,Passo dos Fortes,3261.0
-165.0,1,2,Presidente Médici,3494.0
-170.0,4,0,Jardim Itália,4718.0
-90.0,3,2,Centro,3932.0
-199.0,4,0,Passo dos Fortes,4717.0
-143.0,1,1,Jardim Itália,3602.0
-54.0,1,0,Passo dos Fortes,1143.0
-57.0,4,2,Passo dos Fortes,2993.0
-162.0,1,1,Passo dos Fortes,3142.0
-63.0,1,2,Jardim Itália,2167.0
-126.0,3,0,Centro,3887.0
-218.0,3,1,Jardim Itália,6271.0
-31.0,1,2,Jardim Itália,1623.0
-33.0,2,2,Jardim Itália,1575.0
-219.0,3,0,Passo dos Fortes,4820.0
-141.0,2,1,Passo dos Fortes,3282.0
-54.0,2,1,Efapi,1275.0
-200.0,1,1,Efapi,3615.0
-197.0,2,1,Jardim Itália,5169.0
-132.0,4,0,Passo dos Fortes,3430.0
-148.0,3,2,Presidente Médici,3386.0
-82.0,4,0,Centro,3450.0
-40.0,1,0,Presidente Médici,930.0
-143.0,1,2,Presidente Médici,2880.0
-86.0,3,2,Jardim Itália,3029.0
-156.0,1,1,Centro,4795.0
-189.0,3,2,Passo dos Fortes,4249.0
-33.0,4,1,Passo dos Fortes,1881.0
-143.0,2,1,Passo dos Fortes,3174.0
-74.0,3,0,Centro,3251.0
-196.0,3,0,Passo dos Fortes,4052.0
-78.0,1,1,Efapi,1375.0
-146.0,4,1,Presidente Médici,3185.0
-135.0,1,2,Efapi,2665.0
-105.0,4,1,Passo dos Fortes,2727.0
-159.0,3,2,Presidente Médici,3455.0
-168.0,1,1,Centro,4125.0
-138.0,3,0,Presidente Médici,2971.0
-174.0,1,2,Presidente Médici,3243.0
-217.0,3,1,Centro,6157.0
-110.0,4,1,Centro,4537.0
-128.0,4,1,Jardim Itália,3854.0
-32.0,4,0,Efapi,1539.0
-181.0,2,1,Jardim Itália,4550.0
-129.0,3,1,Passo dos Fortes,3652.0
-108.0,2,1,Efapi,2418.0
-48.0,4,0,Efapi,1332.0
-199.0,2,1,Presidente Médici,3607.0
-105.0,4,1,Centro,4296.0
-160.0,2,1,Passo dos Fortes,3494.0
-58.0,3,0,Efapi,1483.0
-213.0,1,1,Centro,6074.0
-64.0,3,0,Efapi,1430.0
-68.0,1,1,Passo dos Fortes,1677.0
-193.0,1,0,Presidente Médici,3590.0
-203.0,2,1,Centro,6053.0
-70.0,2,2,Jardim Itália,2504.0
-119.0,3,2,Jardim Itália,3830.0
-169.0,2,2,Presidente Médici,3077.0
-197.0,1,2,Jardim Itália,4723.0
-102.0,2,0,Passo dos Fortes,2416.0
-128.0,2,1,Jardim Itália,3546.0
-171.0,3,1,Presidente Médici,3626.0
-169.0,3,2,Passo dos Fortes,4412.0
-179.0,1,1,Centro,4633.0
-138.0,3,2,Passo dos Fortes,3535.0
-50.0,3,0,Jardim Itália,2027.0
-202.0,4,0,Jardim Itália,5387.0
-194.0,3,0,Passo dos Fortes,4600.0
-182.0,4,1,Efapi,4015.0
-49.0,1,1,Presidente Médici,1253.0
-69.0,3,0,Centro,3138.0
-171.0,1,2,Centro,4604.0
-34.0,1,2,Passo dos Fortes,1220.0
-216.0,4,1,Jardim Itália,6173.0
-102.0,2,0,Efapi,1757.0
-167.0,3,2,Passo dos Fortes,4191.0
-199.0,3,2,Efapi,3712.0
-105.0,3,0,Passo dos Fortes,2813.0
-91.0,1,0,Centro,2813.0
-146.0,1,1,Passo dos Fortes,3126.0
-140.0,1,1,Passo dos Fortes,2487.0
-108.0,4,0,Efapi,2261.0
-144.0,1,2,Efapi,2863.0
-208.0,3,1,Presidente Médici,4212.0
-119.0,2,1,Centro,3136.0
-67.0,1,0,Centro,2276.0
-102.0,2,2,Centro,3674.0
-105.0,1,0,Jardim Itália,2363.0
-55.0,1,2,Efapi,1609.0
-61.0,1,1,Centro,1893.0
-160.0,4,2,Jardim Itália,4916.0
-95.0,3,0,Centro,3411.0
-211.0,4,0,Efapi,4524.0
-76.0,2,2,Centro,3414.0
-49.0,1,2,Presidente Médici,1433.0
-173.0,3,1,Presidente Médici,3755.0
-197.0,4,0,Presidente Médici,4289.0
-83.0,3,2,Efapi,1899.0
-68.0,1,1,Efapi,1567.0
-65.0,2,2,Jardim Itália,2252.0
-129.0,4,2,Jardim Itália,4498.0
-119.0,3,2,Centro,4333.0
-79.0,4,2,Presidente Médici,2629.0
-39.0,3,2,Jardim Itália,2204.0
-121.0,1,1,Passo dos Fortes,1840.0
-212.0,4,0,Presidente Médici,4379.0
-154.0,4,1,Centro,5496.0
-124.0,3,2,Centro,4623.0
-51.0,4,2,Centro,3050.0
-78.0,1,1,Centro,2886.0
-86.0,4,2,Jardim Itália,3567.0
-175.0,1,0,Presidente Médici,3169.0
-197.0,4,1,Presidente Médici,4515.0
-201.0,1,1,Efapi,3531.0
-217.0,3,2,Jardim Itália,5795.0
-217.0,4,0,Centro,6014.0
-211.0,1,0,Jardim Itália,4738.0
-44.0,1,1,Centro,1840.0
-56.0,4,0,Centro,2623.0
-88.0,1,1,Centro,2919.0
-135.0,3,1,Presidente Médici,3061.0
-48.0,4,2,Efapi,2212.0
-191.0,3,2,Passo dos Fortes,4474.0
-147.0,2,0,Passo dos Fortes,3263.0
-133.0,2,0,Presidente Médici,2731.0
-61.0,3,0,Efapi,1946.0
-78.0,3,0,Centro,2481.0
-60.0,3,2,Efapi,1747.0
-192.0,1,0,Efapi,3362.0
-141.0,3,0,Presidente Médici,3346.0
-170.0,3,2,Presidente Médici,3813.0
-86.0,3,2,Centro,3515.0
-101.0,1,0,Presidente Médici,2050.0
-107.0,3,0,Centro,3830.0
-174.0,3,1,Presidente Médici,3566.0
-177.0,1,1,Efapi,3156.0
-69.0,4,2,Efapi,2507.0
-209.0,3,1,Passo dos Fortes,5165.0
-53.0,2,0,Efapi,1422.0
-200.0,3,1,Presidente Médici,4088.0
-49.0,3,1,Jardim Itália,2161.0
-80.0,3,1,Jardim Itália,2983.0
-191.0,2,1,Passo dos Fortes,4089.0
-64.0,4,2,Passo dos Fortes,2559.0
-109.0,4,2,Passo dos Fortes,3058.0
-115.0,1,0,Presidente Médici,2412.0
-77.0,3,1,Passo dos Fortes,2031.0
-165.0,1,2,Passo dos Fortes,3472.0
-192.0,2,1,Passo dos Fortes,4160.0
-196.0,4,1,Efapi,4500.0
-94.0,1,0,Passo dos Fortes,1836.0
-131.0,2,0,Presidente Médici,2406.0
-77.0,1,2,Passo dos Fortes,1858.0
-77.0,3,2,Jardim Itália,3410.0
-61.0,2,2,Jardim Itália,1647.0
-209.0,3,0,Passo dos Fortes,4261.0
-199.0,4,0,Jardim Itália,6181.0
-178.0,3,0,Centro,5486.0
-128.0,3,1,Jardim Itália,3604.0
-123.0,1,1,Efapi,2237.0
-131.0,1,2,Passo dos Fortes,2985.0
-132.0,4,2,Efapi,3387.0
-113.0,4,0,Passo dos Fortes,3494.0
-55.0,3,2,Efapi,1882.0
-54.0,2,0,Presidente Médici,1190.0
-211.0,1,0,Centro,5662.0
-122.0,4,1,Jardim Itália,3877.0
-211.0,4,0,Jardim Itália,5499.0
-61.0,1,1,Passo dos Fortes,1088.0
-135.0,3,1,Passo dos Fortes,2969.0
-69.0,3,0,Presidente Médici,1569.0
-78.0,2,1,Centro,2519.0
-36.0,4,1,Presidente Médici,1724.0
-53.0,1,2,Efapi,1030.0
-204.0,2,0,Presidente Médici,2969.0
-91.0,1,0,Efapi,1344.0
-146.0,3,1,Presidente Médici,3084.0
-118.0,3,0,Presidente Médici,2435.0
-106.0,4,2,Efapi,3158.0
-131.0,3,0,Presidente Médici,2644.0
-66.0,1,1,Passo dos Fortes,1838.0
-218.0,2,2,Efapi,4062.0
-185.0,1,0,Passo dos Fortes,3569.0
-171.0,3,0,Jardim Itália,4385.0
-119.0,3,2,Centro,4376.0
-59.0,4,1,Jardim Itália,2499.0
-205.0,2,0,Jardim Itália,5071.0
-95.0,2,0,Passo dos Fortes,2151.0
-40.0,1,2,Presidente Médici,961.0
-95.0,2,2,Efapi,2432.0
-181.0,2,1,Centro,5423.0
-148.0,4,1,Passo dos Fortes,3732.0
-173.0,4,2,Jardim Itália,5405.0
-181.0,1,0,Efapi,2961.0
-70.0,2,0,Presidente Médici,1367.0
-206.0,3,2,Presidente Médici,4354.0
-113.0,2,0,Presidente Médici,2125.0
-151.0,1,2,Efapi,2593.0
-30.0,4,1,Efapi,1056.0
-219.0,3,2,Passo dos Fortes,4962.0
-83.0,3,0,Jardim Itália,2835.0
-42.0,2,2,Jardim Itália,1766.0
-117.0,4,0,Passo dos Fortes,3736.0
-55.0,1,0,Jardim Itália,1709.0
-59.0,2,2,Passo dos Fortes,2248.0
-150.0,4,1,Efapi,3497.0
-105.0,4,2,Centro,4851.0
-205.0,2,0,Presidente Médici,3574.0
-91.0,3,0,Presidente Médici,1509.0
-168.0,1,1,Jardim Itália,4033.0
-118.0,1,2,Presidente Médici,2600.0
-155.0,2,1,Centro,4722.0
-144.0,4,2,Passo dos Fortes,4021.0
-120.0,3,2,Presidente Médici,3273.0
-211.0,2,2,Passo dos Fortes,4754.0
-95.0,2,1,Passo dos Fortes,2590.0
-64.0,1,2,Jardim Itália,1880.0
-159.0,2,1,Presidente Médici,2914.0
-191.0,1,2,Presidente Médici,4047.0
-38.0,1,1,Passo dos Fortes,1139.0
-115.0,3,1,Efapi,2394.0
-200.0,1,1,Passo dos Fortes,3875.0
-172.0,1,1,Jardim Itália,4069.0
-218.0,3,2,Presidente Médici,4353.0
-131.0,2,2,Presidente Médici,2575.0
-155.0,2,1,Centro,4309.0
-87.0,1,0,Jardim Itália,2130.0
-210.0,1,1,Efapi,3430.0
-100.0,2,0,Jardim Itália,3037.0
-170.0,3,0,Passo dos Fortes,3883.0
-107.0,2,0,Jardim Itália,2978.0
-137.0,3,1,Jardim Itália,3889.0
-167.0,3,2,Presidente Médici,3674.0
-127.0,2,1,Jardim Itália,3649.0
-202.0,2,1,Presidente Médici,4063.0
-110.0,2,0,Jardim Itália,2953.0
-153.0,1,2,Centro,4811.0
-95.0,3,0,Centro,3323.0
-108.0,3,2,Passo dos Fortes,3252.0
-114.0,2,2,Jardim Itália,3372.0
-54.0,2,2,Presidente Médici,1196.0
-47.0,2,0,Passo dos Fortes,1413.0
-157.0,3,0,Passo dos Fortes,3757.0
-155.0,4,0,Presidente Médici,3555.0
-156.0,1,2,Jardim Itália,4207.0
-34.0,2,0,Jardim Itália,1247.0
-92.0,1,2,Centro,2857.0
-68.0,2,0,Passo dos Fortes,1862.0
-178.0,1,0,Efapi,3043.0
-194.0,2,0,Presidente Médici,3453.0
-77.0,2,2,Passo dos Fortes,2523.0
-157.0,2,1,Jardim Itália,3986.0
-55.0,2,1,Passo dos Fortes,1524.0
-82.0,4,1,Presidente Médici,2800.0
-56.0,4,1,Centro,3171.0
-84.0,1,1,Jardim Itália,2241.0
-158.0,2,1,Centro,4829.0
-203.0,4,0,Efapi,3995.0
-68.0,3,0,Jardim Itália,1682.0
-133.0,1,1,Jardim Itália,3162.0
-163.0,3,0,Passo dos Fortes,3671.0
-211.0,1,1,Passo dos Fortes,4139.0
-146.0,1,0,Centro,3947.0
-78.0,3,2,Jardim Itália,3299.0
-149.0,3,0,Centro,4553.0
-91.0,4,0,Centro,3297.0
-215.0,2,1,Passo dos Fortes,4631.0
-106.0,4,0,Centro,3844.0
-160.0,2,1,Centro,4767.0
-34.0,3,0,Presidente Médici,1153.0
-106.0,1,0,Presidente Médici,2503.0
-196.0,1,2,Efapi,2957.0
-146.0,4,2,Presidente Médici,3492.0
-114.0,4,0,Presidente Médici,2746.0
-208.0,4,2,Efapi,4143.0
-192.0,2,2,Presidente Médici,4109.0
-91.0,1,1,Passo dos Fortes,2271.0
-133.0,4,1,Jardim Itália,4277.0
-123.0,3,2,Centro,4420.0
-150.0,1,1,Efapi,2633.0
-93.0,4,1,Efapi,2400.0
-76.0,4,1,Efapi,2146.0
-203.0,2,2,Jardim Itália,5370.0
-206.0,4,2,Presidente Médici,4624.0
-190.0,4,0,Passo dos Fortes,4608.0
-216.0,3,1,Passo dos Fortes,4510.0
-172.0,3,2,Jardim Itália,4785.0
-175.0,2,0,Passo dos Fortes,3213.0
-175.0,4,2,Efapi,4050.0
-121.0,4,2,Centro,4839.0
-117.0,4,2,Efapi,3072.0
-76.0,3,0,Presidente Médici,1549.0
-153.0,1,1,Passo dos Fortes,3630.0
-85.0,2,1,Passo dos Fortes,2058.0
-79.0,2,1,Passo dos Fortes,2144.0
-141.0,4,2,Jardim Itália,4891.0
-108.0,3,1,Jardim Itália,3202.0
-72.0,3,1,Centro,2869.0
-185.0,1,2,Centro,5364.0
-194.0,4,2,Efapi,4839.0
-62.0,2,2,Jardim Itália,2446.0
-31.0,1,1,Passo dos Fortes,1390.0
-94.0,4,2,Jardim Itália,3964.0
-182.0,1,0,Presidente Médici,3265.0
-189.0,1,1,Passo dos Fortes,3585.0
-56.0,1,1,Efapi,1487.0
-177.0,2,0,Efapi,2759.0
-52.0,1,1,Centro,2244.0
-104.0,4,1,Passo dos Fortes,3102.0
-220.0,3,1,Efapi,3494.0
-67.0,2,0,Efapi,1365.0
-59.0,1,0,Centro,1935.0
-110.0,2,0,Presidente Médici,2173.0
-148.0,1,1,Jardim Itália,3892.0
-207.0,4,0,Passo dos Fortes,4513.0
-216.0,2,1,Passo dos Fortes,4242.0
-43.0,2,2,Jardim Itália,1943.0
-56.0,1,2,Passo dos Fortes,1626.0
-180.0,1,0,Presidente Médici,3054.0
-81.0,1,2,Passo dos Fortes,2375.0
-198.0,1,0,Passo dos Fortes,3601.0
-156.0,3,0,Passo dos Fortes,3636.0
-51.0,4,0,Presidente Médici,1743.0
-188.0,4,0,Presidente Médici,3556.0
-64.0,2,2,Passo dos Fortes,1682.0
-110.0,4,0,Centro,4026.0
-135.0,3,2,Jardim Itália,4743.0
-125.0,1,1,Jardim Itália,3361.0
-160.0,1,0,Centro,3794.0
-154.0,3,1,Efapi,2369.0
-218.0,2,0,Jardim Itália,5492.0
-220.0,1,1,Efapi,3707.0
-128.0,4,1,Jardim Itália,4466.0
-48.0,3,1,Presidente Médici,1394.0
-168.0,3,0,Jardim Itália,4616.0
-216.0,4,2,Centro,7296.0
-90.0,4,1,Passo dos Fortes,2688.0
-118.0,4,0,Passo dos Fortes,3017.0
-111.0,2,1,Jardim Itália,3220.0
-40.0,4,0,Efapi,1598.0
-158.0,3,2,Efapi,3357.0
-97.0,3,2,Centro,4099.0
-180.0,4,0,Presidente Médici,3701.0
-188.0,1,2,Jardim Itália,4461.0
-186.0,2,2,Centro,6175.0
-109.0,1,1,Efapi,1882.0
-91.0,2,0,Efapi,1675.0
-172.0,2,2,Jardim Itália,4731.0
-182.0,4,2,Passo dos Fortes,4653.0
-123.0,4,2,Efapi,2941.0
-200.0,2,2,Efapi,3787.0
-57.0,2,2,Passo dos Fortes,1876.0
-197.0,3,2,Efapi,4001.0
-48.0,4,0,Centro,1927.0
-59.0,4,1,Jardim Itália,3161.0
-131.0,1,0,Passo dos Fortes,2571.0
-43.0,1,0,Efapi,1016.0
-40.0,3,2,Presidente Médici,1302.0
-30.0,2,2,Presidente Médici,1142.0
-113.0,1,1,Centro,3158.0
-177.0,1,2,Centro,5492.0
-37.0,2,0,Centro,1428.0
-154.0,2,0,Presidente Médici,3134.0
-186.0,3,2,Presidente Médici,3850.0
-62.0,1,1,Presidente Médici,1278.0
-58.0,3,1,Presidente Médici,1715.0
-194.0,3,1,Passo dos Fortes,4743.0
-186.0,2,0,Passo dos Fortes,3376.0
-132.0,1,2,Presidente Médici,2358.0
-186.0,3,2,Efapi,3302.0
-48.0,3,2,Jardim Itália,2097.0
-105.0,2,1,Jardim Itália,2881.0
-170.0,2,1,Jardim Itália,4084.0
-79.0,3,2,Jardim Itália,2855.0
-173.0,2,1,Efapi,2721.0
-126.0,2,1,Centro,3725.0
-173.0,2,0,Passo dos Fortes,3914.0
-118.0,2,1,Presidente Médici,2624.0
-100.0,3,1,Presidente Médici,2504.0
-72.0,2,1,Efapi,1429.0
-70.0,2,0,Efapi,1112.0
-173.0,3,0,Passo dos Fortes,3579.0
-53.0,2,2,Jardim Itália,2166.0
-46.0,1,1,Centro,1915.0
-63.0,4,1,Efapi,2192.0
-63.0,1,1,Efapi,1487.0
-186.0,3,1,Jardim Itália,4949.0
-106.0,2,2,Passo dos Fortes,2774.0
-218.0,1,0,Centro,5555.0
-56.0,1,2,Efapi,1325.0
-154.0,4,0,Centro,5601.0
-115.0,2,1,Passo dos Fortes,2309.0
-105.0,2,1,Jardim Itália,3025.0
-196.0,3,2,Passo dos Fortes,4941.0
-215.0,1,0,Jardim Itália,4578.0
-196.0,3,1,Presidente Médici,3851.0
-67.0,2,0,Jardim Itália,1915.0
-72.0,3,0,Efapi,1683.0
-155.0,1,2,Jardim Itália,3681.0
-85.0,4,2,Efapi,2605.0
-170.0,1,1,Passo dos Fortes,3657.0
-138.0,3,1,Presidente Médici,3200.0
-135.0,3,1,Efapi,2638.0
-187.0,2,0,Efapi,3308.0
-165.0,1,1,Centro,4365.0
-35.0,2,0,Centro,1442.0
-39.0,4,2,Passo dos Fortes,2600.0
-144.0,4,1,Jardim Itália,4550.0
-122.0,4,0,Efapi,2420.0
-79.0,1,1,Passo dos Fortes,1897.0
-110.0,3,2,Jardim Itália,3370.0
-174.0,1,0,Presidente Médici,2744.0
-187.0,3,2,Centro,5782.0
-137.0,2,1,Passo dos Fortes,3035.0
-103.0,3,1,Centro,3993.0
-81.0,3,2,Efapi,2327.0
-129.0,4,1,Efapi,3107.0
-90.0,2,0,Presidente Médici,1633.0
-137.0,2,2,Centro,4355.0
-159.0,3,0,Efapi,3138.0
-43.0,1,1,Efapi,866.0
-30.0,1,2,Efapi,908.0
-70.0,3,1,Presidente Médici,2081.0
-200.0,4,2,Efapi,4129.0
-153.0,3,1,Efapi,3188.0
-63.0,4,0,Passo dos Fortes,2532.0
-199.0,1,0,Presidente Médici,3406.0
-119.0,2,1,Centro,4105.0
-120.0,3,0,Jardim Itália,3632.0
-208.0,2,1,Jardim Itália,4942.0
-41.0,1,1,Presidente Médici,776.0
-71.0,1,2,Passo dos Fortes,1680.0
-141.0,4,0,Presidente Médici,2970.0
-67.0,3,2,Passo dos Fortes,2293.0
-159.0,2,1,Efapi,3164.0
-71.0,2,1,Efapi,1978.0
-49.0,1,1,Centro,1848.0
-69.0,4,0,Jardim Itália,2579.0
-110.0,1,2,Efapi,1681.0
-63.0,4,0,Efapi,1832.0
-56.0,1,0,Jardim Itália,1516.0
-193.0,2,2,Passo dos Fortes,4380.0
-91.0,2,1,Presidente Médici,2613.0
-99.0,4,2,Efapi,2981.0
-41.0,1,1,Efapi,1189.0
-98.0,2,0,Presidente Médici,1797.0
-80.0,2,0,Passo dos Fortes,1812.0
-146.0,2,1,Centro,4442.0
-69.0,1,0,Jardim Itália,1597.0
-199.0,4,2,Passo dos Fortes,5067.0
-207.0,2,0,Presidente Médici,3893.0
-49.0,2,2,Efapi,1209.0
-50.0,2,0,Passo dos Fortes,1699.0
-52.0,4,0,Presidente Médici,1768.0
-148.0,2,0,Jardim Itália,3365.0
-53.0,2,0,Efapi,1223.0
-192.0,2,1,Presidente Médici,3793.0
-173.0,2,0,Jardim Itália,4580.0
-186.0,1,1,Presidente Médici,3316.0
-130.0,3,1,Centro,4621.0
-219.0,1,0,Centro,5706.0
-38.0,1,0,Efapi,465.0
-106.0,1,0,Centro,2560.0
-92.0,2,0,Presidente Médici,2221.0
-210.0,4,0,Jardim Itália,6035.0
-140.0,3,0,Passo dos Fortes,3351.0
-183.0,4,1,Passo dos Fortes,4848.0
-62.0,2,0,Presidente Médici,1719.0
-216.0,4,0,Passo dos Fortes,5059.0
-125.0,1,1,Passo dos Fortes,2452.0
-124.0,3,1,Passo dos Fortes,3595.0
-214.0,4,0,Efapi,4258.0
-102.0,3,0,Centro,3395.0
-106.0,4,1,Passo dos Fortes,2921.0
-141.0,2,0,Jardim Itália,3710.0
-54.0,1,1,Centro,1475.0
-91.0,4,2,Efapi,2723.0
-67.0,1,1,Efapi,1152.0
-50.0,4,0,Jardim Itália,2373.0
-195.0,3,2,Passo dos Fortes,4490.0
-142.0,4,0,Passo dos Fortes,3490.0
-98.0,2,0,Presidente Médici,1848.0
-108.0,4,0,Efapi,2462.0
-112.0,1,2,Presidente Médici,2836.0
-150.0,2,2,Centro,5152.0
-206.0,1,1,Centro,5675.0
-207.0,4,1,Jardim Itália,5881.0
-104.0,3,1,Presidente Médici,2733.0
-93.0,4,1,Centro,4135.0
-116.0,4,1,Passo dos Fortes,3061.0
-138.0,2,2,Centro,4495.0
-118.0,1,2,Presidente Médici,2005.0
-155.0,4,0,Presidente Médici,3692.0
-135.0,2,1,Efapi,3160.0
-91.0,1,2,Efapi,1931.0
-96.0,4,1,Efapi,1941.0
-102.0,4,0,Efapi,2563.0
-48.0,2,2,Efapi,1239.0
-62.0,4,1,Efapi,1786.0
-167.0,1,1,Passo dos Fortes,3593.0
-104.0,1,1,Jardim Itália,2826.0
-71.0,2,0,Presidente Médici,1478.0
-137.0,3,1,Efapi,2724.0
-174.0,1,1,Jardim Itália,4306.0
-79.0,1,2,Efapi,1625.0
-187.0,3,0,Jardim Itália,4662.0
-206.0,4,0,Efapi,3919.0
-144.0,3,1,Passo dos Fortes,3607.0
-157.0,4,2,Efapi,3514.0
-40.0,4,1,Presidente Médici,1357.0
-210.0,3,1,Efapi,4251.0
-105.0,3,2,Jardim Itália,2915.0
-206.0,4,1,Centro,6487.0
-140.0,2,0,Passo dos Fortes,2865.0
-31.0,1,2,Centro,1614.0
-37.0,4,1,Jardim Itália,2356.0
-159.0,2,0,Passo dos Fortes,3644.0
-137.0,4,1,Presidente Médici,3103.0
-35.0,2,2,Jardim Itália,1935.0
-171.0,4,1,Passo dos Fortes,4307.0
-192.0,1,1,Centro,4818.0
-124.0,3,1,Efapi,3163.0
-118.0,2,2,Efapi,2177.0
-31.0,2,2,Jardim Itália,1806.0
-179.0,2,0,Jardim Itália,4564.0
-93.0,4,1,Passo dos Fortes,2923.0
-197.0,2,1,Jardim Itália,4948.0
-101.0,4,0,Efapi,2602.0
-137.0,2,2,Presidente Médici,2603.0
-81.0,1,0,Efapi,1435.0
-61.0,4,1,Efapi,1795.0
-177.0,1,0,Efapi,2751.0
-124.0,2,0,Passo dos Fortes,2839.0
-132.0,4,2,Efapi,3445.0
-213.0,4,0,Efapi,4023.0
-213.0,4,0,Efapi,4304.0
-193.0,2,2,Centro,5863.0
-66.0,4,2,Jardim Itália,2834.0
-143.0,2,0,Efapi,2548.0
-197.0,3,0,Centro,5725.0
-101.0,3,2,Passo dos Fortes,2754.0
-49.0,1,2,Jardim Itália,1898.0
-184.0,2,2,Efapi,3605.0
-122.0,2,1,Jardim Itália,3054.0
-137.0,2,0,Presidente Médici,2257.0
-217.0,2,2,Presidente Médici,4396.0
-145.0,3,0,Efapi,2652.0
-111.0,1,0,Centro,3110.0
-100.0,1,2,Efapi,2244.0
-109.0,4,1,Jardim Itália,3453.0
-52.0,2,0,Presidente Médici,940.0
-181.0,3,0,Presidente Médici,4026.0
-189.0,3,1,Jardim Itália,5286.0
-84.0,3,0,Efapi,1818.0
-88.0,2,2,Efapi,1844.0
-196.0,2,1,Jardim Itália,4922.0
-35.0,4,1,Passo dos Fortes,1512.0
-129.0,4,1,Efapi,3198.0
-118.0,2,1,Efapi,2189.0
-161.0,3,1,Jardim Itália,4867.0
-61.0,4,2,Centro,3218.0
-157.0,1,1,Centro,4135.0
-102.0,4,1,Presidente Médici,2608.0
-148.0,2,1,Centro,3858.0
-38.0,4,0,Centro,2243.0
-118.0,3,2,Jardim Itália,3838.0
-129.0,4,1,Passo dos Fortes,3708.0
-71.0,1,2,Presidente Médici,1228.0
-57.0,1,2,Passo dos Fortes,1926.0
-66.0,4,2,Centro,3645.0
-95.0,3,2,Centro,4120.0
-48.0,3,2,Presidente Médici,1763.0
-210.0,1,1,Centro,5937.0
-107.0,1,2,Passo dos Fortes,2168.0
-184.0,4,0,Efapi,3843.0
-215.0,2,2,Efapi,3828.0
-45.0,3,0,Jardim Itália,1459.0
-154.0,2,2,Presidente Médici,2988.0
-196.0,2,0,Presidente Médici,3627.0
-151.0,1,1,Efapi,2470.0
-112.0,4,0,Efapi,2658.0
-112.0,4,0,Presidente Médici,2262.0
-37.0,1,2,Centro,1191.0
-132.0,2,2,Efapi,3094.0
-219.0,3,0,Presidente Médici,4449.0
-212.0,2,0,Presidente Médici,3622.0
-38.0,3,2,Centro,2421.0
-164.0,2,2,Presidente Médici,3686.0
-87.0,1,0,Passo dos Fortes,1921.0
-202.0,2,1,Efapi,3706.0
-39.0,3,0,Presidente Médici,1581.0
-208.0,1,2,Jardim Itália,5042.0
-189.0,4,1,Passo dos Fortes,4590.0
-52.0,1,0,Efapi,1004.0
-41.0,1,0,Efapi,772.0
-189.0,3,1,Passo dos Fortes,4235.0
-60.0,3,2,Centro,2975.0
-132.0,2,0,Passo dos Fortes,2885.0
-204.0,2,2,Centro,5856.0
-138.0,1,1,Centro,4134.0
-105.0,3,2,Passo dos Fortes,2756.0
-115.0,2,2,Presidente Médici,2582.0
-42.0,1,0,Jardim Itália,1133.0
-214.0,2,0,Centro,5965.0
-89.0,4,2,Efapi,1988.0
-66.0,2,0,Passo dos Fortes,1911.0
-84.0,4,0,Passo dos Fortes,2343.0
-213.0,2,1,Jardim Itália,5722.0
-48.0,1,2,Presidente Médici,1207.0
-195.0,2,2,Passo dos Fortes,4358.0
-164.0,2,1,Centro,5382.0
-188.0,1,0,Centro,4837.0
-215.0,3,1,Centro,6790.0
-190.0,2,2,Presidente Médici,3862.0
-209.0,3,0,Efapi,3939.0
-54.0,2,1,Efapi,1422.0
-181.0,2,0,Presidente Médici,3594.0
-134.0,2,0,Jardim Itália,3323.0
-133.0,1,0,Passo dos Fortes,2398.0
-201.0,3,2,Jardim Itália,5514.0
-215.0,1,2,Presidente Médici,4057.0
-164.0,3,0,Presidente Médici,3277.0
-122.0,4,2,Jardim Itália,4445.0
-117.0,4,1,Centro,4762.0
-103.0,2,2,Presidente Médici,2199.0
-99.0,2,2,Jardim Itália,2987.0
-104.0,4,0,Jardim Itália,3087.0
-47.0,2,2,Passo dos Fortes,2214.0
-45.0,2,1,Presidente Médici,1417.0
-178.0,4,0,Jardim Itália,5165.0
-115.0,4,0,Jardim Itália,3349.0
-207.0,4,2,Jardim Itália,6103.0
-146.0,1,1,Jardim Itália,3797.0
-37.0,4,1,Efapi,1506.0
-60.0,1,0,Presidente Médici,1466.0
-69.0,3,2,Passo dos Fortes,2930.0
-215.0,4,0,Jardim Itália,5607.0
-72.0,3,0,Jardim Itália,2200.0
-128.0,4,1,Jardim Itália,3961.0
-208.0,2,2,Passo dos Fortes,5006.0
-216.0,2,0,Passo dos Fortes,4649.0
-75.0,2,0,Centro,2464.0
-39.0,2,1,Presidente Médici,1253.0
-59.0,3,0,Passo dos Fortes,1608.0
-42.0,2,1,Passo dos Fortes,1659.0
-67.0,3,0,Presidente Médici,1665.0
-138.0,2,0,Jardim Itália,3516.0
-203.0,2,0,Centro,5760.0
-132.0,1,2,Passo dos Fortes,2939.0
-149.0,3,2,Presidente Médici,3354.0
-68.0,4,1,Jardim Itália,2887.0
-182.0,4,1,Presidente Médici,4209.0
-147.0,2,2,Presidente Médici,3567.0
-194.0,2,0,Jardim Itália,4937.0
-210.0,3,1,Jardim Itália,5853.0
-96.0,3,2,Presidente Médici,2504.0
-47.0,1,2,Efapi,1061.0
-73.0,3,0,Passo dos Fortes,2227.0
-113.0,1,2,Presidente Médici,2422.0
-210.0,1,1,Centro,5328.0
-102.0,3,2,Presidente Médici,2569.0
-176.0,1,0,Passo dos Fortes,3397.0
-133.0,2,1,Jardim Itália,3561.0
-65.0,3,2,Efapi,2308.0
-91.0,3,0,Jardim Itália,2986.0
-154.0,2,2,Passo dos Fortes,3975.0
-158.0,1,0,Passo dos Fortes,3160.0
-113.0,4,2,Presidente Médici,3075.0
-73.0,4,1,Passo dos Fortes,2260.0
-167.0,4,0,Jardim Itália,4810.0
-62.0,3,0,Centro,2522.0
-208.0,2,2,Presidente Médici,3802.0
-66.0,4,0,Jardim Itália,2491.0
-50.0,2,1,Efapi,1262.0
-125.0,1,0,Efapi,2228.0
-129.0,4,2,Passo dos Fortes,3797.0
-127.0,2,1,Presidente Médici,2524.0
-113.0,4,2,Jardim Itália,4190.0
-219.0,2,0,Presidente Médici,3952.0
-122.0,4,0,Presidente Médici,2159.0
-121.0,3,1,Passo dos Fortes,2987.0
-110.0,2,1,Presidente Médici,2664.0
-43.0,2,2,Efapi,968.0
-143.0,4,2,Passo dos Fortes,3962.0
-73.0,1,2,Centro,2994.0
-151.0,2,0,Centro,4154.0
-40.0,2,0,Jardim Itália,1465.0
-216.0,3,2,Jardim Itália,5672.0
-119.0,2,1,Passo dos Fortes,3229.0
-200.0,3,2,Centro,6338.0
-120.0,2,1,Centro,3846.0
-41.0,1,0,Centro,1672.0
-186.0,1,1,Presidente Médici,3566.0
-153.0,3,2,Efapi,3065.0
-179.0,2,1,Efapi,3155.0
-111.0,2,0,Jardim Itália,3121.0
-151.0,3,0,Jardim Itália,4006.0
-193.0,2,2,Presidente Médici,3371.0
-150.0,2,2,Efapi,3013.0
-96.0,1,2,Passo dos Fortes,1968.0
-156.0,2,0,Efapi,3216.0
+veiculo,potencia_hp,velocidade_kmh,aceleracao_0_100_s,assentos,torque_nm,fabricante,combustivel,motor,cilindrada_cc,bateria_kwh,preco_usd
+SF90 STRADALE,963.0,340.0,2.5,2.0,800.0,FERRARI,HIBRIDO PLUG-IN,V8,3990.0,,1100000.0
+PHANTOM,563.0,250.0,5.3,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,460000.0
+KA+,77.5,165.0,10.5,5.0,120.0,FORD,GASOLINA,1.2L PETROL,1200.0,,13500.0
+GT 63 S,630.0,250.0,3.2,4.0,900.0,MERCEDES,GASOLINA,V8,3982.0,,161000.0
+AUDI R8 Gt,602.0,320.0,3.6,2.0,560.0,AUDI,GASOLINA,V10,5204.0,,253290.0
+Mclaren 720s,710.0,341.0,2.9,2.0,770.0,BMW,GASOLINA,V8,3994.0,,499000.0
+VANTAGE F1,656.0,314.0,3.6,2.0,685.0,ASTON MARTIN,GASOLINA,V8,3982.0,,193440.0
+Continental GT Azure,550.0,318.0,4.0,4.0,900.0,BENTLEY,GASOLINA,V8,3996.0,,311000.0
+VENENO ROADSTER,750.0,356.0,2.9,2.0,690.0,LAMBORGHINI,GASOLINA,V12,6498.0,,4500000.0
+F8 TRIBUTO,710.0,340.0,2.9,2.0,770.0,FERRARI,GASOLINA,V8,3900.0,,280000.0
+812 GTS,789.0,340.0,2.9,2.0,718.0,FERRARI,GASOLINA,V12,6496.0,,350000.0
+PORTOFINO,592.0,320.0,3.2,4.0,760.0,FERRARI,GASOLINA,V8,3900.0,,210000.0
+ROMA,612.0,320.0,3.4,4.0,760.0,FERRARI,GASOLINA,V8,3900.0,,230000.0
+MONZA SP2,789.0,340.0,2.9,2.0,719.0,FERRARI,GASOLINA,V12,6496.0,,1700000.0
+F8 SPIDER,710.0,340.0,2.9,2.0,770.0,FERRARI,GASOLINA,V8,3900.0,,280000.0
+PORTOFINO M,612.0,320.0,3.2,4.0,760.0,FERRARI,GASOLINA,V8,3900.0,,220000.0
+ROMA SPIDER,612.0,320.0,3.4,4.0,760.0,FERRARI,GASOLINA,V8,3900.0,,240000.0
+GR SUPRA,382.0,250.0,4.1,2.0,500.0,TOYOTA,GASOLINA,I4,2998.0,,53900.0
+TOYOTA 86,205.0,226.0,6.4,4.0,205.0,TOYOTA,GASOLINA,BOXER-4,1998.0,,27000.0
+TOYOTA  GR86,228.0,226.0,5.6,4.0,250.0,TOYOTA,GASOLINA,BOXER-4,2387.0,,30000.0
+TOYOTA LAND CRUISER,381.0,220.0,6.7,7.0,500.0,TOYOTA,DIESEL,V8,5663.0,,85000.0
+TOYOTA SEQUOIA,381.0,200.0,6.9,7.0,651.0,TOYOTA,GASOLINA,V8,5663.0,,50000.0
+GT-R,600.0,315.0,2.9,4.0,637.0,NISSAN,GASOLINA,V6,3799.0,,113000.0
+370Z,332.0,250.0,4.7,2.0,366.0,NISSAN,GASOLINA,V6,3696.0,,30000.0
+Z PROTO,400.0,290.0,4.1,2.0,475.0,NISSAN,GASOLINA,V6,2998.0,,40000.0
+ALTIMA,188.0,225.0,7.3,5.0,380.0,NISSAN,GASOLINA,I4,2488.0,,25000.0
+MAXIMA,300.0,240.0,5.8,5.0,354.0,NISSAN,GASOLINA,V6,3498.0,,35000.0
+SENTRA,149.0,200.0,8.2,5.0,240.0,NISSAN,GASOLINA,I4,1998.0,,20000.0
+ROGUE,201.0,200.0,7.5,5.0,270.0,NISSAN,GASOLINA,I4,2488.0,,28000.0
+PATHFINDER,284.0,225.0,6.5,7.0,351.0,NISSAN,GASOLINA,V6,3498.0,,35000.0
+FRONTIER,310.0,180.0,6.8,5.0,381.0,NISSAN,GASOLINA,V6,3799.0,,30000.0
+TITAN,400.0,200.0,5.9,5.0,560.0,NISSAN,GASOLINA,V8,5598.0,,40000.0
+VALKYRIE,1160.0,402.0,2.5,2.0,900.0,ASTON MARTIN,HIBRIDO,V12,6496.0,,3200000.0
+VALHALLA,1000.0,362.0,2.5,2.0,1000.0,ASTON MARTIN,HIBRIDO,V8,3996.0,,1100000.0
+DBS SUPERLEGGERA,715.0,340.0,3.4,2.0,900.0,ASTON MARTIN,GASOLINA,V12,5204.0,,316000.0
+DB11,600.0,322.0,3.9,4.0,700.0,ASTON MARTIN,GASOLINA,V12,5204.0,,208000.0
+VANTAGE,503.0,313.0,3.6,2.0,685.0,ASTON MARTIN,GASOLINA,V8,3996.0,,142000.0
+DBX,542.0,291.0,4.5,5.0,700.0,ASTON MARTIN,GASOLINA,V8,3996.0,,189000.0
+RAPIDE AMR,580.0,328.0,4.2,4.0,630.0,ASTON MARTIN,GASOLINA,V12,5935.0,,240000.0
+VANQUISH,580.0,324.0,3.6,2.0,630.0,ASTON MARTIN,GASOLINA,V12,5935.0,,294000.0
+LAGONDA TARAF,540.0,314.0,4.2,4.0,630.0,ASTON MARTIN,GASOLINA,V12,5935.0,,1100000.0
+VICTOR,836.0,320.0,2.8,2.0,821.0,ASTON MARTIN,GASOLINA,V12,5204.0,,1300000.0
+SIAN,819.0,350.0,2.8,2.0,720.0,LAMBORGHINI,HIBRIDO,V12,6498.0,,2800000.0
+AVENTADOR SVJ,759.0,350.0,2.8,2.0,720.0,LAMBORGHINI,GASOLINA,V12,6498.0,,518000.0
+HURACAN PERFORMANTE,640.0,325.0,2.9,2.0,600.0,LAMBORGHINI,GASOLINA,V10,5204.0,,274000.0
+HURACAN EVO,640.0,325.0,2.9,2.0,600.0,LAMBORGHINI,GASOLINA,V10,5204.0,,261000.0
+AVENTADOR SV,740.0,350.0,2.8,2.0,690.0,LAMBORGHINI,GASOLINA,V12,6498.0,,493000.0
+URUS,641.0,305.0,3.6,5.0,850.0,LAMBORGHINI,GASOLINA,V8,3996.0,,211000.0
+HURACAN SPYDER,610.0,325.0,3.4,2.0,600.0,LAMBORGHINI,GASOLINA,V10,5204.0,,287000.0
+AVENTADOR ROADSTER,700.0,350.0,3.0,2.0,690.0,LAMBORGHINI,GASOLINA,V12,6498.0,,445000.0
+HURACAN  PERFORMANTE SPYDER,640.0,325.0,3.1,2.0,600.0,LAMBORGHINI,GASOLINA,V10,5204.0,,308000.0
+AVENTADOR S,740.0,350.0,2.9,2.0,690.0,LAMBORGHINI,GASOLINA,V12,6498.0,,421000.0
+HURACAN EVO SPYDER,640.0,325.0,3.1,2.0,600.0,LAMBORGHINI,GASOLINA,V10,5204.0,,287000.0
+URUS PERFORMANTE,641.0,305.0,3.3,5.0,850.0,LAMBORGHINI,GASOLINA,V8,3996.0,,242000.0
+AVENTADOR ULTIMAE,769.0,355.0,2.8,2.0,720.0,LAMBORGHINI,GASOLINA,V12,6498.0,,545000.0
+HURACAN EVO RWD,610.0,325.0,3.3,2.0,560.0,LAMBORGHINI,GASOLINA,V10,5204.0,,258000.0
+AVENTADOR SVJ ROADSTER,759.0,350.0,2.9,2.0,720.0,LAMBORGHINI,GASOLINA,V12,6498.0,,573000.0
+URUS S,671.0,305.0,3.3,5.0,850.0,LAMBORGHINI,GASOLINA,V8,3996.0,,263000.0
+HURACAN STO,640.0,325.0,3.0,2.0,565.0,LAMBORGHINI,GASOLINA,V10,5204.0,,327000.0
+AVENTADOR LP 780-4 ULTIMATE,769.0,355.0,2.8,2.0,720.0,LAMBORGHINI,GASOLINA,V12,6498.0,,545000.0
+HURACAN EVO RWD SPYDER,610.0,325.0,3.3,2.0,600.0,LAMBORGHINI,GASOLINA,V10,5204.0,,273000.0
+AVENTADOR SVJ XAGO,759.0,350.0,2.9,2.0,720.0,LAMBORGHINI,GASOLINA,V12,6498.0,,603000.0
+URUS GRAPHITE CAPSULE,641.0,305.0,3.3,5.0,850.0,LAMBORGHINI,GASOLINA,V8,3998.0,,253000.0
+HURACAN STO EVO,640.0,325.0,3.0,2.0,565.0,LAMBORGHINI,GASOLINA,V10,5204.0,,342000.0
+AVENTADOR LP 780-4 ULTIMATE ROADSTER,769.0,355.0,2.8,2.0,720.0,LAMBORGHINI,GASOLINA,V12,6498.0,,573000.0
+GHOST,591.0,250.0,4.8,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,332000.0
+WRAITH,624.0,250.0,4.4,4.0,870.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,330000.0
+DAWN,624.0,250.0,4.9,4.0,870.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,360000.0
+CULLINAN,563.0,250.0,5.2,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,325000.0
+PHANTOM EXTENDED,563.0,250.0,5.3,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,500000.0
+GHOST EXTENDED,591.0,250.0,4.8,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,370000.0
+WRAITH BLACK BADGE,624.0,250.0,4.3,4.0,870.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,360000.0
+DAWN BLACK BADGE,624.0,250.0,4.8,4.0,870.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,390000.0
+CULLINAN BLACK BADGE,563.0,250.0,5.1,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,350000.0
+PHANTOM COUPE,563.0,250.0,5.3,4.0,870.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,450000.0
+GHOST COUPE,591.0,250.0,4.8,4.0,850.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,340000.0
+WRAITH COUPE,624.0,250.0,4.4,4.0,870.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,330000.0
+DAWN CONVERTIBLE,624.0,250.0,4.9,4.0,870.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,380000.0
+CULLINAN SUV,563.0,250.0,5.2,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,320000.0
+BENZ S-CLASS S 580,496.0,250.0,4.4,5.0,700.0,MERCEDES,GASOLINA,V8,3982.0,,116000.0
+BENZ E-CLASS E 63 S,603.0,250.0,3.4,5.0,850.0,MERCEDES,GASOLINA,V8,3982.0,,104000.0
+BENZ CLA 45 AMG,382.0,250.0,4.1,5.0,500.0,MERCEDES,GASOLINA,I4,1991.0,,53000.0
+BENZ GLE 63 S,603.0,250.0,4.2,5.0,850.0,MERCEDES,GASOLINA,V8,3982.0,,113000.0
+BENZ S-CLASS S 500,429.0,250.0,4.9,5.0,700.0,MERCEDES,GASOLINA,V6,2996.0,,109000.0
+BENZ E-CLASS E 450,362.0,250.0,5.2,5.0,500.0,MERCEDES,GASOLINA,V6,2996.0,,62000.0
+BENZ CLS 450,362.0,250.0,5.2,5.0,500.0,MERCEDES,GASOLINA,V6,2996.0,,70000.0
+BENZ GT 53,429.0,250.0,4.5,5.0,700.0,MERCEDES,GASOLINA,V6,2996.0,,99000.0
+BENZ GLE 450,362.0,250.0,5.5,5.0,500.0,MERCEDES,GASOLINA,V6,2996.0,,63000.0
+BENZ A-CLASS A 45 S,416.0,250.0,3.9,5.0,500.0,MERCEDES,GASOLINA,I4,1991.0,,53000.0
+BENZ C-CLASS C 43,402.0,250.0,4.7,5.0,520.0,MERCEDES,GASOLINA,V6,2996.0,,52000.0
+BENZ E-CLASS E 350,255.0,250.0,5.7,5.0,500.0,MERCEDES,GASOLINA,I4,1991.0,,49000.0
+BENZ GLE 350,255.0,250.0,6.1,5.0,500.0,MERCEDES,GASOLINA,I4,1991.0,,53000.0
+BENZ GLC 43,402.0,250.0,4.7,5.0,520.0,MERCEDES,GASOLINA,V6,2996.0,,54000.0
+BENZ GLA 45,382.0,250.0,4.3,5.0,500.0,MERCEDES,GASOLINA,I4,1991.0,,48000.0
+BENZ GLC 350,255.0,250.0,6.1,5.0,500.0,MERCEDES,GASOLINA,I4,1991.0,,46000.0
+BENZ GLE 53,429.0,250.0,5.2,5.0,620.0,MERCEDES,GASOLINA,V6,2996.0,,71000.0
+BENZ S-CLASS S 350,255.0,250.0,6.5,5.0,500.0,MERCEDES,GASOLINA,I4,1991.0,,90000.0
+BENZ EQS 53,751.0,250.0,3.4,5.0,950.0,MERCEDES,ELETRICO,ELECTRIC MOTOR,,,102000.0
+BENZ MAYBACH S 680,630.0,250.0,4.7,5.0,1000.0,MERCEDES,GASOLINA,V12,5980.0,,200000.0
+M5 CS,627.0,305.0,3.0,5.0,750.0,BMW,GASOLINA,V8,4395.0,,142000.0
+M4 GTS,493.0,305.0,3.7,4.0,600.0,BMW,GASOLINA,I6,2993.0,,133000.0
+M3 COMPETITION,503.0,285.0,3.5,5.0,650.0,BMW,GASOLINA,I6,2993.0,,76000.0
+M2 CS,444.0,280.0,4.0,4.0,550.0,BMW,GASOLINA,I6,2993.0,,83000.0
+X5 M COMPETITION,523.0,285.0,4.1,5.0,750.0,BMW,GASOLINA,V8,4935.0,,114000.0
+X3 M COMPETITION,503.0,285.0,4.1,5.0,650.0,BMW,GASOLINA,I6,2993.0,,69000.0
+M8 GRAN COUPE,523.0,305.0,3.3,5.0,750.0,BMW,GASOLINA,V8,4395.0,,146000.0
+M850i DRIVE COUPE,523.0,285.0,3.7,4.0,750.0,BMW,GASOLINA,V8,4935.0,,108000.0
+DAWN BLACK BADGE VOLANTE,563.0,250.0,4.8,4.0,840.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,398000.0
+CULLINAN BLACK BADGE SUV,563.0,250.0,5.1,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,381000.0
+PHATOM TRANQUILITY,563.0,250.0,5.3,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,475000.0
+GHOST ZENITH,563.0,250.0,4.9,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,335000.0
+WRAITH EAGLE VIII,623.0,250.0,4.5,4.0,800.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,349000.0
+PHATOM ORCHID,563.0,250.0,5.3,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,495000.0
+GHOST AZURE,563.0,250.0,4.9,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,355000.0
+WRAITH KRYPTOS,623.0,250.0,4.5,4.0,800.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,369000.0
+DAWN SILVER BULLET,563.0,250.0,4.8,4.0,840.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,418000.0
+CULLINAN FUX ORANGE,563.0,250.0,5.1,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,401000.0
+PHANTOM CELESTIAL,563.0,250.0,5.3,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,515000.0
+GHOST MYSORE,563.0,250.0,4.9,5.0,900.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,375000.0
+WRAITH LUMINARY,623.0,250.0,4.5,4.0,800.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,389000.0
+DAWN BLACK BADGE ADAMAS,563.0,250.0,4.8,4.0,840.0,ROLLS ROYCE,GASOLINA,V12,6592.0,,439000.0
+CULLINAN RED DIAMOND,563.0,250.0,5.1,5.0,850.0,ROLLS ROYCE,GASOLINA,V12,6749.0,,421000.0
+R8 V10 PLUS,610.0,330.0,3.2,2.0,560.0,AUDI,GASOLINA,V10,5204.0,,194000.0
+RS7 SPORTBACK,591.0,305.0,3.6,5.0,800.0,AUDI,GASOLINA,V8,3993.0,,114000.0
+S8,563.0,305.0,4.3,5.0,800.0,AUDI,GASOLINA,V8,3993.0,,101000.0
+RS6 AVANT,591.0,305.0,3.6,5.0,800.0,AUDI,GASOLINA,V8,3993.0,,109000.0
+S7 SPORTBACK,563.0,305.0,4.3,5.0,650.0,AUDI,GASOLINA,V8,3993.0,,96000.0
+A8,335.0,250.0,5.7,5.0,600.0,AUDI,GASOLINA,V6,2995.0,,86000.0
+S5 COUPE,349.0,250.0,4.8,4.0,500.0,AUDI,GASOLINA,V6,2995.0,,64000.0
+SQ5,349.0,250.0,5.4,5.0,500.0,AUDI,GASOLINA,V6,2995.0,,62000.0
+S4 SEDAN,349.0,250.0,4.7,5.0,500.0,AUDI,GASOLINA,V6,2995.0,,59000.0
+S3 SEDAN,306.0,250.0,4.8,5.0,400.0,AUDI,GASOLINA,I4,1984.0,,52000.0
+Q7,335.0,250.0,6.3,7.0,600.0,AUDI,GASOLINA,V6,2995.0,,60000.0
+Q5,248.0,240.0,6.3,5.0,500.0,AUDI,GASOLINA,I4,1984.0,,43000.0
+A7,335.0,250.0,5.7,5.0,600.0,AUDI,GASOLINA,V6,2995.0,,68000.0
+A6,335.0,250.0,5.7,5.0,600.0,AUDI,GASOLINA,V6,2995.0,,58000.0
+A5 COUPE,248.0,240.0,6.3,4.0,500.0,AUDI,GASOLINA,I4,1984.0,,45000.0
+A4,248.0,240.0,6.5,5.0,400.0,AUDI,GASOLINA,I4,1984.0,,39000.0
+Q3,248.0,230.0,7.3,5.0,400.0,AUDI,GASOLINA,I4,1984.0,,35000.0
+E-TRON,402.0,200.0,5.5,5.0,664.0,AUDI,ELETRICO,ELECTRIC,,95.0,75000.0
+E-TRON SPORTBACK,402.0,200.0,5.5,5.0,664.0,AUDI,ELETRICO,ELECTRIC,,95.0,78000.0
+TT COUPE,248.0,250.0,5.3,2.0,400.0,AUDI,GASOLINA,I4,1984.0,,49000.0
+I8 ROADSTER,369.0,250.0,4.4,2.0,570.0,BMW,HIBRIDO,ELECTRIC MOTOR,,11.6,165000.0
+330i,255.0,250.0,5.6,5.0,400.0,BMW,GASOLINA,I4,1998.0,,45000.0
+M340i XDRIVE,382.0,250.0,4.1,5.0,500.0,BMW,GASOLINA,I6,2998.0,,57000.0
+430i COUPE,255.0,250.0,5.8,4.0,400.0,BMW,GASOLINA,I4,1998.0,,48000.0
+M4 COMPETITION,503.0,290.0,3.8,4.0,650.0,BMW,GASOLINA,I6,2993.0,,81000.0
+530i,248.0,250.0,5.9,5.0,400.0,BMW,GASOLINA,I4,1998.0,,57000.0
+M550i XDRIVE,523.0,250.0,3.6,5.0,650.0,BMW,GASOLINA,V8,4395.0,,78000.0
+118i,136.0,213.0,8.5,5.0,220.0,BMW,GASOLINA,I3,1499.0,,32000.0
+128ti,261.0,250.0,6.1,5.0,400.0,BMW,GASOLINA,I4,1998.0,,42000.0
+M135i XDRIVE,302.0,250.0,4.8,5.0,450.0,BMW,GASOLINA,I4,1998.0,,30000.0
+116D,116.0,200.0,10.3,5.0,280.0,BMW,DIESEL,I3,1496.0,,30000.0
+120D XDRIVE,190.0,230.0,6.9,5.0,400.0,BMW,DIESEL,I4,1995.0,,38000.0
+116i,109.0,200.0,10.9,5.0,200.0,BMW,GASOLINA,I3,1499.0,,28000.0
+118D,150.0,216.0,8.4,5.0,380.0,BMW,DIESEL,I4,1995.0,,34000.0
+120i,178.0,230.0,7.1,5.0,300.0,BMW,GASOLINA,I4,1998.0,,37000.0
+125i,224.0,240.0,6.1,5.0,400.0,BMW,GASOLINA,I4,1998.0,,42000.0
+114D,95.0,185.0,12.2,5.0,270.0,BMW,DIESEL,I3,1496.0,,27000.0
+114i,102.0,195.0,11.2,5.0,200.0,BMW,GASOLINA,I4,1598.0,,26000.0
+125D,224.0,240.0,6.3,5.0,400.0,BMW,DIESEL,I4,1995.0,,44000.0
+118i XDRIVE,136.0,211.0,8.9,5.0,250.0,BMW,GASOLINA,I3,1499.0,,34000.0
+116D EFFICIENTDYNAMICS,116.0,200.0,10.9,5.0,270.0,BMW,DIESEL,I3,1496.0,,30000.0
+118i SPORTLINE,136.0,213.0,8.5,5.0,250.0,BMW,GASOLINA,I3,1499.0,,35000.0
+118i M SPORT,136.0,213.0,8.5,5.0,250.0,BMW,GASOLINA,I3,1499.0,,37000.0
+120i M SPORT,178.0,230.0,7.1,5.0,300.0,BMW,GASOLINA,I4,1998.0,,39000.0
+116i EFFICIENTDYNAMICS,109.0,195.0,10.9,5.0,200.0,BMW,GASOLINA,I4,1598.0,,29000.0
+116D ADVANTAGE,116.0,200.0,10.5,5.0,270.0,BMW,DIESEL,I3,1496.0,,31000.0
+120D EFFICIENTDYNAMICS,163.0,225.0,7.7,5.0,400.0,BMW,DIESEL,I4,1995.0,,39000.0
+118i SHADOW LINE,136.0,213.0,8.5,5.0,250.0,BMW,GASOLINA,I3,1499.0,,36000.0
+118D SPORT LINE,150.0,216.0,8.4,5.0,380.0,BMW,DIESEL,I4,1995.0,,36000.0
+120i XDRIVE,178.0,230.0,7.2,5.0,300.0,BMW,GASOLINA,I4,1998.0,,40000.0
+114D SPORT LINE,95.0,185.0,12.2,5.0,270.0,BMW,DIESEL,I3,1496.0,,28000.0
+118i URBAN LINE,136.0,213.0,8.5,5.0,250.0,BMW,GASOLINA,I3,1499.0,,35000.0
+XC90,247.0,200.0,6.5,7.0,400.0,VOLVO,MISTO (DIESEL/GASOLINA),I6,1969.0,,60000.0
+XC60,247.0,220.0,6.4,5.0,400.0,VOLVO,MISTO (DIESEL/GASOLINA),I6,1969.0,,55000.0
+S90,295.0,250.0,5.9,5.0,400.0,VOLVO,MISTO (DIESEL/GASOLINA),I6,1969.0,,60000.0
+SPORTAGE LX,187.0,200.0,8.0,5.0,250.0,KIA,GASOLINA,I4,2480.0,,27000.0
+SPORTAGE EX,187.0,200.0,8.0,5.0,250.0,KIA,GASOLINA,I4,2480.0,,30000.0
+SPORTAGE GT-LINE,187.0,200.0,8.0,5.0,350.0,KIA,GASOLINA,I4,2480.0,,32000.0
+SPORTAGE SX TURBO,240.0,210.0,6.7,5.0,400.0,KIA,GASOLINA,I4,1998.0,,36000.0
+SPORTAGE NIGHTFALL EDITION,187.0,200.0,8.0,5.0,350.0,KIA,GASOLINA,I4,2480.0,,33000.0
+CIVIC TYPE R,315.0,272.0,5.7,5.0,400.0,HONDA,GASOLINA,I4,1996.0,,44000.0
+SPORTAGE PHEV,261.0,180.0,8.0,5.0,350.0,KIA,HIBRIDO PLUG-IN,I4 + ELECTRIC,,,41000.0
+SPORTAGE 2024(BASE MODEL),187.0,200.0,8.0,5.0,250.0,KIA,GASOLINA,I4,2480.0,,26000.0
+SPORTAGE 2024(TOP TRIM),240.0,210.0,6.7,5.0,400.0,KIA,GASOLINA,I4,1998.0,,38000.0
+SPORTAGE 2024(BASE AWD),187.0,200.0,8.3,5.0,250.0,KIA,GASOLINA,I4,2480.0,,29000.0
+SPORTAGE X-LINE,187.0,200.0,8.0,5.0,350.0,KIA,GASOLINA,I4,2480.0,,32500.0
+SPORTAGE 2024(S TRIM),187.0,200.0,8.2,5.0,250.0,KIA,GASOLINA,I4,2480.0,,28000.0
+ACCORD,192.0,201.0,7.1,5.0,370.0,HONDA,GASOLINA,I4,1498.0,,29400.0
+SPORTAGE 2024(HYBRID AWD),227.0,180.0,8.0,5.0,350.0,KIA,HIBRIDO,I4 + ELECTRIC,,,37000.0
+SPORTAGE 2024(PLUG-IN HYBRID AWD),261.0,180.0,7.9,5.0,350.0,KIA,HIBRIDO PLUG-IN,I4 + ELECTRIC,,,42000.0
+SPORTAGE 2024(X-PRO),187.0,200.0,8.1,5.0,400.0,KIA,GASOLINA,I4,2480.0,,36000.0
+SPORTAGE 2024(X-PRO PRESTIGE),187.0,200.0,8.1,5.0,400.0,KIA,GASOLINA,I4,2480.0,,38000.0
+SPORTAGE 2024(SX TURBO AWD),240.0,210.0,6.5,5.0,400.0,KIA,GASOLINA,I4,1998.0,,40000.0
+SPORTAGE 2024(BASE FWD),187.0,200.0,8.5,5.0,250.0,KIA,GASOLINA,I4,2480.0,,26500.0
+CR-V,190.0,186.0,8.2,5.0,400.0,HONDA,HIBRIDO,I4,1498.0,,30000.0
+PILOT,285.0,209.0,6.3,8.0,360.0,HONDA,GASOLINA,V6,3471.0,,40000.0
+CIVIC HATCHBACK,180.0,220.0,6.8,5.0,300.0,HONDA,GASOLINA,I4,1498.0,,26350.0
+CAMRY,301.0,220.0,6.0,5.0,250.0,TOYOTA,HIBRIDO,V6,3500.0,,27000.0
+COROLLA,139.0,180.0,9.4,5.0,200.0,TOYOTA,HIBRIDO,I4,1798.0,,22500.0
+PRIUS,121.0,180.0,10.5,5.0,142.0,TOYOTA,HIBRIDO,I4,1798.0,,26700.0
+RAV4,203.0,200.0,8.1,5.0,400.0,TOYOTA,HIBRIDO,I4,2494.0,,27100.0
+HIGHLANDER,295.0,220.0,7.2,7.0,370.0,TOYOTA,HIBRIDO,V6,3456.0,,38400.0
+4RUNNER,270.0,200.0,7.5,5.0,400.0,TOYOTA,GASOLINA,V6,3956.0,,37400.0
+TACOMA,159.0,180.0,9.5,5.0,400.0,TOYOTA,GASOLINA,I4,2694.0,,26400.0
+TUNDRA,381.0,220.0,6.7,5.0,650.0,TOYOTA,GASOLINA,V8,5663.0,,39900.0
+AVALON,301.0,220.0,6.9,5.0,400.0,TOYOTA,GASOLINA,V6,3456.0,,41400.0
+MIRAI,151.0,180.0,9.2,5.0,335.0,TOYOTA,HYDROGEN,I4,1798.0,,52400.0
+SIENNA,245.0,190.0,8.0,7.0,360.0,TOYOTA,HIBRIDO,V6,2494.0,,44150.0
+VENZA,219.0,200.0,7.5,5.0,400.0,TOYOTA,HIBRIDO,I4,2494.0,,33400.0
+HIGHLANDER HYBRID,240.0,220.0,8.2,7.0,350.0,TOYOTA,HIBRIDO,V6,3456.0,,40400.0
+LAND CRUISER PRADO,282.0,200.0,7.2,7.0,450.0,TOYOTA,MISTO (DIESEL/GASOLINA),V6,3956.0,,49400.0
+TUNDRA HYBRID,344.0,220.0,6.2,5.0,650.0,TOYOTA,HIBRIDO,V6,3456.0,,43400.0
+YARIS,106.0,180.0,11.2,5.0,150.0,TOYOTA,GASOLINA,I4,1496.0,,18400.0
+C-HR,144.0,200.0,10.2,5.0,250.0,TOYOTA,HIBRIDO,I4,1986.0,,24400.0
+BZ4X,218.0,200.0,7.5,5.0,330.0,TOYOTA,ELETRICO,ELECTRIC,,64.8,43400.0
+CROWN,236.0,200.0,7.6,5.0,400.0,TOYOTA,HIBRIDO,HYBRID,2494.0,,38400.0
+MR2,168.0,200.0,6.9,2.0,400.0,TOYOTA,GASOLINA,I4,1986.0,,29000.0
+CELICA,140.0,200.0,8.5,5.0,250.0,TOYOTA,GASOLINA,I4,1986.0,,25000.0
+CITY,119.0,180.0,10.2,5.0,145.0,HONDA,HIBRIDO,I4,1497.0,,15400.0
+CIVIC,158.0,200.0,8.5,5.0,400.0,HONDA,GASOLINA,I4,1996.0,,20400.0
+I10,87.0,160.0,12.2,5.0,120.0,HYUNDAI,GASOLINA,"1.2L,4-CYLINDER,INLINE-4(I4)",1197.0,,12400.0
+I20,99.0,180.0,10.5,5.0,250.0,HYUNDAI,HIBRIDO,"1.4L,4-CYLINDER,INLINE-4(I4)",1396.0,,15400.0
+ELANTRA,147.0,200.0,9.5,5.0,250.0,HYUNDAI,HIBRIDO,"2.0L,4-CYLINDER,INLINE-4(I4)",1999.0,,18400.0
+XUV500,155.0,180.0,10.5,7.0,400.0,MAHINDRA,DIESEL,"2.2L,4-CYLINDER,INLINE-4(I4)",2179.0,,18400.0
+SCORPIO,140.0,160.0,11.2,7.0,280.0,MAHINDRA,DIESEL,"2.2L,4-CYLINDER,INLINE-4(I4)",2179.0,,16400.0
+THAR,150.0,180.0,10.5,4.0,320.0,MAHINDRA,MISTO (DIESEL/GASOLINA),"2.0L,4-CYLINDER,INLINE-4(I4)",1997.0,,20400.0
+SWIFT,83.0,160.0,12.2,5.0,113.0,MARUTI SUZUKI,GASOLINA,"1.2L,4-CYLINDER,INLINE-4(I4)",1197.0,,10400.0
+DZIRE,83.0,160.0,12.2,5.0,113.0,MARUTI SUZUKI,MISTO (DIESEL/GASOLINA),"1.2L,4-CYLINDER,INLINE-4(I4)",1197.0,,11400.0
+BREZZA,103.0,180.0,11.5,5.0,200.0,MARUTI SUZUKI,GASOLINA,"1.5L,4-CYLINDER,INLINE(I4)",1462.0,,14400.0
+PRIUS PRIME,220.0,180.0,6.7,5.0,220.0,TOYOTA,HIBRIDO PLUG-IN,"2.0L,4-CYLINDER,WITH HYBRID SYSTEM",1998.0,,31100.0
+GR COROLLA,300.0,230.0,5.0,5.0,370.0,TOYOTA,GASOLINA,"1.6L,TURBOCHARGED INLINE-3",1618.0,,36995.0
+LAND CRUISER 300,305.0,210.0,6.8,7.0,650.0,TOYOTA,MISTO (DIESEL/GASOLINA),"3.3L,V6,TWIN TURBO DIESEL",3346.0,,58500.0
+TUNDRA I-FORCE MAX,437.0,180.0,6.2,5.0,750.0,TOYOTA,HIBRIDO,"3.5L,V6,HYBRID TWIN-TURBO",3445.0,,56000.0
+COROLLA HATCHBACK XSE,169.0,190.0,8.2,5.0,250.0,TOYOTA,GASOLINA,"2.0L,INLINE-4",1987.0,,25390.0
+MIRAI,152.0,180.0,9.0,5.0,335.0,TOYOTA,HYDROGEN,"HYDROGEN FUEL CELL,ELECTRIC MOTOR",,1.24,49500.0
+HILUX GR SPORT,224.0,170.0,10.0,5.0,500.0,TOYOTA,MISTO (DIESEL/GASOLINA),"2.8L,TURBO,DIESEL",2755.0,,50000.0
+ALPHARD EXECUTIVE LOUNGE,296.0,180.0,8.5,7.0,400.0,TOYOTA,GASOLINA,"2.5L,INLINE-4,HYBRID,OR 3.5L,V6",2494.0,,60000.0
+FORTUNER GR SPORT,204.0,175.0,10.5,7.0,500.0,TOYOTA,MISTO (DIESEL/GASOLINA),"2.8L,TURBO,DIESEL",2755.0,,55000.0
+INNOVA HYCROSS,184.0,165.0,9.5,7.0,250.0,TOYOTA,HIBRIDO,2.0L HYBRID,1987.0,,40000.0
+COASTER,134.0,120.0,,20.0,500.0,TOYOTA,DIESEL,"4.0L,DIESEL",4009.0,,70000.0
+URBAN CRUISER TAISOR,114.0,170.0,11.0,5.0,130.0,TOYOTA,GASOLINA,"1.5L,HYBRID",1490.0,,25000.0
+AYGO X,71.0,160.0,14.8,4.0,93.0,TOYOTA,GASOLINA,"1.0L,INLINE-3",998.0,,18000.0
+HILUX REVO ROCCO,204.0,175.0,10.0,5.0,500.0,TOYOTA,DIESEL,"2.8L,TURBO,DIESEL",2755.0,,50000.0
+PROACE VERSO ELECTRIC,136.0,130.0,13.5,7.0,280.0,TOYOTA,ELETRICO,ELECTRIC MOTOR,,75.0,55000.0
+CENTURY SUV,406.0,200.0,6.0,5.0,500.0,TOYOTA,GASOLINA,"3.5L,V6,PLUG IN HYBRID",3456.0,,170000.0
+COROLLA SEDAN HYBRID,134.0,180.0,10.0,5.0,300.0,TOYOTA,HIBRIDO,"1.8L,HYBRID",1798.0,,24000.0
+BZ3,241.0,160.0,7.5,5.0,340.0,TOYOTA,ELETRICO,ELECTRIC MOTOR,,65.0,35000.0
+GR YARIS,268.0,230.0,5.5,4.0,390.0,TOYOTA,GASOLINA,"1.6L,TURBOCHARGED INLINE-3",1618.0,,45000.0
+SANTA FE,253.0,180.0,9.3,7.0,420.0,HYUNDAI,HIBRIDO,1.6L PETROL + PLUG IN HYBRID SYSTEM,1600.0,,50000.0
+IONIQ 5,225.0,185.0,7.4,5.0,350.0,HYUNDAI,ELETRICO,ELECTRIC MOTOR,,72.6,41000.0
+Santa Cruz,281.0,215.0,6.5,5.0,400.0,HYUNDAI,GASOLINA,2.5L TURBOCHARGED INLINE-4,2500.0,,40799.0
+Kona,147.0,185.0,10.0,5.0,400.0,HYUNDAI,GASOLINA,1.6L PETROL,1591.0,,20500.0
+Elantra,147.0,210.0,8.3,5.0,250.0,HYUNDAI,HIBRIDO,2.0L INLINE-4,2000.0,,19950.0
+Urvan,2488.0,140.0,14.0,15.0,356.0,NISSAN,DIESEL,2.5L TURBO DIESE,,,28000.0
+IONIQ 6,320.0,185.0,5.2,5.0,350.0,HYUNDAI,ELETRICO,ELECTRIC MOTOR,,53.6,41450.0
+Tucson,187.0,180.0,6.1,5.0,400.0,HYUNDAI,HIBRIDO,2.5L INLINE-4,2500.0,,30500.0
+Palisade,291.0,240.0,6.3,7.0,355.0,HYUNDAI,GASOLINA,3.8L V6,3800.0,,52000.0
+Sonata,191.0,240.0,8.0,5.0,250.0,HYUNDAI,HIBRIDO,2.5L INLINE-4,2500.0,,25000.0
+Accent,120.0,180.0,9.8,5.0,151.0,HYUNDAI,GASOLINA,1.6L INLINE-4,1600.0,,15000.0
+Venue,121.0,180.0,9.5,5.0,240.0,HYUNDAI,GASOLINA,1.6L INLINE-4,1600.0,,18000.0
+KONA Electric,200.0,200.0,6.1,5.0,395.0,HYUNDAI,ELETRICO,ELECTRIC MOTOR,,39.2,40000.0
+Veloster,275.0,220.0,6.0,4.0,264.0,HYUNDAI,GASOLINA,2.0L INLINE-4,2000.0,,25000.0
+NEXO,161.0,180.0,7.8,5.0,400.0,HYUNDAI,HYDROGEN,ELECTRIC MOTOR,,1.56,38000.0
+Ioniq,139.0,160.0,8.5,5.0,295.0,HYUNDAI,HIBRIDO,1.6L INLINE-4,1600.0,,18000.0
+Genesis,291.0,240.0,6.3,5.0,400.0,HYUNDAI,GASOLINA,3.8L V6,3800.0,,52000.0
+Azera,278.0,240.0,6.5,5.0,250.0,HYUNDAI,GASOLINA,3.3L V6,3300.0,,55000.0
+Equus,278.0,240.0,6.5,5.0,400.0,HYUNDAI,GASOLINA,3.3L V6,3300.0,,55000.0
+Tiburon,160.0,200.0,8.2,4.0,320.0,HYUNDAI,GASOLINA,2.0L INLINE-4,2000.0,,19000.0
+Elantra GT,160.0,200.0,8.3,5.0,320.0,HYUNDAI,GASOLINA,1.6L TURBO GDI 4-CYLINDER,2000.0,,22000.0
+Golf,215.0,210.0,8.5,5.0,250.0,VOLKSWAGEN,GASOLINA,1.5L TURBO I4 / ELECTRIC,,,23000.0
+Passat,215.0,210.0,7.8,5.0,250.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,25000.0
+Tiguan,190.0,209.0,8.5,7.0,300.0,VOLKSWAGEN,HIBRIDO,2.0L TURBO I4,1984.0,,28505.0
+Jetta,189.0,210.0,7.7,5.0,250.0,VOLKSWAGEN,GASOLINA,1.5L TURBO I4,1498.0,,21995.0
+Polo,140.0,190.0,9.5,5.0,175.0,VOLKSWAGEN,GASOLINA,1.0L TURBO I3 / 1.6L DIESEL,999.0,,18000.0
+Arteon,215.0,250.0,5.6,5.0,350.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,46000.0
+ID.4,251.5,160.0,7.8,5.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,39735.0
+Up!,82.0,160.0,13.0,4.0,95.0,VOLKSWAGEN,GASOLINA,ELECTRIC,,32.3,15000.0
+Touareg,365.5,235.0,5.9,5.0,600.0,VOLKSWAGEN,MISTO (DIESEL/GASOLINA),3.0L V6 TURBO DIESEL / 4.0L V8,2967.0,,55000.0
+Scirocco,202.5,233.0,6.0,4.0,350.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,35000.0
+Beetle,157.5,205.0,7.0,4.0,240.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,20000.0
+Amarok,210.5,180.0,7.9,5.0,550.0,VOLKSWAGEN,DIESEL,3.0L V6 TURBO DIESEL,2967.0,,40000.0
+T-Roc,207.5,205.0,7.2,5.0,320.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,30000.0
+Sharan,185.0,200.0,9.3,7.0,280.0,VOLKSWAGEN,MISTO (DIESEL/GASOLINA),2.0L TURBO I4,1984.0,,33000.0
+Caddy,126.0,185.0,10.5,7.0,250.0,VOLKSWAGEN,MISTO (DIESEL/GASOLINA),1.5L TURBO I4,1498.0,,28000.0
+NV1500,261.0,160.0,9.5,12.0,385.0,NISSAN,GASOLINA,4.0L V6,3954.0,,33000.0
+Taigo,122.5,183.0,10.0,5.0,200.0,VOLKSWAGEN,GASOLINA,1.5L TURBO I4,1498.0,,24000.0
+California,177.0,180.0,13.0,7.0,340.0,VOLKSWAGEN,DIESEL,2.0L TURBO I4,1984.0,,70000.0
+ID.3,204.0,160.0,7.3,5.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,67.5,35000.0
+ID. Buzz,204.0,145.0,10.2,7.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,59995.0
+Golf GTI,245.0,250.0,5.9,5.0,350.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,31965.0
+Golf R,315.0,250.0,4.6,5.0,420.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,44640.0
+Passat Alltrack,215.0,220.0,7.8,5.0,400.0,VOLKSWAGEN,DIESEL,2.0L TURBO DIESEL I4,1968.0,,36000.0
+Polo GTI,204.0,238.0,6.7,5.0,320.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,28000.0
+Up! GTI,115.0,196.0,8.8,4.0,200.0,VOLKSWAGEN,GASOLINA,1.0L TURBO I3,999.0,,20000.0
+T-Cross,122.5,200.0,10.2,5.0,250.0,VOLKSWAGEN,GASOLINA,1.0L TURBO I3 / 1.5L TURBO I4,999.0,,25000.0
+ID.5,236.5,180.0,8.4,5.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,45000.0
+ID. Buzz Cargo,204.0,145.0,10.2,3.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,55000.0
+Touareg R,462.0,250.0,5.1,5.0,700.0,VOLKSWAGEN,HIBRIDO,PLUG-IN HYBRID V6,2995.0,,70000.0
+Multivan,184.0,190.0,9.4,7.0,350.0,VOLKSWAGEN,HIBRIDO,PLUG-IN HYBRID / DIESEL I4,1395.0,,50000.0
+Polo BlueMotion,85.0,190.0,10.5,5.0,250.0,VOLKSWAGEN,DIESEL,1.2L DIESEL I3,1199.0,,22000.0
+Golf Sportsvan,140.0,210.0,8.9,5.0,250.0,VOLKSWAGEN,GASOLINA,1.5L TURBO I4,1498.0,,30000.0
+Golf Alltrack,173.5,210.0,7.1,5.0,350.0,VOLKSWAGEN,GASOLINA,2.0L TURBO DIESEL I4,1968.0,,35000.0
+Scirocco R,280.0,250.0,5.5,4.0,350.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,40000.0
+Tiguan Allspace,207.0,215.0,7.6,7.0,320.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,35000.0
+Arteon 4MOTION,255.0,250.0,5.6,5.0,350.0,VOLKSWAGEN,GASOLINA,2.0L TURBO I4,1984.0,,48000.0
+ID.4 GTX,299.0,180.0,6.2,5.0,460.0,VOLKSWAGEN,ELETRICO,ELECTRIC AWD,,77.0,50000.0
+ID.3 Pro,204.0,160.0,7.3,5.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,58.0,35000.0
+Golf Variant,140.0,220.0,7.5,5.0,320.0,VOLKSWAGEN,GASOLINA,1.5L TURBO I4 / 2.0L DIESEL I4,1498.0,,32000.0
+Crafter,139.5,160.0,13.0,3.0,410.0,VOLKSWAGEN,DIESEL,2.0L TURBO DIESEL I4,1968.0,,40000.0
+Lupo,67.5,170.0,14.3,4.0,120.0,VOLKSWAGEN,GASOLINA,1.4L I3 GAS / 1.2L DIESEL I3,1390.0,,15000.0
+Corrado,190.0,235.0,6.4,4.0,245.0,VOLKSWAGEN,GASOLINA,2.9L VR6,2861.0,,25000.0
+Phaeton,345.0,250.0,6.1,5.0,560.0,VOLKSWAGEN,GASOLINA,3.0L V6 DIESEL / 6.0L W12 GAS,2967.0,,85000.0
+Golf Cabriolet,157.5,217.0,8.4,4.0,200.0,VOLKSWAGEN,GASOLINA,1.2L I4 TURBO / 2.0L I4 TURBO,1197.0,,30000.0
+Santana,110.0,190.0,12.9,5.0,145.0,VOLKSWAGEN,GASOLINA,1.5L I4 GAS,1498.0,,15000.0
+Polo Vivo,95.0,170.0,10.8,5.0,132.0,VOLKSWAGEN,GASOLINA,1.4L I4 GAS / 1.6L I4 GAS,1390.0,,14000.0
+Karmann Ghia,47.0,138.0,23.0,2.0,106.0,VOLKSWAGEN,GASOLINA,1.2L I4 GAS,1192.0,,25000.0
+Fox,65.0,148.0,17.5,5.0,93.0,VOLKSWAGEN,GASOLINA,1.2L I4 GAS / 1.4L I4 GAS,1198.0,,12000.0
+Vento,107.5,186.0,11.7,5.0,153.0,VOLKSWAGEN,GASOLINA,1.6L I4 GAS / DIESEL,1598.0,,18000.0
+Golf Electric,136.0,140.0,10.4,5.0,290.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,35.8,33000.0
+Bora,125.0,200.0,9.4,5.0,220.0,VOLKSWAGEN,GASOLINA,1.6L I4 GAS / 1.9L I4 DIESEL,1598.0,,20000.0
+Teramont,255.5,190.0,8.6,7.0,350.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO / 3.6L V6 GAS,1984.0,,32000.0
+Taos,158.0,193.0,8.4,5.0,250.0,VOLKSWAGEN,GASOLINA,1.5L I4 TURBO,1498.0,,24000.0
+Up! Cabriolet,98.5,160.0,12.4,4.0,95.0,VOLKSWAGEN,GASOLINA,1.0L I3 TURBO,999.0,,18000.0
+T-Roc Cabriolet,132.5,205.0,9.6,4.0,250.0,VOLKSWAGEN,GASOLINA,1.0L I3 TURBO / 1.5L I4 TURBO,999.0,,35000.0
+Passat CC,240.0,240.0,7.3,5.0,280.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,40000.0
+Transporter,153.0,180.0,12.2,9.0,340.0,VOLKSWAGEN,DIESEL,2.0L I4 TURBO DIESEL,1968.0,,35000.0
+Amarok V6,231.0,191.0,7.9,5.0,580.0,VOLKSWAGEN,DIESEL,3.0L V6 TURBO DIESEL,2967.0,,45000.0
+ID.2,170.0,160.0,8.0,5.0,220.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,50.0,25000.0
+Polo TDI,90.0,190.0,9.9,5.0,250.0,VOLKSWAGEN,DIESEL,1.4L I4 DIESEL / 1.6L DIESEL,1390.0,,20000.0
+Golf GTE,204.0,222.0,7.6,5.0,350.0,VOLKSWAGEN,HIBRIDO,PLUG-IN HYBRID (1.4L I4 TURBO),1395.0,,40000.0
+Touareg V8,421.0,250.0,4.9,5.0,770.0,VOLKSWAGEN,GASOLINA,4.0L V8 TURBO DIESEL,3956.0,,70000.0
+Beetle Dune,150.0,200.0,7.5,4.0,250.0,VOLKSWAGEN,GASOLINA,1.4L I4 TURBO,1395.0,,30000.0
+Passat B8,215.0,210.0,8.7,5.0,250.0,VOLKSWAGEN,GASOLINA,1.5L I4 TURBO / 2.0L DIESEL,1498.0,,28000.0
+ID.4 Pro S,201.0,180.0,7.8,5.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,45000.0
+Golf Country,98.0,165.0,12.0,5.0,170.0,VOLKSWAGEN,GASOLINA,1.8L I4 GAS,1781.0,,25000.0
+Jetta GLI,228.0,250.0,6.5,5.0,350.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,31000.0
+Arteon Shooting Brake,235.0,250.0,5.6,5.0,420.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,50000.0
+T-Cross R-Line,132.5,200.0,8.5,5.0,250.0,VOLKSWAGEN,GASOLINA,1.0L I3 TURBO / 1.5L I4 TURBO,999.0,,27000.0
+Golf R32,240.0,250.0,6.2,5.0,320.0,VOLKSWAGEN,GASOLINA,3.2L VR6,3189.0,,40000.0
+Passat B7,180.0,220.0,8.5,5.0,280.0,VOLKSWAGEN,GASOLINA,1.6L DIESEL / 2.0L I4 TURBO,1598.0,,26000.0
+Scirocco 16V,137.0,220.0,7.1,4.0,230.0,VOLKSWAGEN,GASOLINA,1.8L I4 GAS,1781.0,,35000.0
+Polo BlueMotion,85.0,190.0,10.5,5.0,210.0,VOLKSWAGEN,DIESEL,1.2L DIESEL I3,1199.0,,20000.0
+Golf Variant GTD,184.0,230.0,7.5,5.0,380.0,VOLKSWAGEN,DIESEL,2.0L DIESEL I4,1968.0,,38000.0
+Polo GTI R5,272.0,200.0,4.1,5.0,400.0,VOLKSWAGEN,GASOLINA,1.6L TURBOCHARGED RALLY ENGINE,1598.0,,45000.0
+ID. Buzz Pro,204.0,145.0,10.2,7.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,60000.0
+Jetta Hybrid,170.0,210.0,8.6,5.0,250.0,VOLKSWAGEN,HIBRIDO,1.4L I4 TURBO + ELECTRIC MOTOR,1395.0,,28000.0
+Golf Variant Alltrack,175.0,220.0,7.8,5.0,320.0,VOLKSWAGEN,GASOLINA,2.0L DIESEL I4,1968.0,,35000.0
+Volkswagen XL1,68.0,160.0,11.9,2.0,140.0,VOLKSWAGEN,HIBRIDO,PLUG-IN HYBRID (0.8L I2 DIESEL),800.0,,150000.0
+Golf TDI,167.0,220.0,8.0,5.0,350.0,VOLKSWAGEN,DIESEL,2.0L DIESEL I4,1968.0,,28000.0
+Passat Variant,195.0,220.0,8.5,5.0,280.0,VOLKSWAGEN,GASOLINA,1.5L I4 TURBO / 2.0L DIESEL,1498.0,,30000.0
+Polo GTI Clubsport,300.0,240.0,6.7,5.0,320.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,30000.0
+ID.3 GTX,299.0,180.0,6.2,5.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,45000.0
+Arteon R-Line,235.0,250.0,5.6,5.0,420.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,50000.0
+Golf TGI,130.0,220.0,8.8,5.0,200.0,VOLKSWAGEN,GASOLINA,1.5L I4 CNG,1498.0,,30000.0
+Scirocco GTS,220.0,246.0,6.5,4.0,350.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,35000.0
+Caddy Maxi,136.0,180.0,12.0,7.0,250.0,VOLKSWAGEN,DIESEL,2.0L DIESEL I4,1968.0,,25000.0
+Volkswagen Lupo 3L,61.0,165.0,14.5,4.0,140.0,VOLKSWAGEN,DIESEL,1.2L DIESEL I3,1199.0,,20000.0
+Polo Beats,95.0,187.0,9.5,5.0,175.0,VOLKSWAGEN,GASOLINA,1.0L I3 TURBO,999.0,,22000.0
+Passat Hybrid,215.0,210.0,7.4,5.0,330.0,VOLKSWAGEN,HIBRIDO,1.4L I4 TURBO + ELECTRIC MOTOR,1395.0,,32000.0
+Golf TCR,290.0,250.0,5.6,5.0,370.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,40000.0
+Tiguan R-Line,210.0,250.0,4.9,5.0,420.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,45000.0
+Sharan Business,167.0,200.0,8.3,7.0,350.0,VOLKSWAGEN,DIESEL,2.0L DIESEL I4,1968.0,,35000.0
+ID. Buzz Cargo Pro,204.0,145.0,10.2,2.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,55000.0
+Arteon 280 TSI,280.0,250.0,5.6,5.0,350.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,50000.0
+Jetta GLI 35th,228.0,250.0,6.5,5.0,350.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,31000.0
+Beetle Final Edition,174.0,205.0,7.0,4.0,250.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,25000.0
+Golf Variant TDI,167.0,220.0,7.8,5.0,350.0,VOLKSWAGEN,DIESEL,2.0L DIESEL I4,1968.0,,30000.0
+Golf 4MOTION,167.0,250.0,4.9,5.0,400.0,VOLKSWAGEN,GASOLINA,2.0L DIESEL I4,1968.0,,40000.0
+Jetta SportWagen,148.5,200.0,8.5,5.0,250.0,VOLKSWAGEN,GASOLINA,1.4L I4 TURBO / 2.0L DIESEL I4,1395.0,,27000.0
+Polo GTI Plus,207.0,237.0,6.7,5.0,320.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,30000.0
+Touareg V6,285.5,235.0,7.5,5.0,450.0,VOLKSWAGEN,GASOLINA,3.0L V6 TURBO DIESEL / GASOLINE,2967.0,,60000.0
+Tiguan eHybrid,245.0,200.0,7.5,5.0,400.0,VOLKSWAGEN,HIBRIDO,1.4L I4 TURBO + ELECTRIC MOTOR,,,42000.0
+Up! e-up!,83.0,130.0,11.9,4.0,210.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,32.3,23000.0
+Amarok V8,325.0,210.0,7.4,5.0,580.0,VOLKSWAGEN,DIESEL,4.0L V8 TURBO DIESEL,3996.0,,70000.0
+Golf R Cabriolet,265.0,250.0,5.9,4.0,380.0,VOLKSWAGEN,GASOLINA,2.0L I4 TURBO,1984.0,,45000.0
+Passat Alltrack TDI,190.0,220.0,8.0,5.0,400.0,VOLKSWAGEN,DIESEL,2.0L DIESEL I4,1968.0,,40000.0
+ID. Buzz Cargo EV,204.0,145.0,10.2,2.0,310.0,VOLKSWAGEN,ELETRICO,ELECTRIC,,77.0,55000.0
+Versa,122.0,180.0,10.4,5.0,154.0,NISSAN,GASOLINA,1.6L INLINE-4,1598.0,,16700.0
+Micra,100.0,175.0,10.8,5.0,160.0,NISSAN,GASOLINA,1.0L TURBOCHARGED INLINE-3,999.0,,15500.0
+Patrol Platinum,400.0,210.0,7.3,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,77000.0
+Qashqai,156.0,195.0,8.9,5.0,260.0,NISSAN,GASOLINA,1.3L TURBOCHARGED INLINE-4,1332.0,,26000.0
+Murano,260.0,210.0,7.5,5.0,325.0,NISSAN,GASOLINA,3.5L V6,3498.0,,39000.0
+Maxima Platinum,300.0,220.0,6.2,5.0,353.0,NISSAN,GASOLINA,3.5L V6,3498.0,,45000.0
+Armada,400.0,210.0,6.5,8.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,51000.0
+Kicks,122.0,180.0,10.7,5.0,154.0,NISSAN,GASOLINA,1.6L INLINE-4,1598.0,,20000.0
+X-Trail,201.0,200.0,8.0,5.0,305.0,NISSAN,HIBRIDO,1.5L TURBOCHARGED INLINE-3,1498.0,,29000.0
+Z (Fairlady Z),400.0,250.0,4.5,2.0,475.0,NISSAN,GASOLINA,3.0L TWIN-TURBO V6,2997.0,,40000.0
+Almera,100.0,185.0,10.7,5.0,160.0,NISSAN,GASOLINA,1.0L TURBOCHARGED INLINE-3,999.0,,14500.0
+Sylphy,137.0,190.0,9.6,5.0,174.0,NISSAN,GASOLINA,1.8L INLINE-4,1798.0,,18000.0
+Note,109.0,170.0,11.5,5.0,150.0,NISSAN,HIBRIDO,1.2L INLINE-3 HYBRID,1198.0,,16000.0
+Sunny,118.0,180.0,11.0,5.0,156.0,NISSAN,GASOLINA,1.6L INLINE-4,1598.0,,15000.0
+Cube,122.0,175.0,10.6,5.0,171.0,NISSAN,GASOLINA,1.8L INLINE-4,1798.0,,14500.0
+Juke,117.0,180.0,10.4,5.0,180.0,NISSAN,GASOLINA,1.0L TURBOCHARGED INLINE-3,999.0,,25000.0
+Terrano,110.0,168.0,13.5,5.0,248.0,NISSAN,DIESEL,1.5L INLINE-4 DIESEL,1461.0,,15500.0
+Magnite,100.0,160.0,13.0,5.0,160.0,NISSAN,GASOLINA,1.0L TURBOCHARGED INLINE-3,999.0,,12000.0
+Xterra,261.0,200.0,7.8,7.0,381.0,NISSAN,GASOLINA,4.0L V6,3954.0,,35000.0
+Patrol,400.0,210.0,7.3,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,77000.0
+GT-R NISMO,600.0,330.0,2.9,2.0,652.0,NISSAN,GASOLINA,3.8L TWIN-TURBO V6,3799.0,,220000.0
+370Z Roadster,332.0,250.0,5.5,2.0,366.0,NISSAN,GASOLINA,3.7L V6,3696.0,,41820.0
+Ariya,389.0,200.0,5.1,5.0,600.0,NISSAN,ELETRICO,DUAL ELECTRIC MOTORS,,87.0,58950.0
+Patrol Royale,400.0,210.0,6.6,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,85000.0
+Infiniti QX80*,400.0,210.0,6.5,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,70600.0
+Tiida,126.0,190.0,10.1,5.0,154.0,NISSAN,GASOLINA,1.6L INLINE-4,1598.0,,14500.0
+Pulsar,115.0,190.0,10.7,5.0,190.0,NISSAN,GASOLINA,1.2L TURBOCHARGED INLINE-4,1197.0,,19000.0
+Latio,102.0,175.0,11.5,5.0,139.0,NISSAN,GASOLINA,1.5L INLINE-4,1498.0,,13000.0
+Bluebird Sylphy,133.0,185.0,10.5,5.0,191.0,NISSAN,GASOLINA,2.0L INLINE-4,1997.0,,18500.0
+March,79.0,170.0,13.7,5.0,106.0,NISSAN,GASOLINA,1.2L INLINE-3,1198.0,,12000.0
+Rogue Sport,141.0,190.0,9.8,5.0,199.0,NISSAN,GASOLINA,2.0L INLINE-4,1997.0,,24960.0
+X-Trail Hybrid,179.0,180.0,9.4,5.0,207.0,NISSAN,HIBRIDO,2.0L INLINE-4 HYBRID,1997.0,,28500.0
+Pathfinder Rock Creek,284.0,190.0,7.4,7.0,351.0,NISSAN,GASOLINA,3.5L V6,3498.0,,42820.0
+Armada Platinum,400.0,210.0,6.5,8.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,65300.0
+Terrano XL,104.0,165.0,12.5,5.0,145.0,NISSAN,GASOLINA,1.6L INLINE-4,1598.0,,14000.0
+GT-R50 by Italdesign,720.0,315.0,2.5,2.0,780.0,NISSAN,GASOLINA,3.8L TWIN-TURBO V6,3799.0,,1100000.0
+370Z NISMO,350.0,250.0,5.2,2.0,374.0,NISSAN,GASOLINA,3.7L V6,3696.0,,45790.0
+Ariya E-4ORCE,389.0,200.0,5.1,5.0,600.0,NISSAN,ELETRICO,DUAL ELECTRIC MOTORS,,87.0,60000.0
+Patrol NISMO,428.0,210.0,6.5,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,105000.0
+Infiniti Q60*,300.0,250.0,5.0,4.0,400.0,NISSAN,GASOLINA,3.0L V6 TWIN-TURBO,2997.0,,41750.0
+Primera,140.0,200.0,9.6,5.0,190.0,NISSAN,GASOLINA,2.0L INLINE-4,1998.0,,20000.0
+Skyline,400.0,250.0,5.0,5.0,475.0,NISSAN,GASOLINA,3.0L V6 TWIN-TURBO,2997.0,,50000.0
+Cedric,150.0,190.0,10.5,5.0,190.0,NISSAN,GASOLINA,2.0L INLINE-6,1998.0,,22000.0
+Gloria,210.0,210.0,8.6,5.0,250.0,NISSAN,GASOLINA,2.5L V6,2498.0,,30000.0
+Stanza,120.0,175.0,11.0,5.0,170.0,NISSAN,GASOLINA,1.8L INLINE-4,1796.0,,18500.0
+Patrol Super Safari,280.0,190.0,8.2,7.0,451.0,NISSAN,GASOLINA,4.8L INLINE-6,4750.0,,55000.0
+Pathfinder Hybrid,250.0,190.0,7.7,7.0,329.0,NISSAN,HIBRIDO,2.5L INLINE-4 HYBRID,2488.0,,42500.0
+X-Terra Pro-4X,190.0,175.0,10.8,7.0,240.0,NISSAN,GASOLINA,2.5L INLINE-4,2498.0,,40000.0
+Rogue Platinum,201.0,180.0,8.2,5.0,300.0,NISSAN,GASOLINA,1.5L TURBO INLINE-3,1497.0,,38000.0
+Qashqai Tekna,158.0,190.0,9.2,5.0,270.0,NISSAN,HIBRIDO,1.3L TURBO HYBRID INLINE-4,1332.0,,36000.0
+GT-R V-Spec,600.0,330.0,2.8,2.0,652.0,NISSAN,GASOLINA,3.8L TWIN-TURBO V6,3799.0,,175000.0
+Skyline NISMO,420.0,270.0,4.7,5.0,475.0,NISSAN,GASOLINA,3.0L TWIN-TURBO V6,2997.0,,55000.0
+Ariya Lounge Edition,389.0,200.0,5.1,5.0,600.0,NISSAN,ELETRICO,DUAL ELECTRIC MOTORS,,87.0,63000.0
+Patrol Titanium,428.0,210.0,6.5,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,98000.0
+Infiniti FX50*,390.0,250.0,5.6,5.0,500.0,NISSAN,GASOLINA,5.0L V8,5026.0,,61750.0
+Avenir,140.0,180.0,9.8,5.0,186.0,NISSAN,GASOLINA,2.0L INLINE-4,1998.0,,20000.0
+Wingroad,125.0,175.0,10.8,5.0,168.0,NISSAN,GASOLINA,1.8L INLINE-4,1798.0,,18000.0
+Presea,115.0,170.0,11.5,5.0,161.0,NISSAN,GASOLINA,1.8L INLINE-4,1838.0,,17500.0
+Leopard,210.0,200.0,8.4,5.0,265.0,NISSAN,GASOLINA,3.0L V6,2960.0,,32000.0
+Sunny NISMO Edition,190.0,200.0,7.5,5.0,240.0,NISSAN,GASOLINA,1.6L TURBO INLINE-4,1598.0,,24000.0
+Paladin,150.0,180.0,10.6,5.0,217.0,NISSAN,GASOLINA,2.4L INLINE-4,2438.0,,20000.0
+Hardbody SUV,158.0,175.0,11.0,5.0,225.0,NISSAN,GASOLINA,2.5L INLINE-4,2498.0,,18500.0
+Patrol Desert Edition,428.0,210.0,6.5,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,95000.0
+Pathfinder Armada,400.0,200.0,6.5,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,60000.0
+Rogue Midnight Edition,201.0,180.0,8.2,5.0,300.0,NISSAN,GASOLINA,1.5L TURBO INLINE-3,1497.0,,39000.0
+GT-R Black Edition,600.0,330.0,2.8,2.0,652.0,NISSAN,GASOLINA,3.8L TWIN-TURBO V6,3799.0,,185000.0
+Fairlady Z Heritage,400.0,250.0,4.2,2.0,475.0,NISSAN,GASOLINA,3.0L TWIN-TURBO V6,2997.0,,48000.0
+Skyline GT-R R34,276.0,250.0,5.6,4.0,392.0,NISSAN,GASOLINA,2.6L TWIN-TURBO INLINE-6,2568.0,,70000.0
+Ariya Premiere,389.0,200.0,5.1,5.0,600.0,NISSAN,ELETRICO,DUAL ELECTRIC MOTORS,,87.0,67000.0
+Infiniti QX55*,268.0,230.0,6.5,5.0,380.0,NISSAN,GASOLINA,2.0L VC-TURBO INLINE-4,1997.0,,50000.0
+NV350 Caravan,129.0,155.0,12.5,8.0,356.0,NISSAN,DIESEL,2.5L INLINE-4 DIESEL,2488.0,,28000.0
+Navara,190.0,180.0,10.2,5.0,450.0,NISSAN,DIESEL,2.3L INLINE-4 DIESEL,2298.0,,32000.0
+Titan XD,400.0,195.0,6.9,6.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,55000.0
+Evalia,85.0,140.0,15.0,7.0,200.0,NISSAN,DIESEL,1.5L INLINE-4 DIESEL,1461.0,,25000.0
+Cabstar,130.0,145.0,14.8,3.0,350.0,NISSAN,DIESEL,2.5L INLINE-4 DIESEL,2488.0,,27000.0
+Cherry,67.0,145.0,14.0,5.0,110.0,NISSAN,GASOLINA,1.4L INLINE-4,1397.0,,14000.0
+Laurel,94.0,160.0,12.5,5.0,184.0,NISSAN,DIESEL,2.8L INLINE-6 DIESEL,2825.0,,22000.0
+Silvia,247.0,235.0,5.9,4.0,275.0,NISSAN,GASOLINA,2.0L TURBO INLINE-4,1998.0,,45000.0
+NX Coupe,140.0,200.0,9.0,4.0,180.0,NISSAN,GASOLINA,2.0L INLINE-4,1998.0,,22000.0
+AD Wagon,105.0,165.0,12.3,5.0,150.0,NISSAN,GASOLINA,1.5L INLINE-4,1498.0,,16000.0
+Patrol Super Safari Y61,280.0,190.0,8.2,7.0,451.0,NISSAN,GASOLINA,4.8L INLINE-6,4750.0,,58000.0
+Pathfinder Rock Creek Edition,284.0,195.0,7.2,7.0,351.0,NISSAN,GASOLINA,3.5L V6,3498.0,,44000.0
+Terrano II,125.0,160.0,12.9,5.0,278.0,NISSAN,DIESEL,2.7L INLINE-4 DIESEL,2664.0,,28000.0
+Murano CrossCabriolet,260.0,195.0,7.6,4.0,325.0,NISSAN,GASOLINA,3.5L V6,3498.0,,47000.0
+X-Trail Tekna,204.0,190.0,8.0,5.0,305.0,NISSAN,HIBRIDO,1.5L TURBO HYBRID,1497.0,,43000.0
+GT-R LM NISMO,500.0,320.0,3.0,2.0,650.0,NISSAN,HIBRIDO,3.0L TWIN-TURBO V6 HYBRID,3000.0,,600000.0
+Skyline 400R,400.0,250.0,4.5,5.0,475.0,NISSAN,GASOLINA,3.0L TWIN-TURBO V6,2997.0,,70000.0
+Infiniti G37*,328.0,250.0,5.5,5.0,365.0,NISSAN,GASOLINA,3.7L V6,3696.0,,42000.0
+Patrol Black Edition,400.0,200.0,6.5,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,85000.0
+Ariya Empower+,389.0,200.0,5.1,5.0,600.0,NISSAN,ELETRICO,DUAL ELECTRIC MOTORS,,87.0,68000.0
+Datsun 510 (Classic),96.0,175.0,10.2,4.0,135.0,NISSAN,GASOLINA,1.6L INLINE-4,1595.0,,25000.0
+200SX,200.0,240.0,7.2,4.0,265.0,NISSAN,GASOLINA,2.0L TURBO INLINE-4,1998.0,,30000.0
+300ZX,300.0,250.0,5.9,4.0,384.0,NISSAN,GASOLINA,3.0L TWIN-TURBO V6,2960.0,,50000.0
+R390 GT1 Road Car,550.0,354.0,3.3,2.0,637.0,NISSAN,GASOLINA,3.5L TWIN-TURBO V8,3495.0,,1000000.0
+Figaro,76.0,170.0,12.8,4.0,103.0,NISSAN,GASOLINA,1.0L TURBO INLINE-4,987.0,,20000.0
+Hardbody Truck,134.0,160.0,10.6,5.0,206.0,NISSAN,GASOLINA,2.4L INLINE-4,2389.0,,25000.0
+Atlas,130.0,130.0,18.0,3.0,300.0,NISSAN,DIESEL,3.0L INLINE-4 DIESEL,2999.0,,35000.0
+Clipper,48.0,110.0,18.5,4.0,62.0,NISSAN,GASOLINA,660CC INLINE-3,659.0,,10000.0
+NV200,131.0,140.0,14.0,7.0,188.0,NISSAN,GASOLINA,2.0L INLINE-4,1998.0,,28000.0
+Violet,85.0,155.0,13.8,5.0,130.0,NISSAN,GASOLINA,1.8L INLINE-4,1770.0,,18000.0
+Bluebird Z,140.0,190.0,11.0,5.0,180.0,NISSAN,GASOLINA,2.0L INLINE-4,1998.0,,23000.0
+Stanza Wagon,138.0,160.0,12.0,7.0,205.0,NISSAN,GASOLINA,2.4L INLINE-4,2389.0,,22000.0
+180SX,205.0,240.0,6.8,4.0,275.0,NISSAN,GASOLINA,2.0L TURBO INLINE-4,1998.0,,35000.0
+Sunny California,110.0,170.0,11.0,5.0,140.0,NISSAN,GASOLINA,1.6L INLINE-4,1597.0,,18000.0
+Patrol Warrior,428.0,205.0,6.3,7.0,580.0,NISSAN,GASOLINA,5.6L V8,5552.0,,95000.0
+Pathfinder Armada Platinum,400.0,190.0,6.8,7.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,70000.0
+Rogue Sport SL,141.0,190.0,9.0,5.0,195.0,NISSAN,GASOLINA,2.0L INLINE-4,1998.0,,32000.0
+X-Trail Platinum Edition,204.0,190.0,8.0,5.0,305.0,NISSAN,HIBRIDO,1.5L TURBO HYBRID,1497.0,,46000.0
+Qashqai e-Power,187.0,200.0,7.5,5.0,330.0,NISSAN,HIBRIDO,1.5L HYBRID,1497.0,,40000.0
+GT-R Egoist,565.0,315.0,2.8,2.0,637.0,NISSAN,GASOLINA,3.8L TWIN-TURBO V6,3799.0,,220000.0
+Infiniti M45*,325.0,250.0,5.8,5.0,451.0,NISSAN,GASOLINA,4.5L V8,4494.0,,50000.0
+Skyline 50th Anniversary,400.0,250.0,4.5,5.0,475.0,NISSAN,GASOLINA,3.0L TWIN-TURBO V6,2997.0,,75000.0
+Ariya Dual Motor AWD,389.0,200.0,5.1,5.0,600.0,NISSAN,ELETRICO,DUAL ELECTRIC MOTORS,,87.0,70000.0
+Patrol Legend Edition,428.0,205.0,6.3,7.0,580.0,NISSAN,GASOLINA,5.6L V8,5552.0,,95000.0
+Datsun 240Z (Classic),151.0,210.0,8.0,2.0,198.0,NISSAN,GASOLINA,2.4L INLINE-6,2393.0,,45000.0
+100NX,110.0,185.0,9.6,4.0,135.0,NISSAN,GASOLINA,1.6L INLINE-4,1597.0,,18000.0
+Cedric Special Edition,250.0,225.0,8.5,5.0,330.0,NISSAN,GASOLINA,3.0L V6,2960.0,,60000.0
+300ZX Turbo,300.0,250.0,5.9,4.0,384.0,NISSAN,GASOLINA,3.0L TWIN-TURBO V6,2960.0,,55000.0
+Silvia S15 Spec-R,250.0,240.0,5.6,4.0,300.0,NISSAN,GASOLINA,2.0L TURBO INLINE-4,1998.0,,35000.0
+NV400,135.0,150.0,15.0,3.0,360.0,NISSAN,DIESEL,2.3L INLINE-4 DIESEL,2298.0,,40000.0
+Titan Warrior,400.0,180.0,7.0,5.0,560.0,NISSAN,GASOLINA,5.6L V8,5552.0,,55000.0
+Caravan Coach,127.0,140.0,14.0,7.0,260.0,NISSAN,DIESEL,2.5L INLINE-4 DIESEL,2498.0,,30000.0
+Serena e-Power,134.0,160.0,12.0,7.0,320.0,NISSAN,HIBRIDO,1.2L HYBRID,1198.0,,35000.0
+Elgrand,280.0,200.0,8.5,7.0,344.0,NISSAN,GASOLINA,3.5L V6,3498.0,,50000.0
+Datsun 510,96.0,175.0,10.2,4.0,135.0,NISSAN,GASOLINA,1.6L INLINE-4,1595.0,,25000.0
+Prairie,120.0,175.0,11.0,5.0,170.0,NISSAN,GASOLINA,2.0L INLINE-4,1998.0,,18000.0
+Pulsar GTI-R,230.0,225.0,6.0,5.0,280.0,NISSAN,GASOLINA,2.0L TURBO INLINE-4,1998.0,,30000.0
+Almera Tino,114.0,180.0,12.5,5.0,160.0,NISSAN,GASOLINA,1.8L INLINE-4,1769.0,,15000.0
+Lucino,115.0,185.0,10.5,5.0,150.0,NISSAN,GASOLINA,1.6L INLINE-4,1597.0,,12000.0
+Rasheen,105.0,165.0,13.0,5.0,135.0,NISSAN,GASOLINA,1.5L INLINE-4,1497.0,,10000.0
+Mistral,125.0,160.0,12.5,7.0,260.0,NISSAN,DIESEL,2.7L TURBO DIESEL,2663.0,,25000.0
+Patrol Y60,155.0,160.0,12.0,7.0,330.0,NISSAN,DIESEL,4.2L INLINE-6,4169.0,,45000.0
+X-Trail GT,280.0,215.0,6.4,5.0,310.0,NISSAN,GASOLINA,2.0L TURBO INLINE-4,1998.0,,38000.0
+Terrano Regulus,170.0,175.0,10.0,5.0,290.0,NISSAN,GASOLINA,3.3L V6,3275.0,,28000.0
+President,280.0,210.0,7.5,5.0,400.0,NISSAN,GASOLINA,4.5L V8,4494.0,,70000.0
+Cima,270.0,210.0,8.0,5.0,390.0,NISSAN,GASOLINA,4.1L V8,4130.0,,60000.0
+Leopard J. Ferie,255.0,215.0,6.5,5.0,340.0,NISSAN,GASOLINA,3.0L V6 TURBO,2960.0,,45000.0
+Gloria Gran Turismo,255.0,220.0,6.5,5.0,340.0,NISSAN,GASOLINA,3.0L V6 TURBO,2960.0,,50000.0
+Infiniti Q45*,340.0,240.0,6.2,5.0,450.0,NISSAN,GASOLINA,4.5L V8,4494.0,,50000.0
+Datsun 240Z,151.0,210.0,8.0,2.0,198.0,NISSAN,GASOLINA,2.4L INLINE-6,2393.0,,45000.0
+280ZX,145.0,205.0,9.5,2.0,210.0,NISSAN,GASOLINA,2.8L INLINE-6,2753.0,,35000.0
+Silvia S13,175.0,215.0,6.8,4.0,230.0,NISSAN,GASOLINA,1.8L TURBO INLINE-4,1809.0,,20000.0
+200SX,200.0,225.0,7.0,4.0,260.0,NISSAN,GASOLINA,2.0L TURBO INLINE-4,1998.0,,25000.0
+NX Coupe,140.0,200.0,9.0,4.0,180.0,NISSAN,GASOLINA,1.8L INLINE-4,1839.0,,18000.0
+NV2500,261.0,160.0,10.0,2.0,385.0,NISSAN,GASOLINA,4.0L V6,3954.0,,36000.0
+NV3500,375.0,170.0,9.0,2.0,525.0,NISSAN,GASOLINA,5.6L V8,5552.0,,42000.0
+NT400 Cabstar,150.0,140.0,15.0,3.0,350.0,NISSAN,DIESEL,3.0L INLINE-4 DIESEL,2953.0,,35000.0
+Panamera,330.0,270.0,5.6,4.0,450.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,88000.0
+Panamera 4,330.0,270.0,5.4,4.0,450.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,92000.0
+Panamera 4S,440.0,289.0,4.4,4.0,550.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,105000.0
+Panamera Turbo S,620.0,315.0,3.1,4.0,820.0,PORSCHE,GASOLINA,4.0L V8 TWIN TURBO,3996.0,,180000.0
+Panamera GTS,473.0,300.0,3.9,4.0,620.0,PORSCHE,GASOLINA,4.0L V8 TWIN TURBO,3996.0,,130000.0
+Panamera Platinum Edition,330.0,270.0,5.4,4.0,450.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,102000.0
+Panamera E-Hybrid,455.0,280.0,4.4,4.0,700.0,PORSCHE,HIBRIDO,2.9L V6 + ELECTRIC MOTOR,,17.9,115000.0
+Panamera 4 E-Hybrid Sport Turismo,455.0,280.0,4.4,4.0,700.0,PORSCHE,HIBRIDO,2.9L V6 + ELECTRIC MOTOR,,17.9,120000.0
+Panamera Turbo S E-Hybrid,690.0,315.0,3.2,4.0,870.0,PORSCHE,HIBRIDO,4.0L V8 + ELECTRIC MOTOR,,17.9,190000.0
+Panamera 4 Executive,330.0,270.0,5.6,4.0,450.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,95000.0
+Cayenne,335.0,245.0,5.9,5.0,450.0,PORSCHE,GASOLINA,3.0L V6 TURBO,2995.0,,80000.0
+Cayenne Coupe,335.0,245.0,6.0,5.0,450.0,PORSCHE,GASOLINA,3.0L V6 TURBO,2995.0,,85000.0
+Cayenne S,434.0,265.0,5.0,5.0,550.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,95000.0
+Cayenne Turbo,541.0,286.0,4.0,5.0,770.0,PORSCHE,GASOLINA,4.0L V8 TWIN TURBO,3996.0,,130000.0
+Cayenne GTS,453.0,270.0,4.5,5.0,620.0,PORSCHE,GASOLINA,4.0L V8 TWIN TURBO,3996.0,,110000.0
+Cayenne Turbo S E-Hybrid,670.0,295.0,3.6,5.0,900.0,PORSCHE,HIBRIDO,4.0L V8 + ELECTRIC MOTOR,,17.9,170000.0
+Macan,261.0,232.0,6.2,5.0,400.0,PORSCHE,GASOLINA,2.0L I4 TURBO,1984.0,,60000.0
+Macan S,375.0,259.0,4.8,5.0,520.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,75000.0
+Macan GTS,434.0,272.0,4.5,5.0,550.0,PORSCHE,GASOLINA,2.9L V6 TWIN TURBO,2894.0,,85000.0
+Macan T,261.0,232.0,6.2,5.0,400.0,PORSCHE,GASOLINA,2.0L I4 TURBO,1984.0,,65000.0
+911 Carrera,379.0,293.0,4.2,4.0,450.0,PORSCHE,GASOLINA,3.0L FLAT-6 TWIN TURBO,2981.0,,110000.0
+911 Carrera S,443.0,308.0,3.5,4.0,528.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,131300.0
+911 Carrera 4,379.0,293.0,4.2,4.0,450.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,106500.0
+911 Carrera 4S,443.0,306.0,3.4,4.0,528.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,113300.0
+911 Targa 4,379.0,289.0,4.4,4.0,450.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,121300.0
+911 Turbo,572.0,320.0,2.7,4.0,750.0,PORSCHE,GASOLINA,3.8L TWIN-TURBO FLAT-6,3745.0,,197200.0
+911 Turbo S,640.0,330.0,2.6,4.0,800.0,PORSCHE,GASOLINA,3.8L TWIN-TURBO FLAT-6,3745.0,,230400.0
+911 GT3,502.0,318.0,3.4,2.0,469.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3996.0,,161100.0
+911 GT3 RS,518.0,296.0,3.2,2.0,465.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3996.0,,241300.0
+911 Dakar,473.0,240.0,3.4,2.0,570.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,222000.0
+Taycan,402.0,230.0,5.4,4.0,344.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,79.2,86700.0
+Taycan 4S,522.0,250.0,4.0,4.0,640.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,79.2,103800.0
+Taycan Turbo,670.0,260.0,3.2,4.0,850.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,150900.0
+Taycan Turbo S,750.0,260.0,2.8,4.0,1050.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,185000.0
+Taycan GTS,590.0,250.0,3.5,4.0,850.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,132750.0
+Taycan Cross Turismo,469.0,220.0,4.8,5.0,500.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,97700.0
+Taycan Sport Turismo,509.0,240.0,4.1,5.0,650.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,79.2,104000.0
+718 Cayman,300.0,275.0,4.9,2.0,380.0,PORSCHE,GASOLINA,2.0L TURBOCHARGED FLAT-4,1988.0,,63400.0
+718 Cayman S,350.0,285.0,4.4,2.0,420.0,PORSCHE,GASOLINA,2.5L TURBOCHARGED FLAT-4,2497.0,,75400.0
+718 Cayman GT4,414.0,302.0,4.2,2.0,420.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3995.0,,100200.0
+718 Cayman GT4 RS,493.0,315.0,3.2,2.0,450.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3996.0,,141700.0
+718 Boxster,300.0,275.0,4.9,2.0,380.0,PORSCHE,GASOLINA,2.0L TURBO FLAT-4,1988.0,,65500.0
+718 Boxster T,300.0,275.0,4.7,2.0,380.0,PORSCHE,GASOLINA,2.0L TURBO FLAT-4,1988.0,,69600.0
+718 Boxster GTS,394.0,293.0,4.3,2.0,430.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3995.0,,90300.0
+718 Spyder,414.0,301.0,4.1,2.0,420.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3995.0,,98300.0
+Panamera Base,325.0,265.0,5.6,4.0,450.0,PORSCHE,GASOLINA,2.9L TWIN-TURBO V6,2894.0,,92300.0
+Panamera 4 E-Hybrid,462.0,280.0,4.4,4.0,700.0,PORSCHE,HIBRIDO,2.9L TWIN-TURBO V6 + ELECTRIC MOTOR,2894.0,,113300.0
+Panamera 4 Sport Turismo,325.0,265.0,5.5,4.0,450.0,PORSCHE,GASOLINA,2.9L TWIN-TURBO V6,2894.0,,101400.0
+Panamera Turbo S E-Hybrid Sport Turismo,690.0,315.0,3.2,4.0,870.0,PORSCHE,HIBRIDO,4.0L TWIN-TURBO V8 + ELECTRIC MOTOR,3996.0,,200200.0
+Panamera 4S E-Hybrid Executive,560.0,295.0,3.7,4.0,750.0,PORSCHE,HIBRIDO,2.9L TWIN-TURBO V6 + ELECTRIC MOTOR,2894.0,,128900.0
+Panamera Platinum Edition,325.0,265.0,5.6,4.0,450.0,PORSCHE,GASOLINA,2.9L TWIN-TURBO V6,2894.0,,98300.0
+Panamera GTS Sport Turismo,473.0,300.0,3.9,4.0,620.0,PORSCHE,GASOLINA,4.0L TWIN-TURBO V8,3996.0,,136900.0
+Panamera Turbo Executive,550.0,306.0,3.8,4.0,770.0,PORSCHE,GASOLINA,4.0L TWIN-TURBO V8,3996.0,,175200.0
+Panamera Turbo S Exclusive Series,570.0,310.0,3.8,4.0,800.0,PORSCHE,GASOLINA,4.0L TWIN-TURBO V8,3996.0,,290000.0
+Panamera 4S,443.0,289.0,4.1,4.0,550.0,PORSCHE,GASOLINA,2.9L TWIN-TURBO V6,2894.0,,105000.0
+Macan Base,265.0,232.0,6.4,5.0,400.0,PORSCHE,GASOLINA,2.0L TURBO INLINE-4,1984.0,,58000.0
+Macan T,265.0,233.0,6.2,5.0,400.0,PORSCHE,GASOLINA,2.0L TURBO INLINE-4,1984.0,,63000.0
+Macan S,375.0,259.0,4.6,5.0,520.0,PORSCHE,GASOLINA,2.9L TWIN-TURBO V6,2894.0,,70400.0
+Macan GTS,434.0,272.0,4.3,5.0,550.0,PORSCHE,GASOLINA,2.9L TWIN-TURBO V6,2894.0,,82900.0
+Macan EV,603.0,240.0,4.0,5.0,750.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,95.0,85000.0
+Cayenne Base,335.0,245.0,5.9,5.0,450.0,PORSCHE,GASOLINA,3.0L TURBOCHARGED V6,2995.0,,72200.0
+Cayenne E-Hybrid,455.0,253.0,4.8,5.0,700.0,PORSCHE,HIBRIDO,3.0L V6 + ELECTRIC MOTOR,2995.0,,91000.0
+Cayenne S Coupe,434.0,263.0,4.7,4.0,550.0,PORSCHE,GASOLINA,2.9L TWIN-TURBO V6,2894.0,,94300.0
+Cayenne Turbo GT,631.0,300.0,3.3,4.0,850.0,PORSCHE,GASOLINA,4.0L TWIN-TURBO V8,3996.0,,182150.0
+Cayenne Platinum Edition,335.0,245.0,5.8,5.0,450.0,PORSCHE,GASOLINA,3.0L TURBOCHARGED V6,2995.0,,79000.0
+Cayenne Turbo S E-Hybrid Coupe,670.0,295.0,3.6,4.0,900.0,PORSCHE,HIBRIDO,4.0L TWIN-TURBO V8 + ELECTRIC MOTOR,3996.0,,167800.0
+Cayenne GTS Coupe,453.0,270.0,4.5,4.0,620.0,PORSCHE,GASOLINA,4.0L TWIN-TURBO V8,3996.0,,111200.0
+Cayenne Diesel (Regional Markets),262.0,221.0,7.3,5.0,580.0,PORSCHE,DIESEL,3.0L TURBO DIESEL V6,2967.0,,69000.0
+Cayenne S Hybrid,380.0,242.0,6.5,5.0,580.0,PORSCHE,HIBRIDO,3.0L V6 + ELECTRIC MOTOR,2995.0,,85500.0
+Cayenne Coupe Turbo E-Hybrid,728.0,295.0,3.6,4.0,950.0,PORSCHE,HIBRIDO,4.0L TWIN-TURBO V8 + ELECTRIC MOTOR,3996.0,,182900.0
+Taycan Base,321.0,230.0,5.4,4.0,345.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,79.2,86700.0
+CT4,237.0,250.0,6.0,5.0,350.0,CADILLAC,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,34395.0
+CT4-V,325.0,260.0,4.9,5.0,500.0,CADILLAC,GASOLINA,2.7L TURBO INLINE-4 GASOLINE,2700.0,,46595.0
+CT5,237.0,240.0,6.6,5.0,350.0,CADILLAC,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,38195.0
+CT5-V,360.0,250.0,4.6,5.0,550.0,CADILLAC,GASOLINA,3.0L TWIN-TURBO V6 GASOLINE,3000.0,,50995.0
+Taycan Cross Turismo 4,375.0,240.0,5.1,4.0,500.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,94800.0
+Taycan Cross Turismo GTS,590.0,250.0,3.8,4.0,620.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,139400.0
+Taycan Sport Turismo Base,375.0,230.0,5.4,4.0,500.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,79.2,90500.0
+Taycan Sport Turismo GTS,590.0,250.0,3.7,4.0,620.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,136700.0
+Taycan Turbo S Cross Turismo,750.0,260.0,2.9,4.0,1050.0,PORSCHE,ELETRICO,DUAL ELECTRIC MOTORS,,93.4,190000.0
+911 Carrera Base,379.0,293.0,4.2,4.0,450.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,106100.0
+911 Carrera S Cabriolet,443.0,304.0,3.9,4.0,530.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,129900.0
+911 Carrera 4,379.0,293.0,4.4,4.0,450.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,113300.0
+911 Carrera 4 GTS,473.0,311.0,3.3,4.0,570.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,137000.0
+911 Targa 4 GTS,473.0,307.0,3.5,4.0,570.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,157300.0
+911 Turbo Cabriolet,572.0,320.0,2.9,4.0,750.0,PORSCHE,GASOLINA,3.8L TWIN-TURBO FLAT-6,3745.0,,184100.0
+911 Turbo S Coupe,640.0,330.0,2.7,4.0,800.0,PORSCHE,GASOLINA,3.8L TWIN-TURBO FLAT-6,3745.0,,207000.0
+911 GT3 Touring,502.0,318.0,3.9,2.0,470.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3996.0,,170000.0
+911 GT3 RS Clubsport,525.0,296.0,3.2,2.0,465.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3996.0,,223800.0
+911 Dakar Limited Edition,473.0,240.0,3.4,4.0,570.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,222000.0
+911 Carrera GTS Lightweight,473.0,311.0,3.2,4.0,570.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,145300.0
+911 Targa 4 Lightweight,379.0,289.0,4.3,4.0,450.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,135500.0
+911 Turbo Exclusive Series,607.0,330.0,2.9,4.0,750.0,PORSCHE,GASOLINA,3.8L TWIN-TURBO FLAT-6,3745.0,,258000.0
+911 GT2 RS,700.0,340.0,2.8,2.0,750.0,PORSCHE,GASOLINA,3.8L TWIN-TURBO FLAT-6,3745.0,,293200.0
+911 GT3 Cup,510.0,290.0,3.4,1.0,470.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3996.0,,245000.0
+911 GT4 RS,500.0,315.0,3.4,2.0,450.0,PORSCHE,GASOLINA,4.0L NATURALLY ASPIRATED FLAT-6,3996.0,,222000.0
+911 RSR (Motorsport Edition),515.0,296.0,3.1,1.0,480.0,PORSCHE,GASOLINA,4.2L NATURALLY ASPIRATED FLAT-6,4194.0,,750000.0
+911 Sport Turismo,379.0,293.0,4.4,4.0,450.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,116000.0
+911 Turbo Cabriolet Lightweight,572.0,318.0,3.0,4.0,750.0,PORSCHE,GASOLINA,3.8L TWIN-TURBO FLAT-6,3745.0,,191300.0
+911 Dakar Sport,473.0,240.0,3.5,4.0,570.0,PORSCHE,GASOLINA,3.0L TWIN-TURBO FLAT-6,2981.0,,233000.0
+Tiago,86.0,170.0,13.0,5.0,113.0,TATA MOTORS,GASOLINA,1.2L REVOTRON 3-CYLINDER PETROL,1199.0,,8200.0
+Tiago EV,74.0,120.0,5.7,5.0,114.0,TATA MOTORS,ELETRICO,PERMANENT MAGNET SYNCHRONOUS,,24.0,11000.0
+Altroz,86.0,170.0,12.0,5.0,156.5,TATA MOTORS,MISTO (DIESEL/GASOLINA),1.2L REVOTRON PETROL / 1.5L DIESEL,1199.0,,10400.0
+Altroz DCA,86.0,170.0,12.5,5.0,113.0,TATA MOTORS,GASOLINA,1.2L REVOTRON 3-CYLINDER PETROL,1199.0,,11300.0
+Altroz iTurbo,110.0,180.0,10.0,5.0,140.0,TATA MOTORS,GASOLINA,1.2L TURBOCHARGED PETROL,1199.0,,12000.0
+Altroz CNG,86.0,165.0,12.0,5.0,113.0,TATA MOTORS,GASOLINA,1.2L REVOTRON BI-FUEL,1199.0,,11800.0
+Tiago NRG,86.0,170.0,13.5,5.0,113.0,TATA MOTORS,GASOLINA,1.2L REVOTRON 3-CYLINDER PETROL,1199.0,,9200.0
+Nano GenX,37.0,105.0,29.0,4.0,51.0,TATA MOTORS,GASOLINA,624CC MPFI,624.0,,4000.0
+Indica eV2,70.0,155.0,16.0,5.0,140.0,TATA MOTORS,DIESEL,1.4L CR4 DIESEL,1396.0,,6200.0
+Indica V2 Xeta,65.0,140.0,16.0,5.0,100.0,TATA MOTORS,GASOLINA,1.2L MPFI PETROL,1193.0,,5000.0
+Tigor,86.0,170.0,13.0,5.0,113.0,TATA MOTORS,GASOLINA,1.2L REVOTRON 3-CYLINDER PETROL,1199.0,,9400.0
+Tigor EV,74.0,120.0,5.7,5.0,114.0,TATA MOTORS,ELETRICO,PERMANENT MAGNET SYNCHRONOUS,,26.0,14500.0
+Zest,75.0,165.0,15.0,5.0,190.0,TATA MOTORS,MISTO (DIESEL/GASOLINA),1.3L QUADRAJET DIESEL / 1.2L REVOTRON PETROL,1248.0,,8700.0
+Indigo eCS,70.0,155.0,16.5,5.0,140.0,TATA MOTORS,DIESEL,1.4L CR4 DIESEL,1396.0,,6500.0
+Escalade,420.0,210.0,6.8,7.0,624.0,CADILLAC,GASOLINA,6.2L V8 GASOLINE,6200.0,,79295.0
+Indigo Marina,70.0,150.0,17.0,5.0,135.0,TATA MOTORS,MISTO (DIESEL/GASOLINA),1.4L CR4 DIESEL / 1.4L PETROL,1396.0,,8300.0
+Manza,75.0,160.0,14.0,5.0,200.0,TATA MOTORS,MISTO (DIESEL/GASOLINA),1.3L QUADRAJET DIESEL / 1.4L PETROL,1248.0,,9000.0
+Indigo LX,70.0,150.0,17.0,5.0,140.0,TATA MOTORS,DIESEL,1.4L CR4 DIESEL,1396.0,,7000.0
+Indigo GLX,85.0,160.0,15.0,5.0,115.0,TATA MOTORS,GASOLINA,1.4L MPFI PETROL,1396.0,,7200.0
+Escalade ESV,420.0,205.0,6.9,7.0,624.0,CADILLAC,GASOLINA,6.2L V8 GASOLINE,6200.0,,82295.0
+Nexon,118.0,180.0,10.0,5.0,215.0,TATA MOTORS,MISTO (DIESEL/GASOLINA),1.2L TURBO PETROL / 1.5L DIESEL,1199.0,,14000.0
+Nexon EV Max,143.0,140.0,9.0,5.0,250.0,TATA MOTORS,ELETRICO,PERMANENT MAGNET SYNCHRONOUS,,40.5,25000.0
+Harrier,168.0,180.0,11.0,5.0,350.0,TATA MOTORS,DIESEL,2.0L KRYOTEC TURBOCHARGED DIESEL,1956.0,,23000.0
+Safari,168.0,180.0,11.0,7.0,350.0,TATA MOTORS,DIESEL,2.0L KRYOTEC TURBOCHARGED DIESEL,1956.0,,25500.0
+Punch,86.0,160.0,16.0,5.0,113.0,TATA MOTORS,GASOLINA,1.2L REVOTRON PETROL,1199.0,,10500.0
+Hexa,154.0,180.0,12.0,7.0,400.0,TATA MOTORS,DIESEL,2.2L VARICOR DIESEL,2179.0,,20000.0
+Aria,138.0,162.0,13.0,7.0,320.0,TATA MOTORS,DIESEL,2.2L DICOR DIESEL,2179.0,,19000.0
+Sumo Gold,85.0,125.0,17.6,7.0,250.0,TATA MOTORS,DIESEL,3.0L CR4 DIESEL,2956.0,,15000.0
+Sumo Grande,118.0,140.0,15.0,7.0,250.0,TATA MOTORS,DIESEL,2.2L DICOR DIESEL,2179.0,,16500.0
+Nexon EV Prime,129.0,120.0,9.4,5.0,245.0,TATA MOTORS,ELETRICO,PERMANENT MAGNET SYNCHRONOUS,,30.2,22000.0
+Model S,670.0,250.0,3.1,5.0,967.0,TESLA,ELETRICO,DUAL ELECTRIC MOTORS,,100.0,88490.0
+Model S Plaid,1020.0,322.0,2.1,5.0,1400.0,TESLA,ELETRICO,TRI ELECTRIC MOTORS,,100.0,108490.0
+Model 3,283.0,225.0,5.8,5.0,420.0,TESLA,ELETRICO,SINGLE ELECTRIC MOTOR (RWD),,60.0,40240.0
+Model 3 Performance,450.0,261.0,3.1,5.0,660.0,TESLA,ELETRICO,DUAL ELECTRIC MOTORS (AWD),,82.0,53240.0
+Model X,670.0,250.0,3.8,7.0,967.0,TESLA,ELETRICO,DUAL ELECTRIC MOTORS (AWD),,100.0,98490.0
+Model X Plaid,1020.0,262.0,2.6,6.0,1400.0,TESLA,ELETRICO,TRI ELECTRIC MOTORS,,100.0,113490.0
+Model Y,346.0,217.0,5.0,5.0,498.0,TESLA,ELETRICO,SINGLE ELECTRIC MOTOR (RWD),,75.0,47490.0
+Model Y Long Range,384.0,217.0,4.8,5.0,559.0,TESLA,ELETRICO,DUAL ELECTRIC MOTORS (AWD),,82.0,50490.0
+Cybertruck,800.0,209.0,2.9,6.0,1355.0,TESLA,ELETRICO,TRI ELECTRIC MOTORS,,200.0,69900.0
+Roadster 2,1288.0,402.0,1.9,4.0,,TESLA,ELETRICO,QUAD ELECTRIC MOTORS,,200.0,200000.0
+Wrangler,285.0,180.0,6.8,4.0,353.0,JEEP,GASOLINA,3.6L V6 PENTASTAR GASOLINE,3600.0,,35195.0
+Wrangler Rubicon,270.0,180.0,7.1,4.0,400.0,JEEP,GASOLINA,2.0L TURBO I4 GASOLINE,2000.0,,42100.0
+Grand Cherokee,293.0,209.0,7.0,5.0,352.0,JEEP,GASOLINA,3.6L V6 PENTASTAR GASOLINE,3600.0,,41530.0
+Grand Cherokee L,293.0,209.0,7.2,7.0,352.0,JEEP,GASOLINA,3.6L V6 PENTASTAR GASOLINE,3600.0,,43530.0
+Cherokee,180.0,195.0,8.5,5.0,230.0,JEEP,GASOLINA,2.4L I4 TIGERSHARK GASOLINE,2400.0,,37695.0
+Compass,200.0,200.0,7.8,5.0,320.0,JEEP,GASOLINA,2.0L TURBO GASOLINE,2000.0,,31590.0
+Renegade,177.0,200.0,8.7,5.0,285.0,JEEP,GASOLINA,1.3L TURBO I4 GASOLINE,1300.0,,28345.0
+Gladiator,285.0,177.0,8.1,5.0,353.0,JEEP,GASOLINA,3.6L V6 PENTASTAR GASOLINE,3600.0,,38775.0
+Wagoneer,392.0,190.0,7.4,8.0,548.0,JEEP,GASOLINA,5.7L V8 GASOLINE WITH ETORQUE,5700.0,,63595.0
+Grand Wagoneer,471.0,190.0,6.0,8.0,617.0,JEEP,GASOLINA,6.4L V8 GASOLINE,6400.0,,91495.0
+Grand Cherokee 4xe,375.0,210.0,6.0,5.0,637.0,JEEP,HIBRIDO,2.0L TURBO PHEV,,17.3,59865.0
+Wrangler 4xe,375.0,180.0,6.4,5.0,637.0,JEEP,HIBRIDO,2.0L TURBO PHEV,,17.3,50695.0
+Compass 4xe,240.0,200.0,7.3,5.0,270.0,JEEP,HIBRIDO,1.3L TURBO PHEV,,11.4,46500.0
+Renegade 4xe,240.0,200.0,7.5,5.0,270.0,JEEP,HIBRIDO,1.3L TURBO PHEV,,11.4,44500.0
+Mazda2,108.0,180.0,10.2,5.0,142.0,MAZDA,GASOLINA,1.5L 4-CYLINDER,1500.0,,18500.0
+Wagoneer S (Electric),600.0,177.0,4.5,5.0,850.0,JEEP,ELETRICO,DUAL ELECTRIC MOTORS,,100.0,80000.0
+Gladiator Mojave Edition,285.0,177.0,8.6,5.0,353.0,JEEP,GASOLINA,3.6L V6 PENTASTAR GASOLINE,3600.0,,51570.0
+Grand Cherokee Summit Reserve,357.0,190.0,7.3,5.0,529.0,JEEP,GASOLINA,5.7L V8 GASOLINE,5700.0,,66575.0
+Jeep Cherokee X Edition,271.0,195.0,7.6,5.0,324.0,JEEP,GASOLINA,3.2L V6 PENTASTAR GASOLINE,3200.0,,41295.0
+Wrangler 392,470.0,160.0,4.5,4.0,637.0,JEEP,GASOLINA,6.4L V8 HEMI GASOLINE,6400.0,,82495.0
+XT4,235.0,220.0,7.6,5.0,350.0,CADILLAC,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,37490.0
+XT5,310.0,210.0,6.5,5.0,366.0,CADILLAC,GASOLINA,3.6L V6 GASOLINE,3600.0,,44195.0
+XT6,310.0,210.0,6.9,7.0,366.0,CADILLAC,GASOLINA,3.6L V6 GASOLINE,3600.0,,48595.0
+Lyriq EV,340.0,190.0,5.7,5.0,440.0,CADILLAC,ELETRICO,SINGLE ELECTRIC MOTOR,,100.0,58590.0
+Escalade V,682.0,200.0,4.4,7.0,885.0,CADILLAC,GASOLINA,6.2L SUPERCHARGED V8 GASOLINE,6200.0,,149990.0
+Escalade Platinum,420.0,210.0,6.8,7.0,624.0,CADILLAC,GASOLINA,6.2L V8 GASOLINE,6200.0,,104595.0
+CT5-V Blackwing,668.0,320.0,3.4,5.0,893.0,CADILLAC,GASOLINA,6.2L SUPERCHARGED V8 GASOLINE,6200.0,,92000.0
+CT4-V Blackwing,472.0,290.0,3.9,5.0,603.0,CADILLAC,GASOLINA,3.6L TWIN-TURBO V6 GASOLINE,3600.0,,60495.0
+XT4 Sport,235.0,220.0,7.4,5.0,350.0,CADILLAC,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,41390.0
+XT5 Sport,310.0,210.0,6.5,5.0,366.0,CADILLAC,GASOLINA,3.6L V6 GASOLINE,3600.0,,51095.0
+XT6 Sport,310.0,210.0,6.9,7.0,366.0,CADILLAC,GASOLINA,3.6L V6 GASOLINE,3600.0,,57095.0
+Lyriq Launch Edition,340.0,190.0,5.7,5.0,440.0,CADILLAC,ELETRICO,SINGLE ELECTRIC MOTOR,,100.0,59990.0
+Lyriq EV Premium,500.0,210.0,4.5,5.0,620.0,CADILLAC,ELETRICO,DUAL ELECTRIC MOTORS,,100.0,64990.0
+CT5 Premium Luxury,237.0,240.0,6.8,5.0,350.0,CADILLAC,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,41290.0
+Spark,98.0,180.0,10.7,5.0,127.0,CHEVROLET,GASOLINA,1.4L INLINE-4 GASOLINE,1400.0,,14595.0
+Sonic,138.0,190.0,8.5,5.0,200.0,CHEVROLET,GASOLINA,1.4L TURBO INLINE-4 GASOLINE,1400.0,,16720.0
+Malibu,160.0,210.0,8.0,5.0,250.0,CHEVROLET,GASOLINA,1.5L TURBO INLINE-4 GASOLINE,1500.0,,25000.0
+Camaro,275.0,240.0,5.4,4.0,400.0,CHEVROLET,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,26400.0
+Corvette,495.0,312.0,3.0,2.0,637.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,65895.0
+Traverse,310.0,210.0,7.0,7.0,360.0,CHEVROLET,GASOLINA,3.6L V6 GASOLINE,3600.0,,35915.0
+Equinox,170.0,200.0,8.9,5.0,275.0,CHEVROLET,GASOLINA,1.5L TURBO INLINE-4 GASOLINE,1500.0,,26600.0
+Blazer,308.0,220.0,6.6,5.0,366.0,CHEVROLET,GASOLINA,3.6L V6 GASOLINE,3600.0,,44000.0
+Tahoe,355.0,200.0,7.5,7.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,56995.0
+Suburban,355.0,190.0,7.6,8.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,59900.0
+Colorado,310.0,190.0,6.8,5.0,583.0,CHEVROLET,GASOLINA,2.7L TURBO INLINE-4 GASOLINE,2700.0,,30695.0
+Silverado 1500,355.0,180.0,7.0,6.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,42795.0
+Silverado 2500HD,401.0,170.0,8.0,6.0,629.0,CHEVROLET,GASOLINA,6.6L V8 GASOLINE,6600.0,,41500.0
+Silverado 3500HD,445.0,160.0,8.5,6.0,1234.0,CHEVROLET,DIESEL,6.6L V8 DIESEL,6600.0,,45500.0
+Bolt EV,200.0,150.0,6.5,5.0,360.0,CHEVROLET,ELETRICO,SINGLE ELECTRIC MOTOR,,66.0,27495.0
+Bolt EUV,200.0,150.0,7.0,5.0,360.0,CHEVROLET,ELETRICO,SINGLE ELECTRIC MOTOR,,66.0,28795.0
+Trailblazer,155.0,200.0,9.4,5.0,236.0,CHEVROLET,GASOLINA,1.3L TURBO INLINE-3 GASOLINE,1300.0,,23100.0
+Malibu Premier,250.0,240.0,5.8,5.0,353.0,CHEVROLET,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,33500.0
+Camaro ZL1,650.0,318.0,3.5,4.0,881.0,CHEVROLET,GASOLINA,6.2L SUPERCHARGED V8 GASOLINE,6200.0,,67300.0
+Corvette Stingray,495.0,312.0,3.0,2.0,637.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,65895.0
+Silverado 1500 High Country,355.0,180.0,7.0,6.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,61595.0
+Silverado 1500 Trail Boss,355.0,180.0,7.0,6.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,55895.0
+Silverado 1500 RST,355.0,180.0,7.1,6.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,50895.0
+Colorado ZR2,181.0,160.0,9.1,5.0,500.0,CHEVROLET,DIESEL,2.8L TURBO DIESEL I4,2800.0,,48295.0
+Traverse Premier,310.0,210.0,7.0,7.0,360.0,CHEVROLET,GASOLINA,3.6L V6 GASOLINE,3600.0,,46600.0
+Equinox Premier,170.0,200.0,8.8,5.0,275.0,CHEVROLET,GASOLINA,1.5L TURBO INLINE-4 GASOLINE,1500.0,,33400.0
+Blazer RS,308.0,220.0,6.6,5.0,366.0,CHEVROLET,GASOLINA,3.6L V6 GASOLINE,3600.0,,48900.0
+Bolt EV 2LT,200.0,150.0,6.7,5.0,360.0,CHEVROLET,ELETRICO,SINGLE ELECTRIC MOTOR,,66.0,28795.0
+Camaro SS,455.0,290.0,4.3,4.0,617.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,43500.0
+Corvette Grand Sport,460.0,290.0,3.9,2.0,630.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,65900.0
+Traverse RS,310.0,210.0,7.0,7.0,360.0,CHEVROLET,GASOLINA,3.6L V6 GASOLINE,3600.0,,43700.0
+Blazer Premier,308.0,220.0,6.6,5.0,366.0,CHEVROLET,GASOLINA,3.6L V6 GASOLINE,3600.0,,45000.0
+Malibu LT,160.0,210.0,8.5,5.0,250.0,CHEVROLET,GASOLINA,1.5L TURBO INLINE-4 GASOLINE,1500.0,,25800.0
+Spark Activ,98.0,180.0,11.0,5.0,127.0,CHEVROLET,GASOLINA,1.4L INLINE-4 GASOLINE,1400.0,,17595.0
+Trax LT,137.0,200.0,9.2,5.0,220.0,CHEVROLET,GASOLINA,1.2L TURBO INLINE-3 GASOLINE,1200.0,,24100.0
+Equinox LT,170.0,200.0,8.9,5.0,275.0,CHEVROLET,GASOLINA,1.5L TURBO INLINE-4 GASOLINE,1500.0,,28400.0
+Silverado 3500HD High Country,445.0,160.0,8.5,6.0,1234.0,CHEVROLET,DIESEL,6.6L V8 DIESEL,6600.0,,75700.0
+Colorado WT,310.0,190.0,6.9,5.0,583.0,CHEVROLET,GASOLINA,2.7L TURBO INLINE-4 GASOLINE,2700.0,,29200.0
+Suburban High Country,420.0,200.0,7.0,8.0,624.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,82400.0
+Silverado Custom,285.0,180.0,8.5,6.0,413.0,CHEVROLET,GASOLINA,4.3L V6 GASOLINE,4300.0,,33900.0
+Spark LS,98.0,180.0,10.9,5.0,127.0,CHEVROLET,GASOLINA,1.4L INLINE-4 GASOLINE,1400.0,,14395.0
+Traverse LT,310.0,210.0,7.1,7.0,360.0,CHEVROLET,GASOLINA,3.6L V6 GASOLINE,3600.0,,37200.0
+Blazer LT,193.0,200.0,9.0,5.0,255.0,CHEVROLET,GASOLINA,2.5L INLINE-4 GASOLINE,2500.0,,36100.0
+Malibu Premier,250.0,240.0,5.8,5.0,353.0,CHEVROLET,GASOLINA,2.0L TURBO INLINE-4 GASOLINE,2000.0,,34500.0
+Equinox RS,170.0,200.0,8.8,5.0,275.0,CHEVROLET,GASOLINA,1.5L TURBO INLINE-4 GASOLINE,1500.0,,31900.0
+Silverado 1500 Custom,285.0,180.0,8.6,6.0,413.0,CHEVROLET,GASOLINA,4.3L V6 GASOLINE,4300.0,,34900.0
+Silverado 2500HD LTZ,445.0,160.0,8.4,6.0,1234.0,CHEVROLET,DIESEL,6.6L V8 DIESEL,6600.0,,56400.0
+Tahoe RST,355.0,180.0,7.4,7.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,64100.0
+Suburban LT,355.0,180.0,5.1,8.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,64400.0
+Bolt EV Premier,200.0,150.0,6.5,5.0,360.0,CHEVROLET,ELETRICO,SINGLE ELECTRIC MOTOR,,66.0,31700.0
+Tahoe LS,355.0,180.0,7.5,8.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,56995.0
+Tahoe LT,355.0,180.0,7.4,8.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,62495.0
+Tahoe Z71,355.0,180.0,7.6,7.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,66700.0
+Tahoe Premier,420.0,200.0,6.8,7.0,624.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,71600.0
+Tahoe High Country,420.0,200.0,6.7,7.0,624.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,76700.0
+Tahoe Midnight Edition,355.0,180.0,7.5,8.0,519.0,CHEVROLET,GASOLINA,5.3L V8 GASOLINE,5300.0,,65500.0
+Tahoe Sport Edition,420.0,200.0,6.8,7.0,624.0,CHEVROLET,GASOLINA,6.2L V8 GASOLINE,6200.0,,70000.0
+Terrain,175.0,190.0,9.5,5.0,275.0,GMC,GASOLINA,1.5L TURBO 4-CYLINDER,1500.0,,29900.0
+Acadia,228.0,200.0,7.8,7.0,350.0,GMC,GASOLINA,2.0L TURBO 4-CYLINDER,2000.0,,36800.0
+Yukon,355.0,180.0,7.4,8.0,519.0,GMC,GASOLINA,5.3L V8 GASOLINE,5300.0,,57400.0
+Yukon XL,420.0,200.0,6.9,8.0,624.0,GMC,GASOLINA,6.2L V8 GASOLINE,6200.0,,61100.0
+Canyon,310.0,190.0,7.6,5.0,583.0,GMC,GASOLINA,2.7L TURBO 4-CYLINDER,2700.0,,36900.0
+Sierra 1500,355.0,180.0,7.3,6.0,519.0,GMC,GASOLINA,5.3L V8 GASOLINE,5300.0,,37100.0
+Sierra 2500HD,401.0,175.0,7.5,6.0,629.0,GMC,DIESEL,6.6L V8 DIESEL,6600.0,,43900.0
+Sierra 3500HD,445.0,175.0,7.4,6.0,1234.0,GMC,DIESEL,6.6L V8 DIESEL,6600.0,,49000.0
+Hummer EV Pickup,625.0,170.0,3.0,5.0,1000.0,GMC,ELETRICO,DUAL-MOTOR ELECTRIC,,212.0,108700.0
+Hummer EV SUV,625.0,170.0,3.5,5.0,1000.0,GMC,ELETRICO,DUAL-MOTOR ELECTRIC,,212.0,105600.0
+Yukon Denali,420.0,200.0,6.8,8.0,624.0,GMC,GASOLINA,6.2L V8 GASOLINE,6200.0,,72800.0
+Sierra Denali,420.0,190.0,6.7,6.0,624.0,GMC,GASOLINA,6.2L V8 GASOLINE,6200.0,,66800.0
+Terrain AT4,175.0,190.0,9.6,5.0,275.0,GMC,GASOLINA,1.5L TURBO 4-CYLINDER,1500.0,,36500.0
+Acadia AT4,310.0,210.0,7.6,6.0,366.0,GMC,GASOLINA,3.6L V6 GASOLINE,3600.0,,41400.0
+Sierra 1500 AT4,355.0,180.0,7.4,6.0,519.0,GMC,GASOLINA,5.3L V8 GASOLINE,5300.0,,53800.0
+Sierra 2500HD Denali,401.0,175.0,7.5,6.0,1234.0,GMC,DIESEL,6.6L V8 DIESEL,6600.0,,72200.0
+Sierra Elevation,310.0,190.0,7.6,5.0,583.0,GMC,GASOLINA,2.7L TURBO 4-CYLINDER,2700.0,,45000.0
+Canyon AT4,310.0,190.0,7.5,5.0,583.0,GMC,GASOLINA,2.7L TURBO 4-CYLINDER,2700.0,,43900.0
+Canyon Denali,310.0,190.0,7.5,5.0,583.0,GMC,GASOLINA,2.7L TURBO 4-CYLINDER,2700.0,,48000.0
+Yukon XL Denali Ultimate,420.0,200.0,6.7,8.0,624.0,GMC,GASOLINA,6.2L V8 GASOLINE,6200.0,,93800.0
+Terrain Denali,175.0,190.0,9.5,5.0,275.0,GMC,GASOLINA,1.5L TURBO 4-CYLINDER,1500.0,,38600.0
+Acadia Denali,310.0,210.0,6.5,7.0,366.0,GMC,GASOLINA,3.6L V6 ENGINE,3564.0,,54300.0
+Yukon AT4,355.0,210.0,7.1,8.0,519.0,GMC,GASOLINA,5.3L V8 ENGINE,5327.0,,71505.0
+Yukon XL AT4,355.0,210.0,7.3,8.0,519.0,GMC,GASOLINA,5.3L V8 ENGINE,5327.0,,73305.0
+Sierra 1500 Elevation,310.0,180.0,7.0,5.0,569.0,GMC,GASOLINA,2.7L TURBO ENGINE,2713.0,,52000.0
+Sierra 1500 SLT,355.0,180.0,6.8,5.0,519.0,GMC,GASOLINA,5.3L V8 ENGINE,5327.0,,56000.0
+Sierra 2500HD AT4,401.0,170.0,7.5,5.0,629.0,GMC,GASOLINA,6.6L V8 ENGINE,6600.0,,70000.0
+Sierra 3500HD AT4,401.0,170.0,7.7,5.0,629.0,GMC,GASOLINA,6.6L V8 ENGINE,6600.0,,72000.0
+Canyon Elevation,200.0,175.0,8.5,5.0,259.0,GMC,GASOLINA,2.5L I4 ENGINE,2488.0,,36300.0
+Canyon Denali Black Edition,308.0,180.0,6.9,5.0,373.0,GMC,GASOLINA,3.6L V6 ENGINE,3564.0,,44000.0
+Sierra 1500 Denali Ultimate,420.0,200.0,5.8,5.0,624.0,GMC,GASOLINA,6.2L V8 ENGINE,6162.0,,80000.0
+Yukon XL Denali Reserve,420.0,210.0,6.0,7.0,624.0,GMC,GASOLINA,6.2L V8 ENGINE,6162.0,,82000.0
+Terrain Elevation Edition,170.0,200.0,9.3,5.0,275.0,GMC,GASOLINA,1.5L TURBOCHARGED I4 ENGINE,1490.0,,28700.0
+Acadia Black Edition,310.0,210.0,6.5,7.0,366.0,GMC,GASOLINA,3.6L V6 ENGINE,3564.0,,45000.0
+Hummer EV SUV Edition 1,830.0,170.0,3.5,5.0,,GMC,ELETRICO,"ELECTRIC MOTORS WITH UP TO 11,500 LB-FT TORQUE",,200.0,96550.0
+Hummer EV Pickup Edition 1,1000.0,170.0,3.0,5.0,,GMC,ELETRICO,"ELECTRIC MOTORS WITH UP TO 11,500 LB-FT TORQUE",,200.0,96550.0
+Sierra Denali CarbonPro,420.0,200.0,5.8,5.0,624.0,GMC,GASOLINA,6.2L V8 ENGINE,6162.0,,65000.0
+Yukon Denali Performance,420.0,210.0,6.0,8.0,624.0,GMC,GASOLINA,6.2L V8 ENGINE,6162.0,,76805.0
+Sierra 2500HD Denali Black Edition,401.0,170.0,7.5,5.0,629.0,GMC,GASOLINA,6.6L V8 ENGINE,6600.0,,75000.0
+Canyon AT4X,308.0,180.0,6.9,5.0,373.0,GMC,GASOLINA,3.6L V6 ENGINE,3564.0,,50000.0
+Yukon XL SLT,355.0,210.0,7.3,8.0,519.0,GMC,GASOLINA,5.3L V8 ENGINE,5327.0,,65000.0
+Sierra 1500 Pro,285.0,180.0,7.5,3.0,413.0,GMC,GASOLINA,4.3L V6 ENGINE,4300.0,,37700.0
+Sierra 2500HD Pro,401.0,170.0,7.7,3.0,629.0,GMC,GASOLINA,6.6L V8 ENGINE,6600.0,,60000.0
+Sierra 3500HD Pro,401.0,170.0,7.8,3.0,629.0,GMC,GASOLINA,6.6L V8 ENGINE,6600.0,,62000.0
+Terrain SLT,170.0,200.0,9.4,5.0,275.0,GMC,GASOLINA,1.5L TURBOCHARGED I4 ENGINE,1490.0,,31000.0
+Acadia SLE,310.0,210.0,6.6,7.0,366.0,GMC,GASOLINA,3.6L V6 ENGINE,3564.0,,40000.0
+Canyon SLT,200.0,175.0,8.6,5.0,259.0,GMC,GASOLINA,2.5L I4 ENGINE,2488.0,,38000.0
+Yukon XL Elevation,355.0,210.0,7.4,8.0,519.0,GMC,GASOLINA,5.3L V8 ENGINE,5327.0,,75000.0
+Sierra 1500 AT4X,420.0,200.0,5.9,5.0,624.0,GMC,GASOLINA,6.2L V8 ENGINE,6162.0,,82000.0
+Hummer EV SUV Extreme Off-Road,830.0,170.0,3.6,5.0,,GMC,ELETRICO,"ELECTRIC MOTORS WITH UP TO 11,500 LB-FT TORQUE",,200.0,110000.0
+Sierra EV Denali,754.0,170.0,4.5,5.0,1064.0,GMC,ELETRICO,ELECTRIC MOTORS WITH ADVANCED AWD,,200.0,108700.0
+Hummer EV Omega Edition,1000.0,170.0,3.0,5.0,,GMC,ELETRICO,"ELECTRIC MOTORS WITH UP TO 11,500 LB-FT TORQUE",,200.0,112700.0
+Canyon AT4X Edition 1,308.0,180.0,6.8,5.0,373.0,GMC,GASOLINA,3.6L V6 ENGINE,3564.0,,55000.0
+Yukon Denali Ultimate Black,420.0,210.0,6.0,8.0,624.0,GMC,GASOLINA,6.2L V8 ENGINE,6162.0,,90000.0
+Sierra HD Denali Reserve,401.0,170.0,7.5,5.0,629.0,GMC,GASOLINA,6.6L V8 ENGINE,6600.0,,85000.0
+Acadia Denali Ultimate,310.0,210.0,6.5,7.0,366.0,GMC,GASOLINA,3.6L V6 ENGINE,3564.0,,60000.0
+Terrain All-Terrain Edition,170.0,200.0,9.3,5.0,275.0,GMC,GASOLINA,1.5L TURBOCHARGED I4 ENGINE,1490.0,,35000.0
+Yukon Trailering Edition,355.0,210.0,7.5,8.0,519.0,GMC,GASOLINA,5.3L V8 ENGINE,5327.0,,78000.0
+Hummer EV Adventure Series,830.0,170.0,3.6,5.0,,GMC,ELETRICO,"ELECTRIC MOTORS WITH UP TO 11,500 LB-FT TORQUE",,200.0,105000.0
+Rio,120.0,180.0,10.3,5.0,151.0,KIA,GASOLINA,1.6L 4-CYLINDER,1591.0,,17000.0
+Rio 5-Door,120.0,180.0,10.3,5.0,151.0,KIA,GASOLINA,1.6L 4-CYLINDER,1591.0,,18000.0
+Seltos Nightfall Edition,175.0,210.0,7.5,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,28000.0
+508 PSE (Peugeot Sport Engineered),360.0,250.0,5.2,5.0,520.0,PEUGEOT,HIBRIDO,HYBRID I4 + ELECTRIC MOTOR,1599.0,,55000.0
+Sorento X-Line,277.0,220.0,7.0,7.0,421.0,KIA,GASOLINA,2.5L TURBOCHARGED 4-CYLINDER,2500.0,,42000.0
+Telluride SX,291.0,240.0,7.0,7.0,355.0,KIA,GASOLINA,3.8L V6,3778.0,,50000.0
+Forte LXS,147.0,190.0,9.2,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,19000.0
+K5 EX,180.0,220.0,7.8,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,28500.0
+Niro Plug-In Hybrid,139.0,180.0,10.5,5.0,265.0,KIA,HIBRIDO,1.6L 4-CYLINDER HYBRID,1591.0,,33000.0
+EV6 Wind,225.0,190.0,5.2,5.0,350.0,KIA,ELETRICO,ELECTRIC MOTOR,,77.4,50000.0
+Soul Turbo,201.0,200.0,6.5,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,28000.0
+Seltos SX,175.0,210.0,7.5,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,28500.0
+Stinger Scorpion Edition,300.0,270.0,5.0,5.0,422.0,KIA,GASOLINA,2.5L TURBOCHARGED 4-CYLINDER,2500.0,,55000.0
+Sorento Hybrid SX Prestige,227.0,200.0,7.9,7.0,352.0,KIA,HIBRIDO,1.6L HYBRID TURBOCHARGED 4-CYLINDER,1591.0,,47000.0
+Carnival EX,290.0,220.0,8.0,8.0,355.0,KIA,GASOLINA,3.5L V6,3500.0,,42500.0
+Telluride Nightfall Edition,291.0,240.0,7.0,7.0,355.0,KIA,GASOLINA,3.8L V6,3778.0,,51000.0
+508 Plug-In Hybrid,225.0,210.0,7.5,5.0,360.0,PEUGEOT,HIBRIDO,HYBRID I4 + ELECTRIC MOTOR,1598.0,,44000.0
+EV6 First Edition,320.0,230.0,5.0,5.0,450.0,KIA,ELETRICO,ELECTRIC MOTOR,,77.4,58000.0
+Niro Touring,139.0,180.0,10.5,5.0,265.0,KIA,HIBRIDO,1.6L 4-CYLINDER HYBRID,1591.0,,33000.0
+Forte GT-Line,201.0,200.0,6.5,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,25000.0
+Seltos EX,146.0,190.0,9.0,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,23500.0
+3008 Plug-In Hybrid,225.0,210.0,7.0,5.0,360.0,PEUGEOT,HIBRIDO,HYBRID I4 + ELECTRIC MOTOR,1598.0,,42000.0
+Sorento LX,191.0,210.0,8.5,7.0,246.0,KIA,GASOLINA,2.5L 4-CYLINDER,2500.0,,35500.0
+Telluride EX,291.0,240.0,7.0,7.0,355.0,KIA,GASOLINA,3.8L V6,3778.0,,44000.0
+Soul EX,147.0,190.0,9.5,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,22000.0
+Forte FE,147.0,190.0,9.2,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,18500.0
+K5 GT-Line,180.0,220.0,7.8,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,29000.0
+Carnival LXS,290.0,220.0,8.0,8.0,355.0,KIA,GASOLINA,3.5L V6,3500.0,,39500.0
+EV6 Light,225.0,190.0,5.2,5.0,350.0,KIA,ELETRICO,ELECTRIC MOTOR,,77.4,46000.0
+Niro EX,139.0,180.0,10.5,5.0,265.0,KIA,HIBRIDO,1.6L 4-CYLINDER HYBRID,1591.0,,30000.0
+Stinger GT,365.0,270.0,4.7,5.0,510.0,KIA,GASOLINA,3.3L TURBOCHARGED V6,3300.0,,51500.0
+Sorento SX Prestige,227.0,200.0,7.9,7.0,352.0,KIA,HIBRIDO,2.5L HYBRID TURBOCHARGED 4-CYLINDER,1591.0,,48000.0
+Telluride SX Prestige,291.0,240.0,7.0,7.0,355.0,KIA,GASOLINA,3.8L V6,3778.0,,52000.0
+508 Hybrid4,300.0,235.0,6.0,5.0,520.0,PEUGEOT,HIBRIDO,HYBRID I4 + ELECTRIC MOTOR,1598.0,,47000.0
+EV6 GT Performance,577.0,260.0,3.5,5.0,740.0,KIA,ELETRICO,ELECTRIC MOTOR,,77.4,65000.0
+Niro SX Touring,139.0,180.0,10.5,5.0,265.0,KIA,HIBRIDO,1.6L 4-CYLINDER HYBRID,1591.0,,34500.0
+Carnival SX Prestige,290.0,220.0,8.0,8.0,355.0,KIA,GASOLINA,3.5L V6,3500.0,,47000.0
+Seltos SX Turbo,175.0,210.0,7.5,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,32000.0
+Forte EX Premium,147.0,190.0,9.2,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,22500.0
+Soul EX Designer Edition,147.0,190.0,9.5,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,23500.0
+Rio S,120.0,180.0,10.3,5.0,151.0,KIA,GASOLINA,1.6L 4-CYLINDER,1591.0,,17500.0
+Rio 5-Door S,120.0,180.0,10.3,5.0,151.0,KIA,GASOLINA,1.6L 4-CYLINDER,1591.0,,18000.0
+Soul S,147.0,190.0,9.5,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,20500.0
+Seltos LX,146.0,190.0,9.2,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,23000.0
+3008 Hybrid4,300.0,235.0,6.0,5.0,520.0,PEUGEOT,HIBRIDO,HYBRID I4+ ELECTRIC MOTOR,1599.0,,45000.0
+Sorento Hybrid EX,227.0,200.0,7.9,7.0,352.0,KIA,HIBRIDO,1.6L HYBRID TURBOCHARGED 4-CYLINDER,1591.0,,47000.0
+Telluride LX,291.0,240.0,7.0,7.0,355.0,KIA,GASOLINA,3.8L V6,3778.0,,41500.0
+Carnival MPV EX,290.0,220.0,8.0,8.0,355.0,KIA,GASOLINA,3.5L V6,3500.0,,43500.0
+EV6 AWD GT-Line,320.0,230.0,5.0,5.0,450.0,KIA,ELETRICO,ELECTRIC MOTOR,,77.4,60000.0
+Forte GT Turbo,201.0,200.0,6.5,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,25500.0
+Soul GT Designer Edition,147.0,190.0,9.5,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,23000.0
+Seltos X-Line Turbo,175.0,210.0,7.5,5.0,264.0,KIA,GASOLINA,1.6L TURBOCHARGED 4-CYLINDER,1591.0,,30000.0
+e-2008 GT,136.0,200.0,8.5,5.0,260.0,PEUGEOT,ELETRICO,ELECTRIC MOTOR,,50.0,40000.0
+Telluride Limited Edition,291.0,240.0,7.0,7.0,355.0,KIA,GASOLINA,3.8L V6,3778.0,,53000.0
+Stinger GT-Line,300.0,270.0,5.0,5.0,422.0,KIA,GASOLINA,2.5L TURBOCHARGED 4-CYLINDER,2500.0,,50000.0
+Carnival Special Edition,290.0,220.0,8.0,8.0,355.0,KIA,GASOLINA,3.5L V6,3500.0,,45500.0
+Niro SX Hybrid,139.0,180.0,10.5,5.0,265.0,KIA,HIBRIDO,1.6L HYBRID TURBOCHARGED 4-CYLINDER,1591.0,,36000.0
+EV6 First Edition AWD,320.0,230.0,5.0,5.0,450.0,KIA,ELETRICO,ELECTRIC MOTOR,,77.4,62000.0
+Sorento X-Pro Hybrid,227.0,200.0,7.8,7.0,352.0,KIA,HIBRIDO,1.6L HYBRID TURBOCHARGED 4-CYLINDER,1591.0,,49000.0
+Forte Limited Edition,147.0,190.0,9.2,5.0,179.0,KIA,GASOLINA,2.0L 4-CYLINDER,1999.0,,22500.0
+Chiron,1500.0,420.0,2.5,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,3000000.0
+Chiron Pur Sport,1500.0,350.0,2.3,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,3300000.0
+Chiron Super Sport,1600.0,490.0,2.4,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,3500000.0
+Chiron Sport,1500.0,420.0,2.4,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,3300000.0
+Chiron Noire,1500.0,420.0,2.5,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,3300000.0
+Divo,1500.0,380.0,2.4,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,5800000.0
+Centodieci,1600.0,380.0,2.4,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,9000000.0
+La Voiture Noire,1500.0,420.0,2.5,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,18000000.0
+Bolide,1850.0,500.0,2.2,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,4500000.0
+Mistral,1600.0,420.0,2.4,2.0,1600.0,BUGATTI,GASOLINA,8.0L QUAD-TURBO W16,7993.0,,5000000.0
+Volvo FH,540.0,120.0,15.0,2.0,2600.0,VOLVO,DIESEL,13.0L I6 TURBO DIESEL,13000.0,,120000.0
+Volvo FH16,750.0,120.0,14.5,2.0,3500.0,VOLVO,DIESEL,16.1L I6 TURBO DIESEL,,,160000.0
+Volvo FM,460.0,110.0,16.0,2.0,2200.0,VOLVO,DIESEL,12.8L I6 TURBO DIESEL,12800.0,,100000.0
+Volvo FMX,500.0,110.0,16.5,2.0,2500.0,VOLVO,DIESEL,13.0L I6 TURBO DIESEL,13000.0,,110000.0
+Volvo VNL,500.0,120.0,15.0,2.0,2400.0,VOLVO,DIESEL,12.8L I6 TURBO DIESEL,12800.0,,125000.0
+Volvo VNR,400.0,110.0,17.0,2.0,1800.0,VOLVO,DIESEL,12.8L I6 TURBO DIESEL,12800.0,,95000.0
+Volvo VHD,500.0,100.0,18.0,2.0,2500.0,VOLVO,DIESEL,12.8L I6 TURBO DIESEL,12800.0,,120000.0
+Volvo FE,280.0,90.0,20.0,2.0,1200.0,VOLVO,DIESEL,7.7L I6 TURBO DIESEL,7700.0,,85000.0
+Volvo FL,180.0,80.0,22.0,2.0,800.0,VOLVO,DIESEL,5.1L I4 TURBO DIESEL,5100.0,,75000.0
+Jaguar F-Type,335.0,260.0,5.1,2.0,450.0,JAGUAR LAND ROVER,GASOLINA,V6 / V8 PETROL,2995.0,,70000.0
+Jaguar XE,250.0,250.0,6.5,5.0,365.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,45000.0
+Jaguar XF,250.0,250.0,6.5,5.0,365.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,50000.0
+Jaguar XJ,300.0,250.0,6.0,5.0,400.0,JAGUAR LAND ROVER,GASOLINA,V6 PETROL,2995.0,,85000.0
+Jaguar E-PACE,200.0,230.0,7.0,5.0,430.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,50000.0
+Jaguar I-PACE,400.0,200.0,4.8,5.0,696.0,JAGUAR LAND ROVER,ELETRICO,ELECTRIC (DUAL MOTOR),,90.0,70000.0
+Jaguar F-PACE,250.0,230.0,7.2,5.0,365.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,55000.0
+Jaguar X-TYPE,160.0,215.0,9.0,5.0,215.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1998.0,,40000.0
+Jaguar F-PACE R-Dynamic,340.0,250.0,5.4,5.0,480.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,65000.0
+Jaguar XE R-Dynamic,340.0,250.0,5.4,5.0,450.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,60000.0
+Jaguar F-Type SVR,575.0,320.0,3.7,2.0,700.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,120000.0
+Jaguar I-PACE Electric Performance,400.0,200.0,4.5,5.0,696.0,JAGUAR LAND ROVER,ELETRICO,ELECTRIC (DUAL MOTOR),,90.0,85000.0
+Jaguar F-PACE SVR,550.0,283.0,4.0,5.0,700.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,85000.0
+Jaguar XE S,340.0,250.0,5.3,5.0,450.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,55000.0
+Jaguar XF R-Dynamic,340.0,250.0,5.4,5.0,480.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,65000.0
+Jaguar XJ LWB (Long Wheelbase),300.0,250.0,6.0,5.0,400.0,JAGUAR LAND ROVER,GASOLINA,V6 PETROL,2995.0,,90000.0
+Jaguar F-Type Heritage Edition,550.0,300.0,3.9,2.0,680.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,110000.0
+Jaguar E-PACE S,200.0,230.0,7.0,5.0,430.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,50000.0
+Jaguar I-PACE HSE,400.0,200.0,4.5,5.0,696.0,JAGUAR LAND ROVER,ELETRICO,ELECTRIC (DUAL MOTOR),,90.0,90000.0
+Jaguar F-Type V8 R,550.0,300.0,3.9,2.0,680.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,100000.0
+Jaguar F-Type R-Dynamic,300.0,250.0,5.1,2.0,400.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,70000.0
+Jaguar XE P300 R-Dynamic,300.0,250.0,5.5,5.0,400.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,55000.0
+Jaguar XF Sportbrake,250.0,250.0,6.5,5.0,400.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,60000.0
+Jaguar I-PACE EV400 HSE,400.0,200.0,4.5,5.0,696.0,JAGUAR LAND ROVER,ELETRICO,ELECTRIC (DUAL MOTOR),,90.0,85000.0
+Jaguar F-PACE S 30t AWD,247.0,225.0,6.4,5.0,365.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,60000.0
+Jaguar E-PACE R-Dynamic,246.0,230.0,6.8,5.0,430.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,55000.0
+Jaguar XJ50,300.0,250.0,6.0,5.0,400.0,JAGUAR LAND ROVER,GASOLINA,V6 PETROL,2995.0,,80000.0
+Jaguar F-Type 75th Anniversary Edition,550.0,300.0,3.9,2.0,680.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,100000.0
+Jaguar F-PACE S AWD,340.0,250.0,5.4,5.0,480.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,65000.0
+Jaguar XE SE,250.0,240.0,6.2,5.0,365.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,50000.0
+Jaguar F-Type V6 S Convertible,380.0,280.0,4.8,2.0,460.0,JAGUAR LAND ROVER,GASOLINA,V6 PETROL,2995.0,,80000.0
+Jaguar XE R-Sport AWD,300.0,250.0,5.5,5.0,400.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,55000.0
+Jaguar XF Portfolio AWD,340.0,250.0,5.4,5.0,450.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,60000.0
+Jaguar F-Type Coupe R,550.0,300.0,3.9,2.0,680.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,100000.0
+Jaguar I-PACE First Edition,400.0,200.0,4.5,5.0,696.0,JAGUAR LAND ROVER,ELETRICO,ELECTRIC (DUAL MOTOR),,90.0,85000.0
+Jaguar F-PACE Prestige AWD,340.0,250.0,5.4,5.0,480.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL / V6 PETROL,1999.0,,65000.0
+Jaguar XJ Supercharged,510.0,280.0,4.2,5.0,625.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,90000.0
+Jaguar F-Type P450 AWD,450.0,290.0,4.0,2.0,600.0,JAGUAR LAND ROVER,GASOLINA,V8 PETROL,5000.0,,90000.0
+Jaguar F-PACE P400e Plug-in Hybrid,398.0,220.0,5.1,5.0,640.0,JAGUAR LAND ROVER,HIBRIDO PLUG-IN,I4 PETROL + ELECTRIC MOTOR,1999.0,,75000.0
+Jaguar F-Type P300 Coupe,300.0,250.0,5.5,2.0,400.0,JAGUAR LAND ROVER,GASOLINA,I4 PETROL,1999.0,,60000.0
+NSX Type S,600.0,307.0,2.9,2.0,666.0,ACURA,HIBRIDO,TWIN-TURBO V6 HYBRID,3493.0,,157000.0
+TLX PMC Edition,290.0,250.0,5.7,5.0,362.0,ACURA,GASOLINA,V6,3500.0,,62000.0
+MDX Advance,290.0,190.0,6.0,7.0,362.0,ACURA,GASOLINA,V6,3500.0,,60000.0
+RDX Technology,272.0,210.0,6.6,5.0,400.0,ACURA,GASOLINA,I4 TURBOCHARGED,1500.0,,45000.0
+ILX Premium,201.0,200.0,6.6,5.0,180.0,ACURA,GASOLINA,I4,2400.0,,30000.0
+TLX A-Spec,290.0,250.0,5.7,5.0,362.0,ACURA,GASOLINA,V6,3500.0,,50000.0
+RDX SH-AWD,272.0,210.0,6.6,5.0,400.0,ACURA,GASOLINA,I4 TURBOCHARGED,1500.0,,50000.0
+MDX SH-AWD,290.0,190.0,6.0,7.0,362.0,ACURA,GASOLINA,V6,3500.0,,55000.0
+RDX Platinum Elite,272.0,210.0,6.6,5.0,400.0,ACURA,GASOLINA,I4 TURBOCHARGED,1500.0,,55000.0
+TLX A-Spec Sedan,290.0,250.0,5.7,5.0,362.0,ACURA,GASOLINA,V6,3500.0,,50000.0
+TLX 2.4L,206.0,210.0,6.0,5.0,247.0,ACURA,GASOLINA,INLINE-4,2400.0,,35000.0
+MDX Hybrid,321.0,190.0,6.0,7.0,335.0,ACURA,HIBRIDO,V6 HYBRID,3500.0,,55000.0
+RDX Hybrid,247.0,210.0,6.6,5.0,400.0,ACURA,HIBRIDO,INLINE-4 HYBRID,1500.0,,50000.0
+ILX Technology Package,201.0,200.0,6.6,5.0,180.0,ACURA,GASOLINA,INLINE-4,2400.0,,30000.0
+NSX GT3 (Track Version),500.0,300.0,3.0,2.0,600.0,ACURA,HIBRIDO,TWIN-TURBO V6 HYBRID,3493.0,,150000.0
+RDX Turbo AWD,272.0,210.0,6.6,5.0,400.0,ACURA,GASOLINA,INLINE-4 TURBOCHARGED,1500.0,,45000.0
+TLX 3.5L V6,290.0,250.0,5.7,5.0,362.0,ACURA,GASOLINA,V6,3500.0,,50000.0
+ILX Special Edition,201.0,200.0,6.6,5.0,180.0,ACURA,GASOLINA,INLINE-4,2400.0,,30000.0
+MDX SH-AWD w/Technology Package,290.0,190.0,6.0,7.0,362.0,ACURA,GASOLINA,V6,3500.0,,55000.0
+NSX 3.5L Hybrid Coupe,537.0,307.0,2.9,2.0,666.0,ACURA,HIBRIDO,TWIN-TURBO V6 HYBRID,3493.0,,157000.0
+MDX Elite,290.0,190.0,6.0,7.0,362.0,ACURA,GASOLINA,V6,3500.0,,58000.0
+TLX V6 Advance,290.0,250.0,5.7,5.0,362.0,ACURA,GASOLINA,V6,3500.0,,46000.0
+NSX Carbon Edition,537.0,307.0,2.9,2.0,666.0,ACURA,HIBRIDO,TWIN-TURBO V6 HYBRID,3493.0,,157000.0
+RDX Turbo SH-AWD,272.0,210.0,6.6,5.0,400.0,ACURA,GASOLINA,TURBOCHARGED I4,1500.0,,42000.0
+ILX Technology Plus,201.0,200.0,6.6,5.0,180.0,ACURA,GASOLINA,INLINE-4,2400.0,,28000.0
+TLX Type S PMC Edition,355.0,250.0,5.1,5.0,480.0,ACURA,GASOLINA,TURBOCHARGED V6,3000.0,,54000.0
+MDX Sport Hybrid,321.0,190.0,6.0,7.0,335.0,ACURA,HIBRIDO,V6 HYBRID,3500.0,,52000.0
+208,82.0,180.0,10.5,5.0,160.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,22000.0
+2008,100.0,190.0,9.0,5.0,205.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,25000.0
+301,115.0,185.0,10.0,5.0,150.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,23500.0
+308,130.0,200.0,8.0,5.0,230.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,28000.0
+3008,180.0,210.0,7.5,5.0,400.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,32000.0
+5008,165.0,200.0,9.5,7.0,400.0,PEUGEOT,DIESEL,INLINE-4,1998.0,,35000.0
+508,180.0,235.0,8.0,5.0,300.0,PEUGEOT,GASOLINA,INLINE-4,1998.0,,35500.0
+Partner,75.0,160.0,12.0,5.0,200.0,PEUGEOT,DIESEL,DIESEL I4,1560.0,,22500.0
+Expert,120.0,180.0,10.0,3.0,300.0,PEUGEOT,DIESEL,DIESEL I4,1997.0,,30000.0
+Boxer,140.0,160.0,11.0,3.0,340.0,PEUGEOT,DIESEL,DIESEL I4,2200.0,,32000.0
+e-208,136.0,150.0,8.1,5.0,260.0,PEUGEOT,ELETRICO,ELECTRIC MOTOR,,50.0,35000.0
+e-2008,136.0,150.0,8.5,5.0,260.0,PEUGEOT,ELETRICO,ELECTRIC MOTOR,,50.0,38000.0
+208 GTI,208.0,230.0,6.5,5.0,300.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,28000.0
+308 GTI,270.0,250.0,6.0,5.0,330.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,35000.0
+508 PSE (Peugeot Sport Engineered),360.0,250.0,5.2,5.0,520.0,PEUGEOT,HIBRIDO,HYBRID I4,1598.0,,55000.0
+308 Allure,130.0,205.0,9.3,5.0,230.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,25000.0
+2008 Allure,130.0,200.0,9.7,5.0,230.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,27000.0
+3008 Allure,180.0,210.0,8.0,5.0,250.0,PEUGEOT,GASOLINA,INLINE-4,1499.0,,30000.0
+5008 Allure,180.0,200.0,8.5,7.0,250.0,PEUGEOT,GASOLINA,INLINE-4,1499.0,,33000.0
+508 Allure,180.0,225.0,8.0,5.0,250.0,PEUGEOT,GASOLINA,INLINE-4,1499.0,,35000.0
+3008 GT,200.0,220.0,7.5,5.0,280.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,35000.0
+508 GT,225.0,235.0,6.8,5.0,300.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,40000.0
+3008 GT Hybrid,300.0,235.0,6.0,5.0,400.0,PEUGEOT,HIBRIDO,HYBRID I4,1598.0,,45000.0
+5008 GT Hybrid,300.0,210.0,6.5,7.0,400.0,PEUGEOT,HIBRIDO,HYBRID I4,1598.0,,48000.0
+208 Allure Premium,130.0,200.0,9.5,5.0,230.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,28000.0
+Partner Tepee,100.0,170.0,12.0,5.0,260.0,PEUGEOT,DIESEL,INLINE-4,1560.0,,25000.0
+Expert L2H1,120.0,160.0,13.0,3.0,320.0,PEUGEOT,DIESEL,INLINE-4,1997.0,,30000.0
+Boxer L2H2,130.0,140.0,14.0,3.0,350.0,PEUGEOT,DIESEL,INLINE-4,2200.0,,35000.0
+Partner Electric,136.0,130.0,9.0,5.0,260.0,PEUGEOT,ELETRICO,ELECTRIC MOTOR,,,40000.0
+Expert Electric,136.0,130.0,9.5,5.0,260.0,PEUGEOT,ELETRICO,ELECTRIC MOTOR,,,45000.0
+208 PSE (Peugeot Sport Engineered),225.0,250.0,5.5,5.0,360.0,PEUGEOT,HIBRIDO,HYBRID I4,1598.0,,45000.0
+308 PSE,360.0,250.0,5.0,5.0,520.0,PEUGEOT,HIBRIDO,HYBRID I4,1598.0,,55000.0
+508 PSE,360.0,250.0,5.2,5.0,520.0,PEUGEOT,HIBRIDO,HYBRID I4,1598.0,,60000.0
+3008 PSE,300.0,235.0,6.0,5.0,400.0,PEUGEOT,HIBRIDO,HYBRID I4,1598.0,,50000.0
+2008 Active,100.0,190.0,11.2,5.0,205.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,22000.0
+3008 Active,130.0,200.0,10.0,5.0,240.0,PEUGEOT,GASOLINA,INLINE-4,1499.0,,30000.0
+5008 Active,130.0,190.0,10.5,7.0,240.0,PEUGEOT,GASOLINA,INLINE-4,1499.0,,33000.0
+3008 Allure Premium,130.0,200.0,9.8,5.0,240.0,PEUGEOT,GASOLINA,INLINE-4,1499.0,,32000.0
+5008 Allure Premium,130.0,190.0,10.2,7.0,240.0,PEUGEOT,GASOLINA,INLINE-4,1499.0,,35000.0
+3008 GT Line,180.0,210.0,8.5,5.0,250.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,35000.0
+5008 GT Line,180.0,200.0,9.0,7.0,250.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,38000.0
+2008 GT,130.0,200.0,9.3,5.0,230.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,25000.0
+5008 GT,180.0,210.0,8.2,7.0,250.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,40000.0
+508 SW (Station Wagon),180.0,220.0,8.4,5.0,300.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,35000.0
+508 Saloon,180.0,210.0,8.6,5.0,300.0,PEUGEOT,GASOLINA,INLINE-4,1598.0,,37000.0
+308 Saloon,130.0,200.0,9.0,5.0,230.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,28000.0
+301 Sedan,82.0,180.0,12.0,5.0,115.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,20000.0
+208 Sedan,100.0,190.0,11.2,5.0,205.0,PEUGEOT,GASOLINA,INLINE-4,1199.0,,22000.0
+Fusion (Mondeo),205.0,220.0,7.5,5.0,300.0,FORD,HIBRIDO,1.5L ECOBOOST / 2.0L HYBRID,1750.0,,32500.0
+Taurus,282.5,220.0,6.5,5.0,400.0,FORD,GASOLINA,3.5L V6 / 2.0L ECOBOOST,2750.0,,37500.0
+Fiesta,142.5,200.0,7.0,5.0,210.0,FORD,GASOLINA,1.0L ECOBOOST / 1.5L,1250.0,,20000.0
+Focus,210.0,220.0,6.5,5.0,275.0,FORD,GASOLINA,1.0L ECOBOOST / 1.5L / 2.0L,1500.0,,25000.0
+KA+,77.5,165.0,10.5,5.0,120.0,FORD,GASOLINA,1.2L PETROL,1200.0,,13500.0
+EcoSport,144.5,180.0,9.0,5.0,185.0,FORD,GASOLINA,1.0L TURBO INLINE-3 / 2.0L,1500.0,,22500.0
+Escape (Kuga),190.5,190.0,7.5,5.0,215.0,FORD,HIBRIDO,1.5L ECOBOOST / 2.5L HYBRID,2000.0,,31500.0
+Edge,292.5,200.0,6.5,5.0,437.5,FORD,GASOLINA,2.0L ECOBOOST / 2.7L V6,2350.0,,40000.0
+Explorer,350.0,200.0,6.0,7.0,460.0,FORD,GASOLINA,2.3L ECOBOOST / 3.0L V6,2650.0,,45000.0
+Expedition,387.5,180.0,6.5,8.0,725.0,FORD,GASOLINA,3.5L ECOBOOST / 5.4L V8,4450.0,,62500.0
+Bronco,292.5,200.0,7.5,4.0,500.0,FORD,GASOLINA,2.3L ECOBOOST / 2.7L V6,2500.0,,42500.0
+Bronco Sport,215.5,185.0,7.0,5.0,312.5,FORD,GASOLINA,1.5L ECOBOOST / 2.0L ECOBOOST,1750.0,,32000.0
+F-150,370.0,200.0,5.75,5.0,550.0,FORD,MISTO (DIESEL/GASOLINA),3.3L V6 / 5.0L V8 / 3.5L ECOBOOST,4150.0,,55000.0
+F-250 Super Duty,430.0,180.0,6.75,5.0,875.0,FORD,MISTO (DIESEL/GASOLINA),6.2L V8 / 7.3L V8 / 6.7L TURBO-DIESEL,6750.0,,55000.0
+F-350 Super Duty,462.5,180.0,7.5,5.0,1125.0,FORD,DIESEL,6.7L TURBO-DIESEL / 7.3L V8,7000.0,,60000.0
+Maverick,220.5,180.0,7.25,5.0,315.0,FORD,HIBRIDO,2.5L HYBRID / 2.0L ECOBOOST,2250.0,,26000.0
+Ranger,297.5,180.0,6.5,5.0,470.0,FORD,MISTO (DIESEL/GASOLINA),2.3L TURBO INLINE-4 / 2.7L V6,2500.0,,35000.0
+Mustang Mach-E,385.0,180.0,3.5,5.0,430.0,FORD,ELETRICO,ELECTRIC MOTOR,,83.0,52000.0
+F-150 Lightning,452.0,180.0,4.5,5.0,1051.0,FORD,ELETRICO,ELECTRIC MOTOR,,98.0,65000.0
+Escape Hybrid,200.0,180.0,7.7,5.0,210.0,FORD,HIBRIDO,2.5L INLINE-4 + ELECTRIC,2500.0,,33000.0
+Explorer Hybrid,318.0,180.0,7.5,7.0,500.0,FORD,HIBRIDO,3.3L V6 + ELECTRIC,3300.0,,52500.0
+Mustang,450.0,250.0,4.3,4.0,530.0,FORD,GASOLINA,5.0L V8,5000.0,,55000.0
+GT,660.0,348.0,3.0,2.0,746.0,FORD,GASOLINA,3.5L TWIN-TURBO V6,3500.0,,500000.0
+Focus ST,280.0,250.0,5.7,5.0,420.0,FORD,GASOLINA,2.3L TURBO INLINE-4,2300.0,,30000.0
+Fiesta ST,200.0,230.0,6.5,5.0,290.0,FORD,GASOLINA,1.5L TURBO INLINE-3,1500.0,,23000.0
+Bronco Raptor,400.0,220.0,5.5,4.0,583.0,FORD,GASOLINA,3.0L TWIN-TURBO V6,3000.0,,70000.0
+Ranger Raptor,392.0,200.0,6.0,5.0,583.0,FORD,GASOLINA,2.7L TWIN-TURBO V6,2700.0,,45000.0
+F-150 Raptor,450.0,200.0,5.0,5.0,691.0,FORD,GASOLINA,3.5L TWIN-TURBO V6,3500.0,,70000.0
+Puma,123.0,191.0,9.6,5.0,200.0,FORD,GASOLINA,TURBOCHARGED INLINE-3,1000.0,,28000.0
+Territory,140.0,180.0,11.0,5.0,225.0,FORD,GASOLINA,TURBOCHARGED INLINE-4,1500.0,,32000.0
+Everest,210.0,190.0,10.5,7.0,500.0,FORD,DIESEL,TURBOCHARGED INLINE-4,2000.0,,52000.0
+Flex,287.0,200.0,7.9,7.0,345.0,FORD,GASOLINA,NATURALLY ASPIRATED V6,3500.0,,31000.0
+Transit,170.0,160.0,12.0,,405.0,FORD,DIESEL,ECOBLUE TURBO DIESEL,2000.0,,43455.0
+Transit Connect,162.0,175.0,10.5,,200.0,FORD,GASOLINA,INLINE-4 GASOLINE ENGINE,2000.0,,29365.0
+F-450 Super Duty,475.0,165.0,8.5,4.0,1424.0,FORD,DIESEL,TURBOCHARGED V8 DIESEL,6700.0,,61625.0
+F-550 Super Duty,475.0,165.0,8.8,4.0,1424.0,FORD,DIESEL,TURBOCHARGED V8 DIESEL,6700.0,,64540.0
+Mustang Shelby GT500,760.0,290.0,3.5,2.0,847.0,FORD,GASOLINA,SUPERCHARGED V8,5200.0,,79420.0
+Mustang Shelby GT350,526.0,280.0,4.0,2.0,582.0,FORD,GASOLINA,NATURALLY ASPIRATED V8,5200.0,,59140.0
+F-150 Platinum,400.0,180.0,6.5,5.0,678.0,FORD,GASOLINA,TURBOCHARGED V6,3500.0,,64695.0
+F-150 Limited,450.0,190.0,6.1,5.0,678.0,FORD,GASOLINA,TURBOCHARGED V6,3500.0,,84910.0
+Explorer Platinum,400.0,230.0,6.0,7.0,563.0,FORD,GASOLINA,TURBOCHARGED V6,3000.0,,56505.0
+Expedition King Ranch,440.0,210.0,6.8,,691.0,FORD,GASOLINA,TURBOCHARGED V6,3500.0,,79560.0
+Transit Custom,130.0,160.0,12.5,,385.0,FORD,DIESEL,ECOBLUE TURBO DIESEL,2000.0,,35000.0
+E-Series Cutaway,350.0,140.0,13.0,2.0,569.0,FORD,GASOLINA,V8 GASOLINE ENGINE,7300.0,,36000.0
+Transit Chassis Cab,170.0,160.0,11.5,2.0,405.0,FORD,DIESEL,ECOBLUE TURBO DIESEL,2000.0,,37000.0
+Transit Electric (E-Transit),266.0,140.0,9.0,7.0,430.0,FORD,ELETRICO,ELECTRIC MOTOR,,89.0,52000.0
+Explorer Plug-in Hybrid,457.0,225.0,6.0,7.0,825.0,FORD,HIBRIDO,V6 HYBRID + ELECTRIC MOTOR,3000.0,,53000.0
+Maverick Hybrid,191.0,180.0,7.8,5.0,210.0,FORD,HIBRIDO,I4 HYBRID,2500.0,,25000.0
+Mustang (2024),450.0,250.0,4.5,4.0,570.0,FORD,GASOLINA,V8 GASOLINE ENGINE,5000.0,,60000.0
+Ranger (2024),210.0,180.0,8.0,5.0,500.0,FORD,DIESEL,I4 TURBO DIESEL,2000.0,,40000.0
+Escape Plug-in Hybrid (2024),221.0,190.0,7.5,5.0,210.0,FORD,HIBRIDO,I4 HYBRID,2500.0,,38000.0
+Bronco (2024),310.0,200.0,6.7,5.0,542.0,FORD,GASOLINA,V6 ECOBOOST,2700.0,,45000.0
+Explorer (2024),400.0,230.0,5.9,7.0,563.0,FORD,GASOLINA,V6 TURBOCHARGED,3000.0,,55000.0
+Mirage,78.0,170.0,12.0,5.0,100.0,MITSUBISHI,GASOLINA,1.2L MIVEC,1200.0,,17000.0
+Mirage G4,78.0,170.0,12.0,5.0,100.0,MITSUBISHI,GASOLINA,1.2L MIVEC,1200.0,,18000.0
+Outlander,181.0,190.0,9.5,7.0,245.0,MITSUBISHI,GASOLINA,2.5L 4-CYLINDER,2500.0,,31500.0
+Outlander PHEV,248.0,170.0,10.5,5.0,300.0,MITSUBISHI,HIBRIDO,2.4L HYBRID,,,41000.0
+Eclipse Cross,152.0,180.0,9.8,5.0,250.0,MITSUBISHI,GASOLINA,1.5L TURBO,1500.0,,26500.0
+ASX (Outlander Sport),148.0,190.0,10.0,5.0,197.0,MITSUBISHI,GASOLINA,2.0L MIVEC,2000.0,,24500.0
+Pajero,189.0,180.0,10.5,7.0,441.0,MITSUBISHI,DIESEL,3.2L DIESEL TURBO,3200.0,,42500.0
+Pajero Sport,181.0,180.0,11.0,7.0,430.0,MITSUBISHI,DIESEL,2.4L DIESEL TURBO,2400.0,,37500.0
+Triton (L200),181.0,177.0,10.5,5.0,430.0,MITSUBISHI,DIESEL,2.4L DIESEL TURBO,2400.0,,30000.0
+Lancer Evolution X,291.0,240.0,5.0,5.0,407.0,MITSUBISHI,GASOLINA,2.0L TURBOCHARGED,2000.0,,45000.0
+i-MiEV (Electric),66.0,130.0,15.0,4.0,196.0,MITSUBISHI,ELETRICO,ELECTRIC MOTOR,,16.0,24500.0
+Xpander,105.0,170.0,13.5,7.0,141.0,MITSUBISHI,GASOLINA,1.5L MIVEC,1500.0,,22500.0
+Delica D:5,145.0,175.0,11.0,7.0,360.0,MITSUBISHI,DIESEL,2.2L DIESEL TURBO,2200.0,,37500.0
+Colt,112.5,180.0,10.5,5.0,140.0,MITSUBISHI,GASOLINA,1.1L / 1.5L MIVEC,1300.0,,17500.0
+Grandis,165.0,190.0,11.0,7.0,217.0,MITSUBISHI,GASOLINA,2.4L MIVEC,2400.0,,27500.0
+Outlander Black Edition,181.0,190.0,9.5,7.0,245.0,MITSUBISHI,GASOLINA,2.5L 4-CYLINDER,2500.0,,33500.0
+Outlander SEL,181.0,190.0,9.5,7.0,245.0,MITSUBISHI,GASOLINA,2.5L 4-CYLINDER,2500.0,,32500.0
+Outlander SE,181.0,190.0,9.5,7.0,245.0,MITSUBISHI,GASOLINA,2.5L 4-CYLINDER,2500.0,,30500.0
+Eclipse Cross Black Edition,152.0,180.0,9.8,5.0,250.0,MITSUBISHI,GASOLINA,1.5L TURBO,1500.0,,29000.0
+ASX Exceed,148.0,190.0,10.0,5.0,197.0,MITSUBISHI,GASOLINA,2.0L MIVEC,2000.0,,27000.0
+Triton Athlete,181.0,177.0,10.5,5.0,430.0,MITSUBISHI,DIESEL,2.4L DIESEL TURBO,2400.0,,31000.0
+Pajero Final Edition,189.0,180.0,10.5,7.0,441.0,MITSUBISHI,DIESEL,3.2L DIESEL TURBO,3200.0,,47500.0
+L200 Barbarian X,181.0,177.0,10.5,5.0,430.0,MITSUBISHI,DIESEL,2.4L DIESEL TURBO,2400.0,,32500.0
+Space Star,78.0,170.0,12.0,5.0,100.0,MITSUBISHI,GASOLINA,1.2L MIVEC,1200.0,,16000.0
+Lancer EX,132.5,200.0,10.0,5.0,175.5,MITSUBISHI,GASOLINA,1.6L MIVEC / 2.0L,1800.0,,22500.0
+Montero Sport,181.0,180.0,11.0,7.0,430.0,MITSUBISHI,DIESEL,2.4L DIESEL TURBO,2400.0,,37500.0
+Attrage,78.0,170.0,12.5,5.0,100.0,MITSUBISHI,GASOLINA,1.2L MIVEC,1200.0,,16000.0
+RVR SE,148.0,190.0,10.5,5.0,197.0,MITSUBISHI,GASOLINA,2.0L MIVEC,2000.0,,24000.0
+Delica Van,145.0,175.0,11.5,7.0,360.0,MITSUBISHI,DIESEL,2.0L DIESEL / 2.2L DIESEL,2100.0,,32500.0
+Canter (Truck),150.0,120.0,,2.0,370.0,MITSUBISHI,DIESEL,3.0L DIESEL,3000.0,,40000.0
+Lancer GLX,115.0,190.0,11.5,5.0,154.0,MITSUBISHI,GASOLINA,1.6L MIVEC,1600.0,,18500.0
+Pajero GLS,189.0,180.0,10.5,7.0,441.0,MITSUBISHI,DIESEL,3.2L DIESEL TURBO,3200.0,,47500.0
+Xpander Cross,105.0,170.0,12.0,7.0,141.0,MITSUBISHI,GASOLINA,1.5L MIVEC,1500.0,,22500.0
+Eclipse Cross PHEV,188.0,180.0,10.5,5.0,199.0,MITSUBISHI,HIBRIDO PLUG-IN,2.4L PHEV,2400.0,,37500.0
+Outlander ES,181.0,190.0,9.5,7.0,245.0,MITSUBISHI,GASOLINA,2.5L 4-CYLINDER,2500.0,,29000.0
+Montero GLX,181.0,180.0,11.0,7.0,430.0,MITSUBISHI,DIESEL,2.4L DIESEL TURBO,2400.0,,37500.0
+Triton GLX-R,181.0,177.0,10.5,5.0,430.0,MITSUBISHI,DIESEL,2.4L DIESEL TURBO,2400.0,,31000.0
+ASX Dynamic,148.0,190.0,10.0,5.0,197.0,MITSUBISHI,GASOLINA,2.0L MIVEC,2000.0,,26500.0
+Mirage ES,78.0,170.0,12.5,5.0,100.0,MITSUBISHI,GASOLINA,1.2L MIVEC,1200.0,,16000.0
+Outlander LE,181.0,190.0,9.5,7.0,245.0,MITSUBISHI,GASOLINA,2.5L 4-CYLINDER,2500.0,,32500.0
+Fuso Fighter (Truck),240.0,120.0,,2.0,686.0,MITSUBISHI,DIESEL,7.5L DIESEL,7500.0,,80000.0
+Fuso Canter Eco Hybrid,150.0,120.0,,2.0,370.0,MITSUBISHI,HIBRIDO,3.0L DIESEL HYBRID,3000.0,,55000.0
+Space Runner,140.0,185.0,10.5,5.0,170.0,MITSUBISHI,GASOLINA,1.8L MIVEC,1800.0,,21500.0
+Toppo BJ,52.0,130.0,15.0,4.0,60.0,MITSUBISHI,GASOLINA,0.7L 3-CYLINDER,660.0,,11000.0
+Chariot,140.0,185.0,10.5,7.0,170.0,MITSUBISHI,GASOLINA,2.0L MIVEC,2000.0,,21500.0
+Lancer SE Limited,148.0,200.0,10.0,5.0,197.0,MITSUBISHI,GASOLINA,2.0L MIVEC,2000.0,,22500.0
+Pajero SWB (Short Wheel Base),189.0,180.0,10.5,5.0,441.0,MITSUBISHI,DIESEL,3.2L DIESEL TURBO,3200.0,,47500.0
+Delica Space Gear,145.0,170.0,13.0,7.0,206.0,MITSUBISHI,GASOLINA,2.4L PETROL,2400.0,,32500.0
+i (Kei Car),64.0,130.0,15.5,4.0,94.0,MITSUBISHI,GASOLINA,0.7L 3-CYLINDER,660.0,,13500.0
+Dion,135.0,180.0,11.5,7.0,181.0,MITSUBISHI,GASOLINA,2.0L 4-CYLINDER,2000.0,,16500.0
+Airtrek,160.0,190.0,11.0,5.0,214.0,MITSUBISHI,GASOLINA,2.4L 4-CYLINDER,2400.0,,22500.0
+eK Space,52.0,130.0,15.0,4.0,60.0,MITSUBISHI,GASOLINA,0.7L 3-CYLINDER,660.0,,11000.0
+eK X,64.0,140.0,13.5,4.0,94.0,MITSUBISHI,GASOLINA,0.7L 3-CYLINDER,660.0,,13500.0
+Colt CZC Convertible,147.0,200.0,9.5,4.0,210.0,MITSUBISHI,GASOLINA,1.5L TURBOCHARGED,1500.0,,27500.0
+Galant Fortis,154.0,200.0,10.0,5.0,200.0,MITSUBISHI,GASOLINA,2.0L MIVEC,2000.0,,20000.0
+Endeavor,225.0,190.0,9.5,5.0,343.0,MITSUBISHI,GASOLINA,3.8L V6,3800.0,,31500.0
+Grand Lancer,138.0,190.0,11.5,5.0,173.0,MITSUBISHI,GASOLINA,1.8L MIVEC,1800.0,,22500.0
+Sigma,210.0,220.0,8.5,5.0,270.0,MITSUBISHI,GASOLINA,3.0L V6,3000.0,,37500.0
+Town Box,48.0,120.0,16.0,4.0,60.0,MITSUBISHI,GASOLINA,0.7L 3-CYLINDER,660.0,,11000.0
+Minicab MiEV,64.0,100.0,,2.0,196.0,MITSUBISHI,ELETRICO,ELECTRIC MOTOR,,16.0,19000.0
+Mazda3,155.0,200.0,8.9,5.0,213.0,MAZDA,GASOLINA,2.0L SKYACTIV-G,2000.0,,24000.0
+Mazda3 Hatchback,186.0,210.0,8.3,5.0,252.0,MAZDA,GASOLINA,2.5L SKYACTIV-G,2500.0,,26000.0
+Mazda6,250.0,240.0,6.4,5.0,420.0,MAZDA,GASOLINA,2.5L TURBOCHARGED,2500.0,,31000.0
+CX-3,146.0,180.0,9.5,5.0,197.0,MAZDA,GASOLINA,2.0L SKYACTIV-G,2000.0,,23000.0
+CX-30,186.0,204.0,8.7,5.0,252.0,MAZDA,GASOLINA,2.5L SKYACTIV-G,2500.0,,25500.0
+CX-5,187.0,200.0,8.8,5.0,252.0,MAZDA,GASOLINA,2.5L SKYACTIV-G,2500.0,,29000.0
+CX-50,256.0,220.0,6.9,5.0,434.0,MAZDA,GASOLINA,2.5L TURBOCHARGED,2500.0,,32500.0
+CX-8,187.0,200.0,9.2,7.0,450.0,MAZDA,DIESEL,2.2L DIESEL,2200.0,,39000.0
+CX-9,250.0,210.0,7.2,7.0,420.0,MAZDA,GASOLINA,2.5L TURBOCHARGED,2500.0,,41500.0
+CX-90,340.0,240.0,6.2,7.0,500.0,MAZDA,GASOLINA,3.3L INLINE-6 TURBO,3300.0,,55000.0
+MX-5 Miata,181.0,225.0,6.5,2.0,205.0,MAZDA,GASOLINA,2.0L SKYACTIV-G,2000.0,,30000.0
+MX-5 Miata RF,181.0,225.0,6.5,2.0,205.0,MAZDA,GASOLINA,2.0L SKYACTIV-G,2000.0,,36500.0
+MX-30 Electric,143.0,140.0,9.7,5.0,271.0,MAZDA,ELETRICO,ELECTRIC MOTOR,,35.5,35000.0
+CX-4,158.0,190.0,9.6,5.0,202.0,MAZDA,GASOLINA,2.0L SKYACTIV-G,2000.0,,25000.0
+CX-7,244.0,210.0,7.9,5.0,350.0,MAZDA,GASOLINA,2.3L TURBOCHARGED,2300.0,,30500.0
+Tribute,200.0,190.0,9.0,5.0,270.0,MAZDA,GASOLINA,3.0L V6,3000.0,,27000.0
+B-Series Pickup,143.0,170.0,11.5,5.0,330.0,MAZDA,DIESEL,2.5L DIESEL,2500.0,,22500.0
+BT-50,200.0,180.0,10.0,5.0,470.0,MAZDA,DIESEL,3.2L TURBO DIESEL,3200.0,,31000.0
+RX-7,276.0,250.0,5.5,4.0,314.0,MAZDA,GASOLINA,1.3L ROTARY TWIN-TURBO,1300.0,,40000.0
+RX-3,110.0,180.0,8.9,4.0,145.0,MAZDA,GASOLINA,1.2L ROTARY,1200.0,,17500.0
+323F,105.0,180.0,10.5,5.0,145.0,MAZDA,GASOLINA,1.6L INLINE-4,1600.0,,16000.0
+Familia Sedan,100.0,175.0,11.0,5.0,135.0,MAZDA,GASOLINA,1.5L INLINE-4,1500.0,,14000.0
+Premacy,138.0,190.0,9.8,7.0,180.0,MAZDA,GASOLINA,2.0L INLINE-4,2000.0,,21000.0
+Demio,108.0,180.0,10.2,5.0,142.0,MAZDA,GASOLINA,1.5L SKYACTIV-G,1500.0,,15500.0
+Millenia,210.0,215.0,8.2,5.0,280.0,MAZDA,GASOLINA,2.3L MILLER CYCLE V6,2300.0,,27500.0
+Eunos Cosmo,280.0,240.0,6.0,4.0,300.0,MAZDA,GASOLINA,2.0L TWIN-ROTOR TURBO,2000.0,,45000.0
+Atenza,192.0,210.0,8.5,5.0,252.0,MAZDA,GASOLINA,2.5L SKYACTIV-G,2500.0,,25000.0
+Roadpacer AP,130.0,170.0,11.5,5.0,165.0,MAZDA,GASOLINA,1.3L ROTARY,1300.0,,22500.0
+626,140.0,190.0,9.5,5.0,180.0,MAZDA,GASOLINA,2.0L INLINE-4,2000.0,,20000.0
+929,205.0,220.0,8.0,5.0,270.0,MAZDA,GASOLINA,3.0L V6,3000.0,,27500.0
+Luce,135.0,180.0,10.5,5.0,170.0,MAZDA,GASOLINA,1.8L ROTARY,1800.0,,17500.0
+Capella,110.0,175.0,11.2,5.0,145.0,MAZDA,GASOLINA,1.6L INLINE-4,1600.0,,16000.0
+Carol,63.0,140.0,15.5,4.0,90.0,MAZDA,GASOLINA,660CC INLINE-3,660.0,,10500.0
+Autozam AZ-1,63.0,140.0,11.0,2.0,85.0,MAZDA,GASOLINA,657CC TURBOCHARGED INLINE-3,657.0,,15000.0
+Spiano,54.0,130.0,16.0,4.0,80.0,MAZDA,GASOLINA,660CC INLINE-3,660.0,,9000.0
+Verisa,113.0,170.0,11.0,5.0,140.0,MAZDA,GASOLINA,1.5L INLINE-4,1500.0,,16000.0
+MX-6,164.0,210.0,8.8,4.0,215.0,MAZDA,GASOLINA,2.5L V6,2500.0,,21000.0
+MPV,200.0,185.0,9.5,7.0,265.0,MAZDA,GASOLINA,3.0L V6,3000.0,,27500.0
+Proceed Marvie,120.0,160.0,12.0,5.0,200.0,MAZDA,GASOLINA,2.6L INLINE-4,2600.0,,22500.0
+Sentia,200.0,200.0,9.0,5.0,265.0,MAZDA,GASOLINA,3.0L V6,3000.0,,25000.0
+Cronos,160.0,190.0,8.5,5.0,210.0,MAZDA,GASOLINA,2.5L V6,2500.0,,20000.0
+Scrum,63.0,130.0,15.0,4.0,85.0,MAZDA,GASOLINA,660CC INLINE-3,660.0,,10000.0
+Parkway,115.0,160.0,12.5,5.0,155.0,MAZDA,GASOLINA,1.8L INLINE-4,1800.0,,22500.0
+Titan (Truck),130.0,120.0,15.0,2.0,300.0,MAZDA,DIESEL,3.0L INLINE-4,3000.0,,27500.0
+CX-60,187.0,200.0,8.5,5.0,250.0,MAZDA,MISTO (DIESEL/GASOLINA),2.5L INLINE-4,2500.0,,42500.0
+CX-80,250.0,210.0,7.5,7.0,400.0,MAZDA,GASOLINA,3.0L INLINE-6,3000.0,,47500.0
+T1500,75.0,120.0,18.0,2.0,105.0,MAZDA,GASOLINA,1.5L INLINE-4,1500.0,,16500.0
+Bongo Van,100.0,160.0,14.0,3.0,140.0,MAZDA,MISTO (DIESEL/GASOLINA),2.0L INLINE-4,2000.0,,20000.0
+Bongo Friendee,115.0,160.0,12.5,7.0,160.0,MAZDA,MISTO (DIESEL/GASOLINA),2.5L INLINE-4,2500.0,,22000.0
+Revue,75.0,130.0,15.5,5.0,110.0,MAZDA,GASOLINA,1.3L INLINE-4,1300.0,,11000.0
+Protegé,125.0,185.0,9.0,5.0,170.0,MAZDA,GASOLINA,1.8L INLINE-4,1800.0,,16500.0
+Xedos 6,170.0,215.0,8.5,5.0,230.0,MAZDA,GASOLINA,2.5L V6,2500.0,,27500.0
+Xedos 9,200.0,220.0,7.5,5.0,260.0,MAZDA,GASOLINA,3.0L V6,3000.0,,32500.0
+121,70.0,155.0,13.0,5.0,110.0,MAZDA,GASOLINA,1.3L INLINE-4,1300.0,,13500.0
+1200,60.0,130.0,16.0,4.0,90.0,MAZDA,GASOLINA,1.2L INLINE-4,1200.0,,11000.0
+1500,85.0,145.0,14.0,5.0,120.0,MAZDA,GASOLINA,1.5L INLINE-4,1500.0,,13500.0
+RX-2,130.0,185.0,8.5,4.0,220.0,MAZDA,GASOLINA,1.3L INLINE-2 (WANKEL),1308.0,,22500.0
+RX-5,135.0,190.0,8.0,4.0,210.0,MAZDA,GASOLINA,1.6L INLINE-2 (WANKEL),1588.0,,27500.0
+RX-7 Spirit R,280.0,250.0,5.5,2.0,290.0,MAZDA,GASOLINA,1.3L INLINE-2 (WANKEL),1308.0,,37500.0
+Cosmo Sport (110S),110.0,170.0,10.0,2.0,150.0,MAZDA,GASOLINA,1.0L INLINE-2 (WANKEL),1000.0,,32500.0
+Eunos 500,135.0,200.0,9.0,5.0,170.0,MAZDA,GASOLINA,2.0L INLINE-4,1998.0,,26500.0
+Eunos Roadster,116.0,180.0,9.5,2.0,140.0,MAZDA,GASOLINA,1.6L INLINE-4,1590.0,,16500.0
+Familia Astina,135.0,200.0,8.5,5.0,170.0,MAZDA,GASOLINA,1.8L INLINE-4,1800.0,,21000.0
+Savanna RX-7,165.0,230.0,7.5,2.0,230.0,MAZDA,GASOLINA,1.3L INLINE-2 (WANKEL),1308.0,,30000.0
+Capella Cargo,115.0,180.0,12.0,4.0,160.0,MAZDA,GASOLINA,2.0L INLINE-4,2000.0,,20000.0
+818,100.0,170.0,12.5,5.0,130.0,MAZDA,GASOLINA,1.6L INLINE-4,1600.0,,16000.0
+Sentia Hardtop Coupe,160.0,210.0,8.0,4.0,220.0,MAZDA,GASOLINA,2.5L V6,2500.0,,32500.0
+Biante,150.0,185.0,10.0,7.0,200.0,MAZDA,GASOLINA,2.0L INLINE-4,2000.0,,24000.0
+Premacy Hydrogen RE Hybrid,200.0,180.0,9.5,5.0,260.0,MAZDA,HIBRIDO,1.3L WANKEL + ELECTRIC,1308.0,,42500.0
+Carol P360,26.0,85.0,35.0,4.0,45.0,MAZDA,GASOLINA,0.36L INLINE-2,360.0,,9000.0
+T2000,110.0,170.0,12.5,2.0,160.0,MAZDA,GASOLINA,2.0L INLINE-4,2000.0,,19000.0
+AZ-Offroad,85.0,145.0,12.0,5.0,130.0,MAZDA,GASOLINA,1.3L INLINE-4,1298.0,,16500.0
+Scrum Wagon,64.0,120.0,15.5,4.0,95.0,MAZDA,GASOLINA,0.66L INLINE-3,657.0,,11000.0
+Persona,92.0,160.0,13.5,5.0,130.0,MAZDA,GASOLINA,1.5L INLINE-4,1497.0,,14500.0
+Astina,140.0,190.0,8.5,5.0,160.0,MAZDA,GASOLINA,1.8L INLINE-4,1800.0,,22000.0
+Etude,105.0,170.0,10.0,5.0,135.0,MAZDA,GASOLINA,1.6L INLINE-4,1598.0,,15000.0
+Porter,95.0,130.0,14.0,2.0,130.0,MAZDA,GASOLINA,1.5L INLINE-4,1497.0,,13500.0
+MX-3,130.0,190.0,8.5,4.0,140.0,MAZDA,GASOLINA,1.6L INLINE-4,1598.0,,20000.0
+MX-5 Superlight Concept,143.0,200.0,7.5,2.0,160.0,MAZDA,GASOLINA,1.8L INLINE-4,1798.0,,32500.0
+Premacy Hydrogen RE,200.0,180.0,9.5,5.0,260.0,MAZDA,HIBRIDO,1.3L WANKEL + ELECTRIC,1308.0,,42500.0
+Bongo Truck,120.0,130.0,15.0,2.0,150.0,MAZDA,GASOLINA,2.0L INLINE-4,1998.0,,16500.0
+Rotary Pickup,130.0,150.0,14.5,2.0,160.0,MAZDA,GASOLINA,1.3L WANKEL ROTARY ENGINE,1308.0,,20000.0
+Luce Rotary Coupe,135.0,175.0,12.0,4.0,180.0,MAZDA,GASOLINA,1.3L WANKEL ROTARY ENGINE,1308.0,,27500.0
+Millenia S,200.0,220.0,8.0,5.0,250.0,MAZDA,GASOLINA,2.5L V6,2500.0,,32500.0
+787B (Race Car),700.0,320.0,3.5,1.0,500.0,MAZDA,GASOLINA,2.6L WANKEL ROTARY ENGINE,2620.0,,6000000.0
+Crown Signia,240.0,180.0,7.6,5.0,239.0,TOYOTA,HIBRIDO,2.5L HYBRID I4,2487.0,,45795.0
+4Runner (6th Gen),326.0,180.0,6.8,7.0,630.0,TOYOTA,HIBRIDO,2.4L TURBO I4 (I-FORCE MAX HYBRID),,,50000.0
+Corolla Cross,182.5,190.0,8.6,5.0,200.0,TOYOTA,HIBRIDO,2.0L GAS / 2.0L HYBRID,1987.0,,27172.5
+RAV4 (6th Gen),260.5,200.0,7.05,5.0,310.5,TOYOTA,HIBRIDO PLUG-IN,2.5L HYBRID / PLUG-IN HYBRID,2487.0,,36000.0
