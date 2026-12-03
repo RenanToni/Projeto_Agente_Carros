@@ -11,5 +11,5 @@ def run():
         item={'pergunta':p}
         try:item['sem_rag']=A._gemini('Você é um assistente acadêmico sobre Cars Datasets 2025. Responda em português e admita quando não tiver dados.',A.conteudo(p));item['com_rag']=A.responder(p,[])
         except Exception as e:item['erro']=str(e)
-        item['avaliacao']='revisar contra gabarito; não inventar avaliação';saida.append(item);(F.BASE/'testes/comparacao_rag.json').write_text(json.dumps(saida,ensure_ascii=False,indent=2));print(p,flush=True)
+        item['avaliacao']='revisar contra gabarito; não inventar avaliação';saida.append(item);(F.BASE/'testes/comparacao_rag.json').write_text(json.dumps(saida,ensure_ascii=False,indent=2), encoding="utf-8");print(p,flush=True)
 if __name__=='__main__':run()

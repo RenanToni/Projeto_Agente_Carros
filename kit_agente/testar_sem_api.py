@@ -18,5 +18,5 @@ def run():
         ok=esperado in r['resposta'] and '999999999' not in r['resposta'];resultados.append({'pergunta':pergunta,'resposta':r['resposta'],'etapas':r['etapas'],'esperado':esperado,'avaliacao':'PASSOU' if ok else 'FALHOU','tempo_s':round(time.monotonic()-inicio,3),'tipo':'local com fixtures; não API real'})
     assert F.conferir_transformacao()['ok']
     assert RECUPERADOR.buscar('preço médio elétricos')
-    (F.BASE/'testes/resultados_locais.json').write_text(json.dumps(resultados,ensure_ascii=False,indent=2));print('\n'.join(x['avaliacao']+' | '+x['pergunta'] for x in resultados));assert all(r['avaliacao']=='PASSOU' for r in resultados)
+    (F.BASE/'testes/resultados_locais.json').write_text(json.dumps(resultados,ensure_ascii=False,indent=2), encoding="utf-8");print('\n'.join(x['avaliacao']+' | '+x['pergunta'] for x in resultados));assert all(r['avaliacao']=='PASSOU' for r in resultados)
 if __name__=='__main__':run()

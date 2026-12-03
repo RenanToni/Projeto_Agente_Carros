@@ -1,5 +1,5 @@
 Grupo: Lucas Morozo e Renan Toniazzo
-App: [PREENCHER URL REAL DO RENDER]
-GitHub: [PREENCHER URL REAL DO REPOSITÓRIO]
-Hash do commit entregue: [PREENCHER HASH PUBLICADO NO RENDER]
-Há chave reserva? [SIM/NÃO — não incluir o valor da chave]
+App: https://projeto-agente-carros.onrender.com
+GitHub: https://github.com/RenanToni/Projeto_Agente_Carros.git
+Hash do commit entregue: c852faa
+Apresentação no YouTube: https://youtu.be/SUYHfZrPOLs

@@ -12,5 +12,5 @@ def run():
         t=time.monotonic()
         try:r=A.responder(p,hist);hist.extend([{'papel':'user','texto':p},{'papel':'model','texto':r['resposta']}]);status='revisar contra gabarito'
         except Exception as e:r={'resposta':str(e),'etapas':[]};status='erro'
-        resultados.append({'pergunta':p,**r,'tempo_s':round(time.monotonic()-t,2),'avaliacao':status});(F.BASE/'testes/resultados_online.json').write_text(json.dumps(resultados,ensure_ascii=False,indent=2));print(p, status,flush=True)
+        resultados.append({'pergunta':p,**r,'tempo_s':round(time.monotonic()-t,2),'avaliacao':status});(F.BASE/'testes/resultados_online.json').write_text(json.dumps(resultados,ensure_ascii=False,indent=2), encoding="utf-8");print(p, status,flush=True)
 if __name__=='__main__':run()

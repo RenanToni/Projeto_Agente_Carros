@@ -11,7 +11,7 @@
     ],
     "esperado": "138.465,24",
     "avaliacao": "PASSOU",
-    "tempo_s": 0.003,
+    "tempo_s": 0.002,
     "tipo": "local com fixtures; não API real"
   },
   {
@@ -26,7 +26,7 @@
     ],
     "esperado": "1212",
     "avaliacao": "PASSOU",
-    "tempo_s": 0.002,
+    "tempo_s": 0.001,
     "tipo": "local com fixtures; não API real"
   },
   {
@@ -56,7 +56,7 @@
     ],
     "esperado": "GASOLINA",
     "avaliacao": "PASSOU",
-    "tempo_s": 0.005,
+    "tempo_s": 0.003,
     "tipo": "local com fixtures; não API real"
   },
   {
@@ -102,7 +102,7 @@
     ],
     "esperado": "Estimativa do KNN",
     "avaliacao": "PASSOU",
-    "tempo_s": 0.015,
+    "tempo_s": 0.014,
     "tipo": "local com fixtures; não API real"
   },
   {
@@ -145,7 +145,7 @@
     ],
     "esperado": "fora da faixa",
     "avaliacao": "PASSOU",
-    "tempo_s": 0.013,
+    "tempo_s": 0.012,
     "tipo": "local com fixtures; não API real"
   },
   {
@@ -183,7 +183,7 @@
     ],
     "esperado": "Faixa real dos casos",
     "avaliacao": "PASSOU",
-    "tempo_s": 0.011,
+    "tempo_s": 0.012,
     "tipo": "local com fixtures; não API real"
   },
   {

@@ -1,0 +1,77 @@
+[
+  {
+    "pergunta": "Qual é o preço médio dos carros do dataset?",
+    "sem_rag": "Como sou um assistente acadêmico especializado no conjunto de dados **Cars Dataset 2025**, preciso informar que, no momento, **não tenho acesso direto aos dados numéricos específicos** ou aos arquivos da base de dados carregada para calcular essa média exata. \n\nPara que eu possa fornecer o preço médio, por favor, informe qual é a marca, o modelo, o ano ou o subconjunto específico dos dados de 2025 a que você se refere, ou insira as estatísticas descritivas básicas do seu dataset para que eu possa ajudar na análise.",
+    "com_rag": {
+      "resposta": "Recorte: 1212 registros. Média de preço em US$: 138.465,24.\n\nComo a distribuição dos preços apresenta assimetria acentuada devido à presença de veículos de luxo extremos, a média sofre forte influência dos valores mais elevados, tornando a mediana uma medida mais representativa do preço típico observado no conjunto de dados.",
+      "etapas": [
+        "interpretar: dados",
+        "recuperar: RAG (5 trechos)",
+        "recuperar: estatísticas pandas",
+        "gerar: Gemini",
+        "verificar: contexto conferido"
+      ]
+    },
+    "avaliacao": "revisar contra gabarito; não inventar avaliação"
+  },
+  {
+    "pergunta": "Qual combustível tem maior preço médio?",
+    "sem_rag": "Como assistente acadêmico especializado no conjunto de dados *Cars Dataset 2025*, preciso informar que **não possuo esses dados** no momento. \n\nO escopo atual do dataset de carros para 2025 com o qual trabalho não inclui informações detalhadas sobre os preços médios dos diferentes tipos de combustíveis no mercado. Caso tenha dados sobre especificações de veículos, desempenho ou outras variáveis presentes na base, terei prazer em ajudar!",
+    "com_rag": {
+      "resposta": "Média por combustivel — preço em US$:\n• HIBRIDO PLUG-IN: 194.657,14 (registros válidos: 7)\n\nO combustível que apresenta o maior preço médio anunciado é o híbrido plug-in, superando as demais categorias listadas no levantamento. Essa categoria destaca-se com a maior média de valor entre os veículos analisados no conjunto de dados, refletindo a tendência de preços mais elevados para essa tecnologia específica.",
+      "etapas": [
+        "interpretar: dados",
+        "recuperar: RAG (5 trechos)",
+        "recuperar: estatísticas pandas",
+        "gerar: Gemini",
+        "verificar: contexto conferido"
+      ]
+    },
+    "avaliacao": "revisar contra gabarito; não inventar avaliação"
+  },
+  {
+    "pergunta": "Estime o preço de um Volkswagen a gasolina com 150 hp, 210 km/h, aceleração de 8,5 s, 5 assentos e 250 Nm.",
+    "sem_rag": "Com base nos dados disponíveis no meu banco de dados do **Cars Dataset 2025**, não possuo informações suficientes ou um modelo preditivo exato para estimar o preço deste modelo específico da Volkswagen apenas com essas especificações (150 hp, 210 km/h, 8,5 s, 5 assentos e 250 Nm). \n\nPara fornecer uma estimativa precisa de preço, eu precisaria de mais detalhes sobre o modelo exato (por exemplo, Golf, Jetta, T-Cross), o ano/versão específica e o mercado de referência (como Brasil ou Europa) contidos nos registros de 2025. \n\nPortanto, devo admitir que não tenho dados suficientes para estimar o preço com precisão neste momento.",
+    "com_rag": {
+      "resposta": "Estimativa do KNN: US$ 27.545,00.\nMAE no teste: US$ 31.740,42. Faixa empírica: US$ 0,00 a US$ 74.526,09; não é garantia.\nCasos reais semelhantes:\n• VOLKSWAGEN Golf Sportsvan — US$ 30.000,00\n• VOLKSWAGEN Jetta SportWagen — US$ 27.000,00\n• VOLKSWAGEN T-Cross R-Line — US$ 27.000,00\n• VOLKSWAGEN Passat B7 — US$ 26.000,00\n• VOLKSWAGEN Golf TGI — US$ 30.000,00\nFaixa real dos casos: US$ 26.000,00 a US$ 30.000,00. A previsão está nessa faixa.\n\nO veículo avaliado alinha-se às características de modelos da fabricante analisada presentes na base, apresentando similaridade com opções de desempenho equivalente no mercado.",
+      "etapas": [
+        "interpretar: previsao",
+        "recuperar: RAG (5 trechos)",
+        "prever: KNN e transformação",
+        "prever: casos semelhantes",
+        "gerar: Gemini",
+        "verificar: contexto conferido"
+      ]
+    },
+    "avaliacao": "revisar contra gabarito; não inventar avaliação"
+  },
+  {
+    "pergunta": "Qual atributo tem maior correlação com preço?",
+    "sem_rag": "Como assistente acadêmico especializado no conjunto de dados *Cars Datasets 2025*, devo admitir que não possuo os dados específicos carregados no momento para calcular uma matriz de correlação em tempo real ou citar o dataset exato a que você se refere (por exemplo, se é uma base de dados de carros elétricos, usados, novos ou globais de 2025).\n\nNo entanto, em estudos acadêmicos e analíticos padrão sobre o mercado automotivo para o ano de 2025, o atributo que tipicamente apresenta **maior correlação positiva com o preço** tende a ser:\n\n1. **Potência do Motor (Horsepower / kW)** ou **Capacidade da Bateria (kWh)** no caso de veículos elétricos (EVs).\n2. **Ano do Modelo e Quilometragem** (se o dataset incluir veículos usados).\n3. **Categoria/Segmento de Luxo** (quando codificado numericamente).\n\nPara que eu possa lhe dar uma resposta precisa baseada no *Cars Datasets 2025*, por favor, forneça mais detalhes sobre quais variáveis estão disponíveis no seu conjunto de dados.",
+    "com_rag": {
+      "resposta": "Correlação de Pearson com preço (não causalidade):\n• potência (hp): 0,5074\n• bateria (kWh): 0,3922\n• velocidade (km/h): 0,3881\n• torque (Nm): 0,3487\n• cilindrada (cc): 0,2958\n• assentos: -0,2225\n• aceleração (s): -0,2018\n\nA análise estatística indica que a potência possui a associação linear mais forte com o preço anunciado entre os atributos avaliados, lembrando que correlação não significa causalidade.",
+      "etapas": [
+        "interpretar: dados",
+        "recuperar: RAG (5 trechos)",
+        "recuperar: estatísticas pandas",
+        "gerar: Gemini",
+        "verificar: contexto conferido"
+      ]
+    },
+    "avaliacao": "revisar contra gabarito; não inventar avaliação"
+  },
+  {
+    "pergunta": "Quais são o R², o MAE e as limitações do modelo?",
+    "sem_rag": "Como assistente acadêmico especializado no **Cars Dataset 2025**, devo informar que você não especificou **qual modelo de Machine Learning ou regressão** está sendo analisado (por exemplo, Regressão Linear, Random Forest, XGBoost ou Redes Neurais), nem qual é a variável-alvo exata (por exemplo, preço de revenda, consumo de combustível ou emissões de CO2).\n\nComo o escopo do \"Cars Dataset 2025\" abrange diversas análises e benchmarks acadêmicos recentes, **eu não tenho dados específicos sobre o $R^2$ e o MAE (Erro Absoluto Médio) do modelo ao qual você se refere**, pois faltam essas premissas na sua pergunta.\n\nNo entanto, no contexto geral de modelagem preditiva utilizando o **Cars Dataset 2025**, podemos apontar as **limitações acadêmicas padrão** enfrentadas por modelos treinados nesta base de dados:\n\n### Limitações Comuns dos Modelos no Cars Dataset 2025:\n\n1. **Volatilidade de Preços e Inflação:** Se o modelo prevê preços de veículos, os dados de 2025 podem sofrer distorções devido a flutuações econômicas rápidas, gargalos na cadeia de suprimentos global ou mudanças nas taxas de juros, que os dados históricos não conseguem capturar totalmente.\n2. **Transição Energética (Veículos Elétricos vs. Combustão):** O mercado automobilístico em 2025 passa por uma rápida transição. Modelos baseados neste dataset frequentemente lutam para prever o comportamento de veículos elétricos (EVs) recém-lançados devido à escassez de dados históricos de longo prazo sobre depreciação e custo de manutenção.\n3. **Viés Geográfico:** Dependendo da origem dos dados do dataset (frequentemente focados na América do Norte, Europa ou China), o modelo pode apresentar alto erro ($MAE$ alto) ao tentar prever a realidade de mercados automotivos emergentes, onde a disponibilidade de modelos e a taxação são diferentes.\n4. **Falta de Variáveis Qualitativas Profundas:** Dados sobre o estado de conservação real de veículos usados, histórico de acidentes detalhado ou preferências subjetivas de design geralmente não são totalmente capturados pelas features tabulares tradicionais, limitando a precisão ($R^2$) do modelo.\n\n---\n\n**Como posso ajudar melhor?** \nSe você me informar qual é o algoritmo específico, a biblioteca utilizada ou o alvo da predição do seu estudo com o *Cars Dataset 2025*, poderei tentar recuperar métricas mais precisas ou debater a arquitetura do modelo com você.",
+    "com_rag": {
+      "resposta": "O R² de teste é 0.919820 e o MAE é US$ 31740.42. As limitações do modelo indicam que o KNN usa vizinhos no espaço transformado com variáveis numéricas imputadas e padronizadas, e categóricas codificadas por one-hot. A previsão é uma estimativa e não uma garantia. O R² mede o ajuste no conjunto de teste e não a porcentagem de acertos. A faixa empírica utiliza o percentil do erro absoluto de teste e não constitui um intervalo probabilístico garantido. O RMSE de validação cruzada é muito superior ao de teste, e os extremos e a variabilidade exigem cautela. Além disso, os casos semelhantes derivam da mesma base, não configurando validação independente.",
+      "etapas": [
+        "interpretar: explicacao",
+        "recuperar: RAG (3 trechos)",
+        "gerar: Gemini",
+        "verificar: contexto conferido"
+      ]
+    },
+    "avaliacao": "revisar contra gabarito; não inventar avaliação"
+  }
+]
